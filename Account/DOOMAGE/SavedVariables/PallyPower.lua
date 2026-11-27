@@ -1,7 +1,10 @@
 
 PallyPowerDB = {
 ["profileKeys"] = {
+["Aduum Nightwood"] = "Other",
 ["Christos Hardcastle"] = "Default",
+["Amdam Slickfinger"] = "Other",
+["Adamancy Highshaft"] = "Other",
 },
 ["profiles"] = {
 ["Default"] = {
@@ -16,26 +19,40 @@ PallyPowerDB = {
 ["ForeverSealRestored"] = true,
 ["ShowPets"] = false,
 ["auraDurations"] = {
-["Seal of Command"] = 1800,
-["Seal of the Crusader"] = 1800,
+["Seal of the Crusader"] = 30,
 ["Seal of Righteousness"] = 30,
-["Righteous Fury"] = 1800.002,
+["Seal of Justice"] = 1800,
+["Seal of Command"] = 30,
+["Seal of Fury"] = 30,
+["Righteous Fury"] = 1800,
 },
 ["rf"] = false,
+},
+["Other"] = {
+["ShowPets"] = false,
+["seal"] = 11,
+["ForeverSalvSplit"] = true,
+["ForeverShamanColumn"] = true,
+["display"] = {
+["HideCountText"] = true,
+},
+["enable"] = true,
+["ForeverSealRestored"] = true,
+["ForeverCountDefault"] = true,
 },
 },
 }
 PallyPower_Assignments = {
 ["Christos Hardcastle"] = {
-2,
-2,
-1,
-1,
-2,
+3,
 2,
 1,
 3,
 2,
+1,
+3,
+3,
+3,
 },
 }
 PallyPower_NormalAssignments = {

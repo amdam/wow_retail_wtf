@@ -1,471 +1,593 @@
 
 SpokenQuestsSettings = {
 ["char"] = {
+["Aduum Nightwood"] = {
+["hasSeenGossipForNPC"] = {
+[5612] = {
+["632e1767"] = true,
+},
+[6328] = {
+["5cc1bfa7"] = true,
+},
+},
+},
 ["Christos Hardcastle"] = {
 ["hasSeenGossipForNPC"] = {
-["Creature-0-6830-0-81-2409-BE864DE951"] = {
-["508b5963"] = true,
-},
-["Creature-0-6805-0-2-261-F3C80D2E86"] = {
+[261] = {
 ["7b569c1c"] = true,
 },
-["Creature-0-6830-0-11-5514-E7A0A6344D"] = {
-["48e7b49e"] = true,
-},
-["Creature-0-6830-0-11-1347-FFF3DFE595"] = {
-["40525879"] = true,
-},
-["Creature-0-6830-0-24-1572-B61A52AA40"] = {
-["178369ef"] = true,
-},
-["Creature-0-6807-0-24-382-3B3938AE29"] = {
-["39f8b183"] = true,
-},
-["Creature-0-6834-0-20-8931-156333BFA6"] = {
-["06fbd74c"] = true,
-},
-["Creature-0-7075-0-12-234-D3D0123E18"] = {
-["10397724"] = true,
-},
-["Creature-0-6807-0-11-5491-A32C570179"] = {
-["7744cd34"] = true,
-},
-["Creature-0-6805-0-2-240-F3C80D2E86"] = {
-["5f1696d6"] = true,
-},
-["Creature-0-6830-0-11-963-B699F10D59"] = {
-["6b77bad6"] = true,
-},
-["Creature-0-6833-0-63-6491-2A120AF7B8"] = {
-["2b40c50f"] = true,
-},
-["Creature-0-6805-0-2-823-F3C80D2E86"] = {
-["27ebae2e"] = true,
-},
-["Creature-0-7074-0-27-2859-5E68BA7CD6"] = {
-["0ccc5704"] = true,
-},
-["Creature-0-6832-0-23-6171-E96749603E"] = {
-["112a2cd8"] = true,
-},
-["Creature-0-7053-0-10-931-ACDFA20B41"] = {
-["508b5963"] = true,
-},
-["Creature-0-6805-0-2-197-8F8F793313"] = {
-["24a7f3de"] = true,
-},
-["Creature-0-7076-0-16-11026-D70DC76490"] = {
-["199a961c"] = true,
-},
-["Creature-0-7072-0-31-5595-1C30E3885C"] = {
-["1d6e1512"] = true,
-["4b3b4acb"] = true,
-["13626982"] = true,
-},
-["Creature-0-6805-0-2-523-3021296446"] = {
-["11952915"] = true,
-},
-["Creature-0-6805-0-2-1651-F3C80D2E86"] = {
-["2b07eb2a"] = true,
-},
-["Creature-0-6805-0-2-263399-6A1036EBF7"] = {
-["32ce2e35"] = true,
-},
-["Creature-0-7074-0-8-1748-B98498271F"] = {
-["4b12c4ee"] = true,
-},
-["Creature-0-6805-1-33-3649-2C0C0FA101"] = {
-["78142dae"] = true,
-},
-["Creature-0-6807-0-31-2457-AB564D77DB"] = {
-["7b48d92a"] = true,
-},
-["Creature-0-6832-0-23-2457-7CE909227D"] = {
-["7b48d92a"] = true,
-},
-["Creature-0-6807-0-2-415-0B178D174C"] = {
-["70e62a54"] = true,
-},
-["Creature-0-7072-0-31-5149-AA6C176465"] = {
-["7744cd34"] = true,
-},
-["Creature-0-6830-0-11-1651-B699F10D59"] = {
-["2b07eb2a"] = true,
-},
-["Creature-0-6833-0-28-6740-20358C405E"] = {
-["06fbd74c"] = true,
-},
-["Creature-0-7072-0-40-523-EC83E4F2D4"] = {
-["11952915"] = true,
-},
-["Creature-0-7073-0-11-1719-623796EF76"] = {
-["3655b3cd"] = true,
-},
-["Creature-0-6832-0-23-1323-7CE909227D"] = {
-["353f7f60"] = true,
-},
-["Creature-0-7076-0-7-523-2589B7C83F"] = {
-["11952915"] = true,
-},
-["Creature-0-6832-0-4-1571-160CC0A9B8"] = {
-["508b5963"] = true,
-},
-["Creature-0-7052-0-21-352-8A2040A095"] = {
-["5a2fbb30"] = true,
-},
-["Creature-0-6807-0-83-344-E42274EF1E"] = {
-["2e0f0f2b"] = true,
-},
-["Creature-0-6807-0-24-931-3B3938AE29"] = {
-["508b5963"] = true,
-},
-["Creature-0-6830-0-24-1139-CCAE2EC459"] = {
-["7e9c31b6"] = true,
-},
-["Creature-0-7072-0-31-13084-AA6C176465"] = {
-["048eeaf9"] = true,
-},
-["Creature-0-7054-0-22-7944-91E7658F84"] = {
-["2beb2514"] = true,
-},
-["Creature-0-7075-0-2-931-90D95D3A50"] = {
-["508b5963"] = true,
-},
-["Creature-0-6831-0-16-523-3410F1AA15"] = {
-["11952915"] = true,
-},
-["Creature-0-7051-0-8-5511-534ACB9A9C"] = {
-["1e6eb294"] = true,
-},
-["Creature-0-7075-0-12-523-D3D0123E18"] = {
-["11952915"] = true,
-},
-["Creature-0-6834-0-17-332-1900E888D1"] = {
-["06691a44"] = true,
-},
-["Creature-0-7054-0-14-233-2F93B802EE"] = {
-["72e2f94f"] = true,
-},
-["Creature-0-7054-0-14-523-2F93B802EE"] = {
-["11952915"] = true,
-},
-["Creature-0-7073-0-2-352-A7EB36D101"] = {
-["5a2fbb30"] = true,
-},
-["Creature-0-6834-0-20-1287-6718A07F26"] = {
-["11da0d9e"] = true,
-},
-["Creature-0-6830-0-2-523-FBBE7C0681"] = {
-["11952915"] = true,
-},
-["Creature-0-6830-0-11-352-B699F10D59"] = {
-["5a2fbb30"] = true,
-},
-["Creature-0-7051-0-41-5491-D70CC69282"] = {
-["7744cd34"] = true,
-},
-["Creature-0-7075-0-2-263399-346A4861E6"] = {
-["32ce2e35"] = true,
-},
-["Creature-0-6832-0-5-2457-561166140D"] = {
-["7b48d92a"] = true,
-},
-["Creature-0-7073-1-37-4267-41C6F79E6C"] = {
-["508b5963"] = true,
-},
-["Creature-0-7054-1-2-3691-D00C44BBA4"] = {
-["248b7517"] = true,
-},
-["Creature-0-6830-0-11-1430-B699F10D59"] = {
-["29f85344"] = true,
-},
-["Creature-0-7073-0-5-233-99845BF1A9"] = {
-["72e2f94f"] = true,
-},
-["Creature-0-7054-0-22-1573-3AB950230B"] = {
-["1fe82651"] = true,
-},
-["Creature-0-6832-0-5-1289-561166140D"] = {
+[277] = {
 ["10d7dd78"] = true,
 },
-["Creature-0-7054-0-14-253092-2F93B802EE"] = {
-["68197f9d"] = true,
-},
-["Creature-0-7074-0-25-2409-44946E9D55"] = {
-["508b5963"] = true,
-},
-["Creature-0-7072-0-31-11865-AA6C176465"] = {
-["0f5900ff"] = true,
-},
-["Creature-0-7073-0-11-6740-623796EF76"] = {
-["06fbd74c"] = true,
-},
-["Creature-0-6830-1-35-3691-BD75B01722"] = {
-["248b7517"] = true,
-},
-["Creature-0-7076-0-16-5512-D70DC76490"] = {
-["48e7b49e"] = true,
-},
-["Creature-0-6829-1-7-3649-01E2A4937B"] = {
-["78142dae"] = true,
-},
-["Creature-0-6835-0-12-10276-FB181C70C6"] = {
-["785dec64"] = true,
-},
-["Creature-0-7052-0-61-2835-67E9D480CD"] = {
-["508b5963"] = true,
-},
-["Creature-0-6834-0-20-352-6718A07F26"] = {
-["5a2fbb30"] = true,
-},
-["Creature-0-6835-0-12-11146-FB181C70C6"] = {
-["25d904fd"] = true,
-},
-["Creature-0-7073-0-11-2457-623796EF76"] = {
-["7b48d92a"] = true,
-},
-["Creature-0-7052-0-21-5491-8A2040A095"] = {
-["7744cd34"] = true,
-},
-["Creature-0-7073-0-11-1287-623796EF76"] = {
-["11da0d9e"] = true,
-["10d7dd78"] = true,
-},
-["Creature-0-6807-0-24-381-3B3938AE29"] = {
-["32fb44ba"] = true,
-},
-["Creature-0-6807-0-24-341-3B3938AE29"] = {
+[341] = {
 ["05dd0ef4"] = true,
 },
-["Creature-0-6835-0-12-4258-FB181C70C6"] = {
-["2253fbf5"] = true,
+[2832] = {
+["5731b393"] = true,
 },
-["Creature-0-7073-1-37-6491-BDED87D95F"] = {
-["2b40c50f"] = true,
+[7944] = {
+["2beb2514"] = true,
 },
-["Creature-0-6805-0-2-295-F3C80D2E86"] = {
-["06fbd74c"] = true,
+[5396] = {
+["4e1eeb5d"] = true,
 },
-["Creature-0-6835-0-12-5164-FB181C70C6"] = {
-["27ae9293"] = true,
-},
-["Creature-0-7051-0-8-957-534ACB9A9C"] = {
-["34225769"] = true,
-},
-["Creature-0-6807-0-11-1287-A32C570179"] = {
-["10d7dd78"] = true,
-},
-["Creature-0-7051-0-8-5513-534ACB9A9C"] = {
-["65d36f6c"] = true,
-},
-["Creature-0-6830-0-11-957-E7A0A6344D"] = {
-["79e697ae"] = true,
-},
-["Creature-0-7051-0-8-5512-534ACB9A9C"] = {
-["48e7b49e"] = true,
-},
-["Creature-0-7051-0-8-6579-534ACB9A9C"] = {
-["59f4431e"] = true,
-},
-["Creature-0-6835-0-12-6031-FB181C70C6"] = {
-["1605133e"] = true,
-},
-["Creature-0-7073-1-36-4407-DFFA361712"] = {
+[2835] = {
 ["508b5963"] = true,
 },
-["Creature-0-6832-0-23-7232-E96749603E"] = {
-["1e5ff798"] = true,
-},
-["Creature-0-6830-0-11-5512-E7A0A6344D"] = {
-["48e7b49e"] = true,
-},
-["Creature-0-7054-0-14-491-2F93B802EE"] = {
-["5c4497cc"] = true,
-},
-["Creature-0-6805-0-2-491-3021296446"] = {
-["5c4497cc"] = true,
-},
-["Creature-0-7073-0-5-235-99845BF1A9"] = {
+[235] = {
 ["55e4f721"] = true,
 },
-["Creature-0-6830-0-11-1287-B699F10D59"] = {
-["11da0d9e"] = true,
-["10d7dd78"] = true,
+[2327] = {
+["1b1471d1"] = true,
 },
-["Creature-0-6832-0-23-5512-E96749603E"] = {
-["48e7b49e"] = true,
-},
-["Creature-0-6834-0-20-523-C91CB15587"] = {
-["11952915"] = true,
-},
-["Creature-0-6807-0-11-5512-A32C570179"] = {
-["48e7b49e"] = true,
-},
-["Creature-0-6832-0-23-352-7CE909227D"] = {
-["5a2fbb30"] = true,
-},
-["Creature-0-7072-0-31-2784-AA6C176465"] = {
-["66252eeb"] = true,
-},
-["Creature-0-6833-0-28-352-20358C405E"] = {
-["07bfa720"] = true,
-},
-["Creature-0-6805-0-2-1430-F3C80D2E86"] = {
-["29f85344"] = true,
-},
-["Creature-0-6834-0-17-352-1900E888D1"] = {
-["5a2fbb30"] = true,
-["07bfa720"] = true,
-},
-["Creature-0-6831-0-16-253092-B91BA55DC0"] = {
-["68197f9d"] = true,
-},
-["Creature-0-6835-0-2-1289-363D0CC741"] = {
-["10d7dd78"] = true,
-},
-["Creature-0-6807-0-69-931-85FC248ADD"] = {
-["508b5963"] = true,
-},
-["Creature-0-6830-0-11-927-FFF3DFE595"] = {
+[5149] = {
 ["7744cd34"] = true,
 },
-["Creature-0-7074-0-8-352-B98498271F"] = {
-["5a2fbb30"] = true,
+[6171] = {
+["112a2cd8"] = true,
 },
-["Creature-0-7076-0-7-253092-2589B7C83F"] = {
-["68197f9d"] = true,
-},
-["Creature-0-6830-0-24-1684-CCAE2EC459"] = {
-["7f5c6059"] = true,
-},
-["Creature-0-6805-0-2-241-F3C80D2E86"] = {
-["6eab7443"] = true,
-},
-["Creature-0-7076-0-49-1343-568C902CF8"] = {
-["7fb8e7ce"] = true,
-},
-["Creature-0-6805-0-2-927-5CE3D0BE60"] = {
-["7744cd34"] = true,
-},
-["Creature-0-6830-0-11-11867-B699F10D59"] = {
-["20a14c2e"] = true,
-},
-["Creature-0-6832-0-23-957-E96749603E"] = {
-["79e697ae"] = true,
-},
-["Creature-0-7076-0-16-5511-D70DC76490"] = {
-["1e6eb294"] = true,
-},
-["Creature-0-6834-0-32-523-541122199B"] = {
-["11952915"] = true,
-},
-["Creature-0-6834-0-20-656-13D34205DB"] = {
-["31fa9bc2"] = true,
-},
-["Creature-0-7075-0-2-1430-346A4861E6"] = {
-["29f85344"] = true,
-},
-["Creature-0-7074-0-8-2457-B98498271F"] = {
-["747a9246"] = true,
-["7b48d92a"] = true,
-},
-["Creature-0-7076-0-16-1325-A32C570179"] = {
-["1e724569"] = true,
-},
-["Creature-0-7051-0-8-2457-FE3AFF280C"] = {
-["747a9246"] = true,
-},
-["Creature-0-6807-0-11-5511-A32C570179"] = {
-["1e6eb294"] = true,
-},
-["Creature-0-6805-0-2-2329-5CE3D0BE60"] = {
+[2329] = {
 ["77e2dec2"] = true,
 },
-["Creature-0-6807-0-27-264936-9BBC07781D"] = {
-["5ff1db4e"] = true,
-},
-["Creature-0-6832-0-23-6740-7CE909227D"] = {
-["06fbd74c"] = true,
-},
-["Creature-0-6834-0-20-253092-156333BFA6"] = {
-["68197f9d"] = true,
-},
-["Creature-0-6807-0-11-5513-A32C570179"] = {
-["65d36f6c"] = true,
-},
-["Creature-0-7072-0-31-5595-5E1D31EA42"] = {
-["4b3b4acb"] = true,
-["14fda6ee"] = true,
-},
-["Creature-0-6830-0-32-491-4361B2EE92"] = {
-["5c4497cc"] = true,
-},
-["Creature-0-7076-0-16-2457-A32C570179"] = {
+[2457] = {
 ["7b48d92a"] = true,
+["747a9246"] = true,
 },
-["Creature-0-7074-0-8-1289-B98498271F"] = {
-["11da0d9e"] = true,
-["10d7dd78"] = true,
+[10276] = {
+["785dec64"] = true,
 },
-["Creature-0-7075-0-2-1651-346A4861E6"] = {
-["2b07eb2a"] = true,
-},
-["Creature-0-6807-0-11-352-A32C570179"] = {
-["07bfa720"] = true,
-},
-["Creature-0-6807-0-11-957-A32C570179"] = {
-["79e697ae"] = true,
-},
-["Creature-0-6831-0-16-8931-3DDC5CCE49"] = {
-["06fbd74c"] = true,
-},
-["Creature-0-7054-0-67-382-86704D9865"] = {
-["39f8b183"] = true,
-},
-["Creature-0-7053-0-66-523-E15ECD6A48"] = {
+[523] = {
 ["11952915"] = true,
 },
-["Creature-0-6830-0-24-167-CCAE2EC459"] = {
-["43d164ac"] = true,
+[264936] = {
+["5ff1db4e"] = true,
 },
-["Creature-0-7076-0-7-491-2589B7C83F"] = {
+[5164] = {
+["27ae9293"] = true,
+},
+[295] = {
+["06fbd74c"] = true,
+},
+[716] = {
+["3c6f0a28"] = true,
+},
+[4407] = {
+["508b5963"] = true,
+},
+[1684] = {
+["7f5c6059"] = true,
+},
+[1748] = {
+["4b12c4ee"] = true,
+},
+[6706] = {
+["508b5963"] = true,
+},
+[1430] = {
+["29f85344"] = true,
+},
+[1749] = {
+["28acd8f1"] = true,
+},
+[5694] = {
+["7bfe295d"] = true,
+},
+[344] = {
+["2e0f0f2b"] = true,
+},
+[376] = {
+["0dca8d79"] = true,
+},
+[7232] = {
+["1e5ff798"] = true,
+},
+[16227] = {
+["508b5963"] = true,
+},
+[1244] = {
+["04916443"] = true,
+},
+[656] = {
+["31fa9bc2"] = true,
+},
+[197] = {
+["24a7f3de"] = true,
+},
+[275212] = {
+["3fa221e2"] = true,
+},
+[6740] = {
+["06fbd74c"] = true,
+},
+[253092] = {
+["68197f9d"] = true,
+},
+[276235] = {
+["76cc9cdd"] = true,
+},
+[4967] = {
+["7db53c51"] = true,
+},
+[5482] = {
+["622e2a85"] = true,
+["5582a244"] = true,
+},
+[5483] = {
+["353f7f60"] = true,
+},
+[1571] = {
+["508b5963"] = true,
+},
+[2498] = {
+["5eb34d60"] = true,
+},
+[5491] = {
+["7744cd34"] = true,
+},
+[5492] = {
+["7744cd34"] = true,
+},
+[5494] = {
+["11da0d9e"] = true,
+},
+[1573] = {
+["1fe82651"] = true,
+},
+[2501] = {
+["30e78b71"] = true,
+},
+[491] = {
 ["5c4497cc"] = true,
 },
-["Creature-0-7075-0-2-514-346A4861E6"] = {
+[257558] = {
+["169462ab"] = true,
+},
+[5502] = {
+["3f890bd2"] = true,
+},
+[332] = {
+["06691a44"] = true,
+},
+[256730] = {
+["16e4f237"] = true,
+},
+[5511] = {
+["1e6eb294"] = true,
+},
+[5512] = {
+["48e7b49e"] = true,
+},
+[5513] = {
+["65d36f6c"] = true,
+},
+[5514] = {
+["48e7b49e"] = true,
+},
+[1323] = {
+["353f7f60"] = true,
+},
+[823] = {
+["27ebae2e"] = true,
+},
+[167] = {
+["43d164ac"] = true,
+},
+[6031] = {
+["1605133e"] = true,
+},
+[381] = {
+["32fb44ba"] = true,
+},
+[1325] = {
+["1e724569"] = true,
+},
+[15351] = {
+["651ef31d"] = true,
+},
+[7823] = {
+["508b5963"] = true,
+},
+[11026] = {
+["199a961c"] = true,
+},
+[260080] = {
+["5366338b"] = true,
+},
+[68] = {
+["05a65c2c"] = true,
+["42d29d30"] = true,
+["73422d85"] = true,
+["3a45a367"] = true,
+},
+[4258] = {
+["2253fbf5"] = true,
+["64297c30"] = true,
+},
+[13084] = {
+["048eeaf9"] = true,
+},
+[4267] = {
+["508b5963"] = true,
+},
+[1139] = {
+["7e9c31b6"] = true,
+},
+[2910] = {
+["7b858f0c"] = true,
+},
+[2784] = {
+["66252eeb"] = true,
+},
+[2785] = {
+["1c0ecf9c"] = true,
+},
+[270581] = {
+["531e9cf2"] = true,
+},
+[257087] = {
+["77d573a5"] = true,
+},
+[2277] = {
+["0ff0b7c5"] = true,
+},
+[6579] = {
+["59f4431e"] = true,
+},
+[240] = {
+["5f1696d6"] = true,
+},
+[733] = {
+["4a735644"] = true,
+},
+[11865] = {
+["0f5900ff"] = true,
+},
+[2409] = {
+["508b5963"] = true,
+},
+[352] = {
+["5a2fbb30"] = true,
+["07bfa720"] = true,
+},
+[1719] = {
+["3655b3cd"] = true,
+},
+[252085] = {
+["50b4a3f8"] = true,
+},
+[3179] = {
+["2b07eb2a"] = true,
+},
+[2543] = {
+["15fa1d7b"] = true,
+},
+[3691] = {
+["248b7517"] = true,
+},
+[927] = {
+["7744cd34"] = true,
+},
+[11146] = {
+["25d904fd"] = true,
+},
+[256390] = {
+["5ff28b07"] = true,
+},
+[233] = {
+["72e2f94f"] = true,
+},
+[241] = {
+["6eab7443"] = true,
+},
+[1470] = {
+["68d1304c"] = true,
+},
+[514] = {
 ["2bcc9a72"] = true,
 ["49d0a133"] = true,
 },
-["Creature-0-6830-0-32-234-4361B2EE92"] = {
-["10397724"] = true,
+[1343] = {
+["7fb8e7ce"] = true,
 },
-["Creature-0-6807-0-69-342-85FC248ADD"] = {
+[4321] = {
+["508b5963"] = true,
+},
+[1344] = {
+["68b370d1"] = true,
+},
+[738] = {
+["41d73fff"] = true,
+},
+[255897] = {
+["2645e201"] = true,
+},
+[269127] = {
+["0b3b553c"] = true,
+},
+[11867] = {
+["20a14c2e"] = true,
+},
+[1651] = {
+["2b07eb2a"] = true,
+},
+[7937] = {
+["5084deca"] = true,
+},
+[260487] = {
+["7041f5b9"] = true,
+},
+[2859] = {
+["0ccc5704"] = true,
+},
+[1572] = {
+["178369ef"] = true,
+},
+[1347] = {
+["40525879"] = true,
+["401c1117"] = true,
+},
+[3649] = {
+["78142dae"] = true,
+},
+[2432] = {
+["508b5963"] = true,
+},
+[957] = {
+["79e697ae"] = true,
+["34225769"] = true,
+},
+[931] = {
+["508b5963"] = true,
+},
+[963] = {
+["6b77bad6"] = true,
+},
+[928] = {
+["7744cd34"] = true,
+},
+[2094] = {
+["1c8a4547"] = true,
+},
+[342] = {
 ["1cab2c95"] = true,
 },
-["Creature-0-7074-0-8-1287-B98498271F"] = {
+[382] = {
+["39f8b183"] = true,
+},
+[10445] = {
+["1e2a3d43"] = true,
+},
+[1286] = {
+["11da0d9e"] = true,
+},
+[234] = {
+["10397724"] = true,
+},
+[773] = {
+["51c56f10"] = true,
+},
+["o138492"] = {
+["5c5dc634"] = true,
+},
+[1287] = {
+["11da0d9e"] = true,
 ["10d7dd78"] = true,
 },
-["Creature-0-6833-0-28-277-20358C405E"] = {
+[6491] = {
+["2b40c50f"] = true,
+},
+[7766] = {
+["20caefb5"] = true,
+},
+[8931] = {
+["06fbd74c"] = true,
+},
+[3136] = {
+["124fc8e9"] = true,
+},
+[5595] = {
+["1d6e1512"] = true,
+["4af8eec3"] = true,
+["14fda6ee"] = true,
+["73843d74"] = true,
+["13626982"] = true,
+["5ad50877"] = true,
+["4b3b4acb"] = true,
+},
+[1416] = {
+["17ca442d"] = true,
+},
+[1239] = {
+["2a8cff21"] = true,
+},
+[1289] = {
+["11da0d9e"] = true,
 ["10d7dd78"] = true,
 },
-["Creature-0-6830-0-11-1289-B699F10D59"] = {
-["10d7dd78"] = true,
+[1356] = {
+["2948b9b6"] = true,
 },
-["Creature-0-6832-0-23-376-6EC60720FE"] = {
-["0dca8d79"] = true,
+[272450] = {
+["16e93336"] = true,
+},
+[415] = {
+["70e62a54"] = true,
+},
+[6790] = {
+["06fbd74c"] = true,
+},
+[263399] = {
+["32ce2e35"] = true,
+},
+[4631] = {
+["26478ac8"] = true,
+},
+[2916] = {
+["7bc9156c"] = true,
 },
 },
 },
+["Amdam Slickfinger"] = {
+["hasSeenGossipForNPC"] = {
+[197] = {
+["24a7f3de"] = true,
 },
-["profileKeys"] = {
-["Christos Hardcastle"] = "Christos Hardcastle",
+},
+},
 },
 ["global"] = {
 ["startedOnlyDefaultOn"] = true,
 ["Compendium"] = {
 },
+["heardQuestLines"] = {
+["95603:complete"] = true,
+["607:complete"] = true,
+["707:complete"] = true,
+["95119:complete"] = true,
+["197:progress"] = true,
+["95156:complete"] = true,
+["3525:complete"] = true,
+["95122:accept"] = true,
+["95613:accept"] = true,
+["95121:complete"] = true,
+["78823:accept"] = true,
+["95330:accept"] = true,
+["95615:accept"] = true,
+["97130:progress"] = true,
+["95615:complete"] = true,
+["96067:complete"] = true,
+["95799:accept"] = true,
+["206:accept"] = true,
+["94617:accept"] = true,
+["2398:accept"] = true,
+["197:complete"] = true,
+["720:complete"] = true,
+["606:progress"] = true,
+["609:accept"] = true,
+["3525:accept"] = true,
+["738:complete"] = true,
+["3523:accept"] = true,
+["95786:accept"] = true,
+["3636:complete"] = true,
+["208:accept"] = true,
+["94614:accept"] = true,
+["95260:complete"] = true,
+["95384:complete"] = true,
+["2418:accept"] = true,
+["739:accept"] = true,
+["719:accept"] = true,
+["94613:complete"] = true,
+["6626:accept"] = true,
+["94615:accept"] = true,
+["720:accept"] = true,
+["95615:progress"] = true,
+["95983:progress"] = true,
+["95118:complete"] = true,
+["95991:accept"] = true,
+["611:accept"] = true,
+["2198:accept"] = true,
+["298:accept"] = true,
+["95059:accept"] = true,
+["95254:accept"] = true,
+["95121:progress"] = true,
+["610:complete"] = true,
+["5283:accept"] = true,
+["95120:complete"] = true,
+["94618:accept"] = true,
+["95260:accept"] = true,
+["707:accept"] = true,
+["95184:accept"] = true,
+["95156:progress"] = true,
+["95982:accept"] = true,
+["209:progress"] = true,
+["209:complete"] = true,
+["94924:accept"] = true,
+["703:accept"] = true,
+["205:progress"] = true,
+["95799:complete"] = true,
+["95984:accept"] = true,
+["95983:complete"] = true,
+["95219:accept"] = true,
+["96067:accept"] = true,
+["95787:progress"] = true,
+["96063:progress"] = true,
+["95613:complete"] = true,
+["95120:progress"] = true,
+["94615:progress"] = true,
+["5284:accept"] = true,
+["95786:complete"] = true,
+["95943:accept"] = true,
+["95261:accept"] = true,
+["96770:accept"] = true,
+["95603:accept"] = true,
+["95787:complete"] = true,
+["95254:progress"] = true,
+["95123:accept"] = true,
+["94925:accept"] = true,
+["95118:accept"] = true,
+["95120:accept"] = true,
+["96063:complete"] = true,
+["95613:progress"] = true,
+["738:accept"] = true,
+["96773:progress"] = true,
+["95156:accept"] = true,
+["2872:accept"] = true,
+["95121:accept"] = true,
+["2500:accept"] = true,
+["95059:complete"] = true,
+["205:complete"] = true,
+["96063:accept"] = true,
+["96773:accept"] = true,
+["3523:progress"] = true,
+["95119:accept"] = true,
+["3523:complete"] = true,
+["607:progress"] = true,
+["94615:complete"] = true,
+["606:complete"] = true,
+["610:progress"] = true,
+["721:accept"] = true,
+},
+},
+["profileKeys"] = {
+["Aduum Nightwood"] = "Aduum Nightwood",
+["Christos Hardcastle"] = "Christos Hardcastle",
+["Amdam Slickfinger"] = "Amdam Slickfinger",
+["Adamancy Highshaft"] = "Adamancy Highshaft",
 },
 ["profiles"] = {
+["Aduum Nightwood"] = {
+["Developer"] = {
+},
+},
 ["Christos Hardcastle"] = {
+["Developer"] = {
+},
+},
+["Amdam Slickfinger"] = {
+["Developer"] = {
+},
+},
+["Adamancy Highshaft"] = {
 ["Developer"] = {
 },
 },

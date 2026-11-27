@@ -1,17 +1,6 @@
-VER 3 0100000000000004 " " "134400"
-#showtooltip
-/cast Seal of Fury
-/cast Judgement
-/script UIErrorsFrame:Clear()
-END
-VER 3 0100000000000005 " " "134400"
-#showtooltip
-/cast [@mouseover,help,nodead][help,nodead][@player] Lay on Hands
-/script UIErrorsFrame:Clear()
-END
 VER 3 0100000000000002 " " "134400"
 #showtooltip
-/cast [@mouseover,help,nodead][help,nodead][@player] Purify
+/cast [@mouseover,help,nodead][help,nodead][@player] Cleanse
 /script UIErrorsFrame:Clear()
 END
 VER 3 0100000000000006 " " "134400"
@@ -33,5 +22,21 @@ END
 VER 3 0100000000000003 " " "134400"
 #showtooltip
 /cast [@mouseover,help,nodead][help,nodead][@player] Blessing of Protection
+/script UIErrorsFrame:Clear()
+END
+VER 3 010000000000000A " " "134400"
+#showtooltip
+/cast [mod:alt,known:Swift Judgement] Swift Judgement; Judgement
+/script UIErrorsFrame:Clear()
+END
+VER 3 0100000000000004 " " "134400"
+#showtooltip
+/cast Seal of Fury
+/cast Judgement
+/script UIErrorsFrame:Clear()
+END
+VER 3 0100000000000005 " " "134400"
+#showtooltip
+/cast [@mouseover,help,nodead][help,nodead][@player] Lay on Hands
 /script UIErrorsFrame:Clear()
 END

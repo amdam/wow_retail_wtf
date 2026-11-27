@@ -22,3 +22,4 @@ Blizzard_ChallengesUI: enabled
 Blizzard_WeeklyRewards: enabled
 Blizzard_EncounterJournal: enabled
 QuestieDB: enabled
+GuildMap: disabled

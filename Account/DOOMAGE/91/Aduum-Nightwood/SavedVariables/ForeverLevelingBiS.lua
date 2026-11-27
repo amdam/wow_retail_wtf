@@ -1,0 +1,4 @@
+
+ForeverLevelingBiSChar = {
+["key"] = "Aduum Nightwood-",
+}

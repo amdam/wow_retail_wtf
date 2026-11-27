@@ -1,45 +1,53 @@
 
 BAGANATOR_CONFIG = {
+["Version"] = 1,
 ["CharacterSpecific"] = {
 ["sort_ignore_bank_slots_count"] = {
 ["Christos Hardcastle-PvE"] = 0,
 },
+["currencies_tracked_imported"] = {
+},
+["currencies_tracked"] = {
+["Adamancy Highshaft-PvE"] = {
+},
+["Amdam Slickfinger-PvE"] = {
+},
+["Christos Hardcastle-PvE"] = {
+},
+["Aduum Nightwood-PvE"] = {
+},
+},
 ["sort_ignore_slots_count_2"] = {
 ["Christos Hardcastle-PvE"] = 0,
 },
-["currencies_tracked"] = {
-["Christos Hardcastle-PvE"] = {
 },
-},
-["currencies_tracked_imported"] = {
-},
-},
-["Version"] = 1,
 ["Profiles"] = {
 ["DEFAULT"] = {
 ["guild_view_width"] = 14,
 ["junk_plugin"] = "poor_quality",
 ["reduce_spacing"] = false,
-["upgrade_plugin"] = "none",
+["upgrade_plugin"] = "forever_leveling_bis",
 ["automatic_categories_added"] = {
 ["default_auto_recents"] = true,
-["default_miscellaneous"] = true,
+["default_questitem"] = true,
 ["default_armor"] = true,
 ["default_junk"] = true,
 ["default_projectile"] = true,
 ["default_weapon"] = true,
 ["default_other"] = true,
+["default_spell_reagent"] = true,
 ["default_quiver"] = true,
 ["default_reagent"] = true,
 ["default_special_empty"] = true,
 ["default_consumable"] = true,
 ["default_tradegoods"] = true,
+["default_keyring"] = true,
 ["default_recipe"] = true,
 ["default_auto_equipment_sets"] = true,
 ["default_container"] = true,
 ["default_hearthstone"] = true,
 ["default_key"] = true,
-["default_questitem"] = true,
+["default_miscellaneous"] = true,
 },
 ["show_search_box"] = true,
 ["debug_categories_search"] = false,
@@ -52,17 +60,18 @@ BAGANATOR_CONFIG = {
 ["item_upgrade"] = true,
 ["guild_bank"] = false,
 ["auction_house"] = false,
-["forge_of_bonds"] = false,
+["trade_partner"] = false,
 ["tradeskill"] = false,
 ["character_panel"] = false,
 ["scrapping_machine"] = true,
 ["item_interaction"] = true,
 ["mail"] = false,
 ["sockets"] = false,
-["trade_partner"] = false,
+["forge_of_bonds"] = false,
 ["bank"] = true,
 },
 ["icon_corners_auto_insert_applied"] = {
+["forever_leveling_bis"] = true,
 ["bag_type"] = true,
 },
 ["migrated_sort_method"] = true,
@@ -89,6 +98,7 @@ BAGANATOR_CONFIG = {
 "default_auto_equipment_sets",
 "default_weapon",
 "default_armor",
+"default_spell_reagent",
 "__end",
 "_2",
 "default_reagent",
@@ -100,6 +110,9 @@ BAGANATOR_CONFIG = {
 "default_quiver",
 "default_key",
 "default_miscellaneous",
+"_3",
+"default_keyring",
+"__end",
 "default_other",
 "----",
 "default_junk",
@@ -112,6 +125,7 @@ BAGANATOR_CONFIG = {
 ["category_sort_method"] = "type",
 ["sort_start_at_bottom"] = false,
 ["icon_top_right_corner_array"] = {
+"forever_leveling_bis",
 },
 ["icon_bottom_right_corner_array"] = {
 "quantity",
@@ -131,6 +145,9 @@ BAGANATOR_CONFIG = {
 ["1"] = {
 ["name"] = "EQUIPMENT",
 },
+["3"] = {
+["name"] = "KEYRING",
+},
 ["2"] = {
 ["name"] = "CRAFTING",
 },
@@ -140,19 +157,22 @@ BAGANATOR_CONFIG = {
 },
 ["bag_empty_space_at_top"] = false,
 ["category_horizontal_spacing_2"] = 0.3,
-["category_default_import"] = 1,
+["category_default_import"] = 3,
 ["debug_categories"] = false,
 ["character_bank_current_tab"] = 1,
-["currencies_tracked_imported"] = 0,
-["currency_headers_collapsed"] = {
+["icon_bottom_left_corner_array"] = {
+"bag_type",
+"equipment_set",
 },
-["junk_plugin_ignored"] = {
+["custom_categories"] = {
+},
+["category_group_empty_slots"] = true,
+["guild_current_tab"] = 1,
+["icon_equipment_set_border"] = true,
+["saved_searches"] = {
 },
 ["currencies_tracked"] = {
 },
-["saved_searches"] = {
-},
-["lock_frames"] = false,
 ["category_modifications"] = {
 },
 ["warband_bank_view_width"] = 14,
@@ -161,42 +181,21 @@ BAGANATOR_CONFIG = {
 ["view_type"] = "unset",
 ["bank_current_tab"] = 1,
 ["icon_text_quality_colors"] = true,
-["character_bank_view_width"] = 14,
+["bag_icon_size"] = 37,
 ["icon_text_font_size"] = 14,
-["bag_view_type"] = "category",
-["setting_anchors"] = false,
+["sort_ignore_bank_slots_count"] = 0,
+["sort_ignore_slots_count_2"] = 0,
 ["disabled_skins"] = {
 },
-["sort_ignore_slots_count_2"] = 0,
-["sort_ignore_bank_slots_count"] = 0,
-["category_section_toggled"] = {
-},
-["character_select_position"] = {
-"RIGHT",
-"Baganator_CategoryViewBackpackViewFrameellesmereui",
-"LEFT",
-0,
-0,
-},
-["debug_keywords"] = false,
-["new_items_flashing"] = true,
-["auto_sort_on_open"] = false,
-["category_migration"] = 5,
-["show_buttons_on_alt"] = false,
-["bag_view_show_bag_slots"] = true,
-["debug_timers"] = false,
-["guild_view_dialog_position"] = {
-"BOTTOM",
-"Baganator_GuildViewFrame",
-"TOP",
-0,
-0,
+["setting_anchors"] = false,
+["upgrade_plugin_ignored"] = {
 },
 ["bag_view_position"] = {
 "BOTTOMRIGHT",
--343.3336181640625,
-456.1106872558594,
+-258.8914794921875,
+371.6664123535156,
 },
+["debug_keywords"] = false,
 ["skins"] = {
 ["blizzard"] = {
 ["no_frame_borders"] = false,
@@ -213,11 +212,43 @@ BAGANATOR_CONFIG = {
 ["empty_slot_background"] = false,
 },
 },
-["upgrade_plugin_ignored"] = {
+["guild_view_dialog_position"] = {
+"BOTTOM",
+"Baganator_GuildViewFrame",
+"TOP",
+0,
+0,
+},
+["auto_sort_on_open"] = false,
+["debug_timers"] = false,
+["bag_view_show_bag_slots"] = true,
+["show_buttons_on_alt"] = false,
+["category_migration"] = 5,
+["buttons"] = {
+["allCharacters"] = "default",
+["guild"] = "hide",
+["lockItems"] = "hide",
+["toggleGrouping"] = "hide",
+["transfer"] = "default",
+["sort"] = "default",
+["customise"] = "default",
+["swap"] = "hide",
+["bagSlots"] = "default",
+["bank"] = "default",
+},
+["new_items_flashing"] = true,
+["character_select_position"] = {
+"RIGHT",
+"Baganator_CategoryViewBackpackViewFrameellesmereui",
+"LEFT",
+0,
+0,
+},
+["category_section_toggled"] = {
 },
 ["show_sort_button_2"] = true,
 ["bag_view_width"] = 12,
-["bag_icon_size"] = 37,
+["bag_view_type"] = "category",
 ["currency_panel_position"] = {
 "RIGHT",
 "Baganator_CategoryViewBackpackViewFrameellesmereui",
@@ -225,15 +256,13 @@ BAGANATOR_CONFIG = {
 0,
 0,
 },
-["icon_equipment_set_border"] = true,
-["guild_current_tab"] = 1,
-["category_group_empty_slots"] = true,
-["custom_categories"] = {
+["lock_frames"] = false,
+["character_bank_view_width"] = 14,
+["junk_plugin_ignored"] = {
 },
-["icon_bottom_left_corner_array"] = {
-"bag_type",
-"equipment_set",
+["currency_headers_collapsed"] = {
 },
+["currencies_tracked_imported"] = 0,
 },
 },
 }

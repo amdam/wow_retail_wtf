@@ -29,7 +29,7 @@ GuildMapDB = {
 ["dynamic_level_filter"] = false,
 ["showPlayersLayer"] = false,
 ["displayHealth"] = false,
-["showRanks"] = false,
 ["stealth"] = false,
 ["raceFilter"] = false,
+["showRanks"] = false,
 }
