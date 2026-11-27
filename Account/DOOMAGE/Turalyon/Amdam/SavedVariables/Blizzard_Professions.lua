@@ -5,7 +5,7 @@ g_professionsSpecsSelectedTabs = {
 [2879] = 950,
 [2881] = 983,
 [2916] = 1107,
-[2914] = 1139,
+[2914] = 1136,
 }
 g_professionsSpecsSelectedPaths = {
 [1107] = 105566,
@@ -14,6 +14,7 @@ g_professionsSpecsSelectedPaths = {
 [603] = 57341,
 [946] = 101953,
 [950] = 98600,
+[1136] = 106901,
 [951] = 98666,
 [352] = 28607,
 [983] = 100109,

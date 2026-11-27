@@ -27,59 +27,59 @@ WQTrackerDB = {
 ["Adreya - Bloodscalp"] = "Default",
 ["Drunkan - Turalyon"] = "Default",
 ["Ninjee - Whisperwind"] = "Default",
-["Caseann - Turalyon"] = "Default",
+["Fife - The Forgotten Coast"] = "Default",
 ["Frake - Turalyon"] = "Default",
 ["Adonis - Turalyon"] = "Default",
 ["Asaam - Turalyon"] = "Default",
-["Brewenjoyer - Turalyon"] = "Default",
+["Luthro - Turalyon"] = "Default",
 ["Adrid - Turalyon"] = "Default",
 ["Dugan - Turalyon"] = "Default",
 ["Taybae - Turalyon"] = "Default",
-["Luthro - Turalyon"] = "Default",
+["Brewenjoyer - Turalyon"] = "Default",
 ["Tupac - Turalyon"] = "Default",
-["Fife - The Forgotten Coast"] = "Default",
+["Caseann - Turalyon"] = "Default",
 ["Fredus - Turalyon"] = "Default",
 },
 ["profiles"] = {
 ["Default"] = {
 ["TutorialTracker"] = 2,
 ["world_map_hubscale"] = {
+[2537] = 0.85,
 [875] = 0.9,
-[2274] = 0.95,
 [947] = 1,
-[1978] = 0.85,
+[619] = 0.3,
 [1550] = 1,
 [876] = 0.9,
-[619] = 0.3,
-[2537] = 0.85,
+[1978] = 0.85,
+[2274] = 0.95,
 },
 ["world_map_hubenabled"] = {
+[2537] = true,
 [875] = true,
-[2274] = true,
 [947] = true,
-[1978] = true,
+[619] = true,
 [1550] = true,
 [876] = true,
-[619] = true,
-[2537] = true,
+[1978] = true,
+[2274] = true,
 },
 ["player_names"] = {
-["Player-3685-0E99D803"] = {
-["class"] = "PRIEST",
-["name"] = "Powerpriest",
+["Player-3685-0D056B5D"] = {
+["class"] = "DEATHKNIGHT",
+["name"] = "Asaam",
 ["realm"] = "Turalyon",
 },
-["Player-3685-0EBE2885"] = {
-["class"] = "PRIEST",
-["name"] = "Brewenjoyer",
+["Player-3685-0717BEFC"] = {
+["class"] = "HUNTER",
+["name"] = "Adrid",
 ["realm"] = "Turalyon",
 },
-["Player-3685-0ECDE0E1"] = {
-["class"] = "ROGUE",
-["name"] = "Frake",
+["Player-3685-0A7F3116"] = {
+["class"] = "SHAMAN",
+["name"] = "Dreg",
 ["realm"] = "Turalyon",
 },
-["Player-3685-0EBE55E4"] = {
+["Player-3685-0EBE55BE"] = {
 ["class"] = "SHAMAN",
 ["name"] = "Brewenjoyer",
 ["realm"] = "Turalyon",
@@ -89,9 +89,9 @@ WQTrackerDB = {
 ["name"] = "Adaam",
 ["realm"] = "Turalyon",
 },
-["Player-3685-0ECD2195"] = {
-["class"] = "DRUID",
-["name"] = "Donnd",
+["Player-3685-0EBE5642"] = {
+["class"] = "SHAMAN",
+["name"] = "Brewenjoyer",
 ["realm"] = "Turalyon",
 },
 ["Player-3685-0DFC95BB"] = {
@@ -104,14 +104,14 @@ WQTrackerDB = {
 ["name"] = "Caseann",
 ["realm"] = "Turalyon",
 },
-["Player-55-028A5CCC"] = {
+["Player-3685-0E99D803"] = {
 ["class"] = "PRIEST",
-["name"] = "Experiment",
-["realm"] = "Whisperwind",
+["name"] = "Powerpriest",
+["realm"] = "Turalyon",
 },
-["Player-3685-099FD3E3"] = {
-["class"] = "PRIEST",
-["name"] = "Abel",
+["Player-3685-0EBE448E"] = {
+["class"] = "SHAMAN",
+["name"] = "Brewenjoyer",
 ["realm"] = "Turalyon",
 },
 ["Player-3685-0EBE564F"] = {
@@ -119,24 +119,24 @@ WQTrackerDB = {
 ["name"] = "Brewenjoyer",
 ["realm"] = "Turalyon",
 },
-["Player-3685-0EBE5642"] = {
-["class"] = "SHAMAN",
-["name"] = "Brewenjoyer",
-["realm"] = "Turalyon",
-},
-["Player-3685-0A7F3116"] = {
-["class"] = "SHAMAN",
-["name"] = "Dreg",
-["realm"] = "Turalyon",
-},
-["Player-3685-0EBE2877"] = {
-["class"] = "PRIEST",
-["name"] = "Brewenjoyer",
-["realm"] = "Turalyon",
-},
 ["Player-3685-0EBE4479"] = {
 ["class"] = "SHAMAN",
 ["name"] = "Brewenjoyer",
+["realm"] = "Turalyon",
+},
+["Player-3685-099FD3E3"] = {
+["class"] = "PRIEST",
+["name"] = "Abel",
+["realm"] = "Turalyon",
+},
+["Player-3685-0EBE5595"] = {
+["class"] = "SHAMAN",
+["name"] = "Brewenjoyer",
+["realm"] = "Turalyon",
+},
+["Player-3685-0EC4EEC1"] = {
+["class"] = "PRIEST",
+["name"] = "Ezray",
 ["realm"] = "Turalyon",
 },
 ["Player-3685-0ECDE0D6"] = {
@@ -149,42 +149,7 @@ WQTrackerDB = {
 ["name"] = "Fredus",
 ["realm"] = "Turalyon",
 },
-["Player-3685-0EBE448E"] = {
-["class"] = "SHAMAN",
-["name"] = "Brewenjoyer",
-["realm"] = "Turalyon",
-},
-["Player-3685-0EC41CD1"] = {
-["class"] = "DEATHKNIGHT",
-["name"] = "Dugan",
-["realm"] = "Turalyon",
-},
-["Player-55-02405283"] = {
-["class"] = "ROGUE",
-["name"] = "Ninjee",
-["realm"] = "Whisperwind",
-},
-["Player-3685-0E75565A"] = {
-["class"] = "DRUID",
-["name"] = "Fernie",
-["realm"] = "Turalyon",
-},
-["Player-3685-0EBE5588"] = {
-["class"] = "SHAMAN",
-["name"] = "Brewenjoyer",
-["realm"] = "Turalyon",
-},
-["Player-1185-0D2880F2"] = {
-["class"] = "PRIEST",
-["name"] = "Jeryn",
-["realm"] = "Bloodscalp",
-},
-["Player-3685-0EC4EEC1"] = {
-["class"] = "PRIEST",
-["name"] = "Ezray",
-["realm"] = "Turalyon",
-},
-["Player-3685-0EBE55CE"] = {
+["Player-3685-0EBE55EF"] = {
 ["class"] = "SHAMAN",
 ["name"] = "Brewenjoyer",
 ["realm"] = "Turalyon",
@@ -194,25 +159,60 @@ WQTrackerDB = {
 ["name"] = "Kayne",
 ["realm"] = "Turalyon",
 },
-["Player-3685-0EBE447E"] = {
+["Player-55-02405283"] = {
+["class"] = "ROGUE",
+["name"] = "Ninjee",
+["realm"] = "Whisperwind",
+},
+["Player-3685-0E7B47C1"] = {
+["class"] = "DEMONHUNTER",
+["name"] = "Adonis",
+["realm"] = "Turalyon",
+},
+["Player-3685-0EBE5588"] = {
 ["class"] = "SHAMAN",
 ["name"] = "Brewenjoyer",
 ["realm"] = "Turalyon",
 },
-["Player-3685-0EBE55AA"] = {
+["Player-3685-09491807"] = {
+["class"] = "DRUID",
+["name"] = "Christoff",
+["realm"] = "Turalyon",
+},
+["Player-3685-0ECD2195"] = {
+["class"] = "DRUID",
+["name"] = "Donnd",
+["realm"] = "Turalyon",
+},
+["Player-3685-0EBE55CE"] = {
 ["class"] = "SHAMAN",
 ["name"] = "Brewenjoyer",
 ["realm"] = "Turalyon",
 },
-["Player-1185-0D28815F"] = {
-["class"] = "HUNTER",
-["name"] = "Wake",
+["Player-3685-0EC41CD1"] = {
+["class"] = "DEATHKNIGHT",
+["name"] = "Dugan",
+["realm"] = "Turalyon",
+},
+["Player-3685-0E75565A"] = {
+["class"] = "DRUID",
+["name"] = "Fernie",
+["realm"] = "Turalyon",
+},
+["Player-3685-0EBE5599"] = {
+["class"] = "SHAMAN",
+["name"] = "Brewenjoyer",
+["realm"] = "Turalyon",
+},
+["Player-3685-0EBE288E"] = {
+["class"] = "PRIEST",
+["name"] = "Brewenjoyer",
+["realm"] = "Turalyon",
+},
+["Player-1185-0D2880F2"] = {
+["class"] = "PRIEST",
+["name"] = "Jeryn",
 ["realm"] = "Bloodscalp",
-},
-["Player-3685-0E7AA059"] = {
-["class"] = "PALADIN",
-["name"] = "Tupac",
-["realm"] = "Turalyon",
 },
 ["Player-3685-0ACADE27"] = {
 ["class"] = "WARLOCK",
@@ -229,9 +229,9 @@ WQTrackerDB = {
 ["name"] = "Adonis",
 ["realm"] = "Turalyon",
 },
-["Player-3685-0EBE5663"] = {
-["class"] = "SHAMAN",
-["name"] = "Brewenjoyer",
+["Player-3685-07180DDD"] = {
+["class"] = "MONK",
+["name"] = "Drunkan",
 ["realm"] = "Turalyon",
 },
 ["Player-3685-0EBE55FF"] = {
@@ -239,9 +239,9 @@ WQTrackerDB = {
 ["name"] = "Brewenjoyer",
 ["realm"] = "Turalyon",
 },
-["Player-3685-0EBE44A0"] = {
-["class"] = "SHAMAN",
-["name"] = "Brewenjoyer",
+["Player-3685-0A95F80C"] = {
+["class"] = "DEMONHUNTER",
+["name"] = "Kaydan",
 ["realm"] = "Turalyon",
 },
 ["Player-3685-0EBA63C5"] = {
@@ -264,20 +264,20 @@ WQTrackerDB = {
 ["name"] = "Brewenjoyer",
 ["realm"] = "Turalyon",
 },
-["Player-1185-0D61B051"] = {
-["class"] = "DEATHKNIGHT",
-["name"] = "Adreya",
-["realm"] = "Bloodscalp",
+["Player-3685-0EBE44A0"] = {
+["class"] = "SHAMAN",
+["name"] = "Brewenjoyer",
+["realm"] = "Turalyon",
 },
 ["Player-3685-0ECCF26A"] = {
 ["class"] = "DRUID",
 ["name"] = "Luthro",
 ["realm"] = "Turalyon",
 },
-["Player-3685-0EBE287E"] = {
-["class"] = "PALADIN",
-["name"] = "Brewenjoyer",
-["realm"] = "Turalyon",
+["Player-71-07A8DA5F"] = {
+["class"] = "MAGE",
+["name"] = "Fife",
+["realm"] = "The Forgotten Coast",
 },
 ["Player-3685-0EBE565A"] = {
 ["class"] = "SHAMAN",
@@ -289,39 +289,39 @@ WQTrackerDB = {
 ["name"] = "Brewenjoyer",
 ["realm"] = "Turalyon",
 },
-["Player-71-07A8DA5F"] = {
-["class"] = "MAGE",
-["name"] = "Fife",
-["realm"] = "The Forgotten Coast",
-},
-["Player-3685-0A95F80C"] = {
-["class"] = "DEMONHUNTER",
-["name"] = "Kaydan",
-["realm"] = "Turalyon",
-},
-["Player-3685-07180DDD"] = {
-["class"] = "MONK",
-["name"] = "Drunkan",
-["realm"] = "Turalyon",
-},
-["Player-3685-0EBE288E"] = {
-["class"] = "PRIEST",
+["Player-3685-0EBE287E"] = {
+["class"] = "PALADIN",
 ["name"] = "Brewenjoyer",
 ["realm"] = "Turalyon",
 },
-["Player-3685-0EBE5599"] = {
+["Player-1185-0D61B051"] = {
+["class"] = "DEATHKNIGHT",
+["name"] = "Adreya",
+["realm"] = "Bloodscalp",
+},
+["Player-3685-0EBE5663"] = {
 ["class"] = "SHAMAN",
 ["name"] = "Brewenjoyer",
 ["realm"] = "Turalyon",
 },
-["Player-3685-09491807"] = {
-["class"] = "DRUID",
-["name"] = "Christoff",
+["Player-1185-0D28815F"] = {
+["class"] = "HUNTER",
+["name"] = "Wake",
+["realm"] = "Bloodscalp",
+},
+["Player-3685-0EBE55AA"] = {
+["class"] = "SHAMAN",
+["name"] = "Brewenjoyer",
 ["realm"] = "Turalyon",
 },
-["Player-3685-0E7B47C1"] = {
-["class"] = "DEMONHUNTER",
-["name"] = "Adonis",
+["Player-3685-0E7AA059"] = {
+["class"] = "PALADIN",
+["name"] = "Tupac",
+["realm"] = "Turalyon",
+},
+["Player-3685-0EBE447E"] = {
+["class"] = "SHAMAN",
+["name"] = "Brewenjoyer",
 ["realm"] = "Turalyon",
 },
 ["Player-3685-0EBE2870"] = {
@@ -334,8 +334,8 @@ WQTrackerDB = {
 ["name"] = "Adamantium",
 ["realm"] = "Turalyon",
 },
-["Player-3685-0EBE5595"] = {
-["class"] = "SHAMAN",
+["Player-3685-0EBE2877"] = {
+["class"] = "PRIEST",
 ["name"] = "Brewenjoyer",
 ["realm"] = "Turalyon",
 },
@@ -349,9 +349,9 @@ WQTrackerDB = {
 ["name"] = "Brewenjoyer",
 ["realm"] = "Turalyon",
 },
-["Player-3685-0EBE55EF"] = {
-["class"] = "SHAMAN",
-["name"] = "Brewenjoyer",
+["Player-3685-0ECDE0E1"] = {
+["class"] = "ROGUE",
+["name"] = "Frake",
 ["realm"] = "Turalyon",
 },
 ["Player-3685-0722C2B9"] = {
@@ -359,7 +359,7 @@ WQTrackerDB = {
 ["name"] = "Amdam",
 ["realm"] = "Turalyon",
 },
-["Player-3685-0EBE55BE"] = {
+["Player-3685-0EBE55E4"] = {
 ["class"] = "SHAMAN",
 ["name"] = "Brewenjoyer",
 ["realm"] = "Turalyon",
@@ -369,15 +369,15 @@ WQTrackerDB = {
 ["name"] = "Adamn",
 ["realm"] = "Turalyon",
 },
-["Player-3685-0717BEFC"] = {
-["class"] = "HUNTER",
-["name"] = "Adrid",
+["Player-3685-0EBE2885"] = {
+["class"] = "PRIEST",
+["name"] = "Brewenjoyer",
 ["realm"] = "Turalyon",
 },
-["Player-3685-0D056B5D"] = {
-["class"] = "DEATHKNIGHT",
-["name"] = "Asaam",
-["realm"] = "Turalyon",
+["Player-55-028A5CCC"] = {
+["class"] = "PRIEST",
+["name"] = "Experiment",
+["realm"] = "Whisperwind",
 },
 },
 ["clicked_order_by_once"] = true,
@@ -392,72 +392,73 @@ WQTrackerDB = {
 ["talking_heads_heard"] = {
 [300618] = true,
 [305184] = true,
+[305193] = true,
 [300617] = true,
-[0] = true,
+[305188] = true,
 [305192] = true,
 [305187] = true,
-[305188] = true,
+[0] = true,
 },
 ["quests_tracked"] = {
-["Player-3685-0E99D803"] = {
+["Player-3685-0D056B5D"] = {
 },
-["Player-3685-0EBE2885"] = {
+["Player-3685-0717BEFC"] = {
 },
-["Player-3685-0ECDE0E1"] = {
+["Player-3685-0A7F3116"] = {
 },
-["Player-3685-0EBE55E4"] = {
+["Player-3685-0EBE55BE"] = {
 },
 ["Player-3685-0E6E79DF"] = {
 },
-["Player-3685-0ECD2195"] = {
+["Player-3685-0EBE5642"] = {
 },
 ["Player-3685-0DFC95BB"] = {
 },
 ["Player-3685-0EC5CF78"] = {
 },
-["Player-55-028A5CCC"] = {
+["Player-3685-0E99D803"] = {
 },
-["Player-3685-099FD3E3"] = {
+["Player-3685-0EBE448E"] = {
 },
 ["Player-3685-0EBE564F"] = {
 },
-["Player-3685-0EBE5642"] = {
-},
-["Player-3685-0A7F3116"] = {
-},
-["Player-3685-0EBE2877"] = {
-},
 ["Player-3685-0EBE4479"] = {
+},
+["Player-3685-099FD3E3"] = {
+},
+["Player-3685-0EBE5595"] = {
+},
+["Player-3685-0EC4EEC1"] = {
 },
 ["Player-3685-0ECDE0D6"] = {
 },
 ["Player-3685-0ECEA118"] = {
 },
-["Player-3685-0EBE448E"] = {
-},
-["Player-3685-0EC41CD1"] = {
-},
-["Player-55-02405283"] = {
-},
-["Player-3685-0E75565A"] = {
-},
-["Player-3685-0EBE5588"] = {
-},
-["Player-1185-0D2880F2"] = {
-},
-["Player-3685-0EC4EEC1"] = {
-},
-["Player-3685-0EBE55CE"] = {
+["Player-3685-0EBE55EF"] = {
 },
 ["Player-3685-0990B6B7"] = {
 },
-["Player-3685-0EBE447E"] = {
+["Player-55-02405283"] = {
 },
-["Player-3685-0EBE55AA"] = {
+["Player-3685-0E7B47C1"] = {
 },
-["Player-1185-0D28815F"] = {
+["Player-3685-0EBE5588"] = {
 },
-["Player-3685-0E7AA059"] = {
+["Player-3685-09491807"] = {
+},
+["Player-3685-0ECD2195"] = {
+},
+["Player-3685-0EBE55CE"] = {
+},
+["Player-3685-0EC41CD1"] = {
+},
+["Player-3685-0E75565A"] = {
+},
+["Player-3685-0EBE5599"] = {
+},
+["Player-3685-0EBE288E"] = {
+},
+["Player-1185-0D2880F2"] = {
 },
 ["Player-3685-0ACADE27"] = {
 },
@@ -465,11 +466,11 @@ WQTrackerDB = {
 },
 ["Player-3685-0EBFE1C9"] = {
 },
-["Player-3685-0EBE5663"] = {
+["Player-3685-07180DDD"] = {
 },
 ["Player-3685-0EBE55FF"] = {
 },
-["Player-3685-0EBE44A0"] = {
+["Player-3685-0A95F80C"] = {
 },
 ["Player-3685-0EBA63C5"] = {
 },
@@ -479,51 +480,51 @@ WQTrackerDB = {
 },
 ["Player-3685-0EBE55D8"] = {
 },
-["Player-1185-0D61B051"] = {
+["Player-3685-0EBE44A0"] = {
 },
 ["Player-3685-0ECCF26A"] = {
 },
-["Player-3685-0EBE287E"] = {
+["Player-71-07A8DA5F"] = {
 },
 ["Player-3685-0EBE565A"] = {
 },
 ["Player-3685-0EBE2896"] = {
 },
-["Player-71-07A8DA5F"] = {
+["Player-3685-0EBE287E"] = {
 },
-["Player-3685-0A95F80C"] = {
+["Player-1185-0D61B051"] = {
 },
-["Player-3685-07180DDD"] = {
+["Player-3685-0EBE5663"] = {
 },
-["Player-3685-0EBE288E"] = {
+["Player-1185-0D28815F"] = {
 },
-["Player-3685-0EBE5599"] = {
+["Player-3685-0EBE55AA"] = {
 },
-["Player-3685-09491807"] = {
+["Player-3685-0E7AA059"] = {
 },
-["Player-3685-0E7B47C1"] = {
+["Player-3685-0EBE447E"] = {
 },
 ["Player-3685-0EBE2870"] = {
 },
 ["Player-3685-0E99C27F"] = {
 },
-["Player-3685-0EBE5595"] = {
+["Player-3685-0EBE2877"] = {
 },
 ["Player-3685-0717C7FF"] = {
 },
 ["Player-3685-0EBE559D"] = {
 },
-["Player-3685-0EBE55EF"] = {
+["Player-3685-0ECDE0E1"] = {
 },
 ["Player-3685-0722C2B9"] = {
 },
-["Player-3685-0EBE55BE"] = {
+["Player-3685-0EBE55E4"] = {
 },
 ["Player-3685-0722B5D5"] = {
 },
-["Player-3685-0717BEFC"] = {
+["Player-3685-0EBE2885"] = {
 },
-["Player-3685-0D056B5D"] = {
+["Player-55-028A5CCC"] = {
 },
 },
 ["quests_all_characters"] = {
@@ -539,12 +540,7 @@ WQTrackerDB = {
 },
 ["Player-3685-099FD3E3"] = {
 },
-["Player-3685-09491807"] = {
-[91490] = {
-["expireAt"] = 1785099615,
-["rewardAmount"] = "|cff2292FF151",
-["rewardTexture"] = "Interface\\ICONS\\INV_Shoulder_25",
-},
+["Player-3685-0ACADE27"] = {
 },
 ["Player-3685-0ECDE0E1"] = {
 },
@@ -554,29 +550,44 @@ WQTrackerDB = {
 },
 ["Player-3685-0EC4EEC1"] = {
 },
-["Player-3685-0717C7FF"] = {
+["Player-3685-0EC41CD1"] = {
 },
 ["Player-3685-0990B6B7"] = {
 },
 ["Player-3685-0722C2B9"] = {
-[92121] = {
-["expireAt"] = 1792130437,
+},
+["Player-3685-0717C7FF"] = {
+[91804] = {
+["expireAt"] = 1793793690,
+["rewardAmount"] = "|cff2292FF269",
+["rewardTexture"] = "Interface\\ICONS\\INV_Sword_39",
+},
+[91810] = {
+["expireAt"] = 1793869290,
+["rewardAmount"] = "|cff2292FF269",
+["rewardTexture"] = "Interface\\ICONS\\INV_Jewelry_Talisman_07",
+},
+[89347] = {
+["expireAt"] = 1793804448,
+["rewardAmount"] = "|cff2292FF269",
+["rewardTexture"] = "Interface\\ICONS\\INV_Sword_39",
+},
+[91419] = {
+["expireAt"] = 1793775648,
 ["rewardAmount"] = "|cff2292FF269",
 ["rewardTexture"] = "Interface\\ICONS\\INV_Misc_Cape_19",
 },
-[91804] = {
-["expireAt"] = 1792054866,
+[92364] = {
+["expireAt"] = 1793869234,
 ["rewardAmount"] = "|cff2292FF269",
-["rewardTexture"] = "Interface\\ICONS\\INV_Gauntlets_17",
+["rewardTexture"] = "Interface\\ICONS\\INV_Jewelry_Necklace_07",
 },
-},
-["Player-3685-0EC41CD1"] = {
 },
 ["Player-3685-0722B5D5"] = {
 },
 ["Player-3685-0717BEFC"] = {
 },
-["Player-3685-0ACADE27"] = {
+["Player-3685-09491807"] = {
 },
 },
 ["low_level_tutorial"] = true,
@@ -588,2573 +599,6 @@ WQTrackerDB = {
 ["scale"] = 1,
 },
 ["history"] = {
-["period"] = {
-["global"] = {
-["251004"] = {
-["quest"] = 1,
-},
-["250504"] = {
-["quest"] = 1,
-},
-["250321"] = {
-["artifact"] = 200,
-["resource"] = 261,
-["quest"] = 13,
-},
-["250427"] = {
-["artifact"] = 200,
-["quest"] = 1,
-["resource"] = 200,
-},
-["251108"] = {
-["quest"] = 1,
-},
-["250803"] = {
-["quest"] = 1,
-},
-["260516"] = {
-["quest"] = 2,
-["gold"] = 683200,
-},
-["251006"] = {
-["quest"] = 6,
-["resource"] = 130,
-},
-["250125"] = {
-["quest"] = 1,
-},
-["250603"] = {
-["quest"] = 1,
-},
-["250812"] = {
-["quest"] = 11,
-["resource"] = 1000,
-["gold"] = 9951100,
-},
-["260922"] = {
-["quest"] = 1,
-},
-["251116"] = {
-["quest"] = 1,
-},
-["250701"] = {
-["quest"] = 1,
-},
-["241004"] = {
-["quest"] = 1,
-["gold"] = 9849700,
-},
-["250205"] = {
-["quest"] = 4,
-["gold"] = 8153500,
-},
-["240919"] = {
-["quest"] = 3,
-},
-["250608"] = {
-["quest"] = 1,
-},
-["251014"] = {
-["resource"] = 1000,
-["quest"] = 25,
-["gold"] = 1170000,
-},
-["260319"] = {
-["resource"] = 50,
-["quest"] = 4,
-["gold"] = 341600,
-},
-["250419"] = {
-["quest"] = 11,
-["resource"] = 85,
-},
-["241006"] = {
-["quest"] = 1,
-["gold"] = 9849700,
-},
-["250806"] = {
-["resource"] = 1000,
-["quest"] = 4,
-["gold"] = 86400,
-},
-["250510"] = {
-["quest"] = 1,
-["resource"] = 100,
-},
-["250930"] = {
-["quest"] = 6,
-},
-["251020"] = {
-["resource"] = 200,
-["quest"] = 16,
-["gold"] = 234000,
-},
-["240926"] = {
-["quest"] = 6,
-},
-["250811"] = {
-["quest"] = 24,
-["resource"] = 43,
-["gold"] = 8096500,
-},
-["250617"] = {
-["quest"] = 1,
-},
-["241217"] = {
-["quest"] = 2,
-},
-["260304"] = {
-["quest"] = 6,
-},
-["260320"] = {
-["quest"] = 1,
-["gold"] = 341600,
-},
-["250722"] = {
-["quest"] = 2,
-},
-["250620"] = {
-["quest"] = 3,
-},
-["241005"] = {
-["artifact"] = 200,
-["quest"] = 1,
-["resource"] = 200,
-},
-["250212"] = {
-["quest"] = 3,
-},
-["250311"] = {
-["quest"] = 8,
-},
-["250616"] = {
-["quest"] = 2,
-},
-["241105"] = {
-["resource"] = 1027,
-["quest"] = 11,
-["gold"] = 9928000,
-},
-["250410"] = {
-["resource"] = 150,
-["quest"] = 5,
-["gold"] = 9749600,
-},
-["250322"] = {
-["quest"] = 6,
-["resource"] = 161,
-},
-["250821"] = {
-["quest"] = 4,
-},
-["261004"] = {
-["quest"] = 2,
-},
-["250408"] = {
-["quest"] = 2,
-},
-["250717"] = {
-["quest"] = 1,
-},
-["250323"] = {
-["quest"] = 4,
-["resource"] = 100,
-},
-["241223"] = {
-["quest"] = 3,
-["gold"] = 9852100,
-},
-["250326"] = {
-["quest"] = 2,
-},
-["250307"] = {
-["quest"] = 3,
-["resource"] = 45,
-},
-["260308"] = {
-["quest"] = 8,
-["resource"] = 150,
-["gold"] = 683200,
-},
-["250706"] = {
-["quest"] = 1,
-},
-["250217"] = {
-["quest"] = 5,
-},
-["250105"] = {
-["quest"] = 2,
-["resource"] = 29,
-},
-["250601"] = {
-["quest"] = 1,
-},
-["251028"] = {
-["quest"] = 1,
-},
-["250130"] = {
-["quest"] = 7,
-},
-["250819"] = {
-["quest"] = 10,
-["resource"] = 150,
-},
-["250816"] = {
-["quest"] = 10,
-["resource"] = 45,
-},
-["251018"] = {
-["resource"] = 2084,
-["quest"] = 41,
-["gold"] = 2574000,
-},
-["250817"] = {
-["quest"] = 1,
-},
-["250424"] = {
-["quest"] = 3,
-},
-["250302"] = {
-["quest"] = 2,
-["resource"] = 150,
-["gold"] = 9854900,
-},
-["250405"] = {
-["quest"] = 1,
-},
-["251024"] = {
-["quest"] = 2,
-["gold"] = 234000,
-},
-["251208"] = {
-["quest"] = 1,
-},
-["250514"] = {
-["quest"] = 1,
-},
-["260523"] = {
-["quest"] = 1,
-["gold"] = 341600,
-},
-["241017"] = {
-["artifact"] = 230,
-["resource"] = 230,
-["quest"] = 2,
-["gold"] = 702000,
-},
-["251012"] = {
-["quest"] = 1,
-},
-["250101"] = {
-["quest"] = 3,
-},
-["241112"] = {
-["artifact"] = 55,
-["resource"] = 155,
-["quest"] = 16,
-["gold"] = 702000,
-},
-["251015"] = {
-["quest"] = 37,
-["resource"] = 1936,
-["gold"] = 2340000,
-},
-["260209"] = {
-["quest"] = 4,
-},
-["250208"] = {
-["quest"] = 2,
-["resource"] = 35,
-},
-["250430"] = {
-["quest"] = 1,
-},
-["251114"] = {
-["quest"] = 1,
-},
-["241018"] = {
-["quest"] = 2,
-},
-["260417"] = {
-["quest"] = 6,
-["gold"] = 10180286,
-},
-["241024"] = {
-["quest"] = 6,
-["resource"] = 1049,
-},
-["241016"] = {
-["quest"] = 8,
-},
-["250901"] = {
-["quest"] = 6,
-["resource"] = 388,
-},
-["250526"] = {
-["quest"] = 3,
-},
-["260315"] = {
-["quest"] = 10,
-["gold"] = 341600,
-},
-["241021"] = {
-["artifact"] = 36,
-["quest"] = 2,
-["resource"] = 36,
-},
-["241015"] = {
-["quest"] = 2,
-},
-["241008"] = {
-["quest"] = 2,
-},
-["250116"] = {
-["quest"] = 6,
-},
-["250918"] = {
-["artifact"] = 30,
-["resource"] = 121,
-["quest"] = 6,
-},
-["250411"] = {
-["quest"] = 1,
-},
-["251117"] = {
-["resource"] = 200,
-["quest"] = 1,
-["gold"] = 234000,
-},
-["260208"] = {
-["quest"] = 8,
-["resource"] = 32,
-},
-["250310"] = {
-["quest"] = 1,
-},
-["241114"] = {
-["quest"] = 1,
-["resource"] = 100,
-},
-["261014"] = {
-["quest"] = 5,
-},
-["250808"] = {
-["quest"] = 1,
-},
-["250820"] = {
-["quest"] = 7,
-["resource"] = 45,
-["gold"] = 9994900,
-},
-["250109"] = {
-["quest"] = 2,
-},
-["240920"] = {
-["quest"] = 5,
-["gold"] = 21269400,
-},
-["260324"] = {
-["quest"] = 2,
-},
-["240923"] = {
-["quest"] = 6,
-},
-["250509"] = {
-["quest"] = 1,
-},
-["260310"] = {
-["quest"] = 12,
-["resource"] = 300,
-["gold"] = 1024800,
-},
-["250222"] = {
-["quest"] = 1,
-},
-["260201"] = {
-["quest"] = 1,
-},
-["251023"] = {
-["quest"] = 4,
-["gold"] = 234000,
-},
-["240925"] = {
-["quest"] = 11,
-["gold"] = 18280000,
-},
-["250516"] = {
-["quest"] = 1,
-},
-["250719"] = {
-["quest"] = 1,
-},
-["250913"] = {
-["quest"] = 1,
-},
-["260514"] = {
-["quest"] = 1,
-["gold"] = 341600,
-},
-["251009"] = {
-["quest"] = 1,
-},
-["251013"] = {
-["quest"] = 31,
-["resource"] = 1148,
-["gold"] = 1404000,
-},
-["250908"] = {
-["quest"] = 3,
-},
-["250421"] = {
-["quest"] = 2,
-},
-["250827"] = {
-["quest"] = 7,
-["resource"] = 202,
-},
-["241124"] = {
-["quest"] = 2,
-["resource"] = 43,
-},
-["251011"] = {
-["quest"] = 9,
-["resource"] = 600,
-["gold"] = 702000,
-},
-["250910"] = {
-["quest"] = 6,
-["gold"] = 10018700,
-},
-["250114"] = {
-["quest"] = 1,
-},
-["260401"] = {
-["quest"] = 1,
-["resource"] = 50,
-},
-["260303"] = {
-["quest"] = 7,
-},
-["250304"] = {
-["quest"] = 8,
-},
-["250107"] = {
-["quest"] = 4,
-["resource"] = 29,
-},
-["241003"] = {
-["quest"] = 1,
-},
-["251021"] = {
-["quest"] = 12,
-["resource"] = 1078,
-["gold"] = 1404000,
-},
-["250131"] = {
-["quest"] = 13,
-},
-["241025"] = {
-["quest"] = 1,
-},
-["250313"] = {
-["quest"] = 2,
-},
-["251026"] = {
-["quest"] = 2,
-["gold"] = 606600,
-},
-["241020"] = {
-["quest"] = 4,
-},
-["260402"] = {
-["quest"] = 1,
-},
-["241011"] = {
-["quest"] = 7,
-["gold"] = 9836900,
-},
-["241218"] = {
-["quest"] = 2,
-},
-["241231"] = {
-["quest"] = 4,
-["gold"] = 2106000,
-},
-["251213"] = {
-["resource"] = 300,
-["quest"] = 9,
-["gold"] = 234000,
-},
-["241224"] = {
-["quest"] = 3,
-["gold"] = 702000,
-},
-["250520"] = {
-["quest"] = 1,
-},
-["260628"] = {
-["quest"] = 1,
-},
-["250216"] = {
-["quest"] = 2,
-["resource"] = 1000,
-["gold"] = 702000,
-},
-["241120"] = {
-["quest"] = 2,
-},
-["250227"] = {
-["quest"] = 2,
-},
-["241229"] = {
-["quest"] = 10,
-["gold"] = 17013200,
-},
-["260313"] = {
-["quest"] = 1,
-["resource"] = 150,
-},
-["250813"] = {
-["quest"] = 8,
-["resource"] = 45,
-},
-["241026"] = {
-["quest"] = 12,
-["resource"] = 82,
-},
-["250103"] = {
-["quest"] = 5,
-["gold"] = 18002800,
-},
-["251001"] = {
-["artifact"] = 30,
-["quest"] = 6,
-["resource"] = 30,
-},
-["250201"] = {
-["resource"] = 1000,
-["quest"] = 5,
-["gold"] = 702000,
-},
-["251127"] = {
-["quest"] = 16,
-["resource"] = 1980,
-["gold"] = 5148000,
-},
-["250124"] = {
-["quest"] = 1,
-["gold"] = 702000,
-},
-["250129"] = {
-["quest"] = 4,
-},
-["250810"] = {
-["quest"] = 4,
-},
-["241009"] = {
-["quest"] = 1,
-["gold"] = 9836900,
-},
-["250407"] = {
-["quest"] = 1,
-["resource"] = 100,
-["gold"] = 9982300,
-},
-["250315"] = {
-["quest"] = 7,
-["gold"] = 702000,
-},
-["250824"] = {
-["quest"] = 9,
-["resource"] = 345,
-},
-["250119"] = {
-["quest"] = 2,
-},
-["260621"] = {
-["quest"] = 4,
-},
-["241227"] = {
-["quest"] = 4,
-["gold"] = 8179900,
-},
-["261011"] = {
-["quest"] = 1,
-["gold"] = 341600,
-},
-["261006"] = {
-["quest"] = 5,
-["gold"] = 341600,
-},
-["240930"] = {
-["quest"] = 4,
-["gold"] = 8336800,
-},
-["251130"] = {
-["resource"] = 200,
-["quest"] = 4,
-["gold"] = 702000,
-},
-["260126"] = {
-["quest"] = 1,
-["gold"] = 9950100,
-},
-["250202"] = {
-["quest"] = 6,
-["gold"] = 16243100,
-},
-["260331"] = {
-["quest"] = 1,
-},
-["260207"] = {
-["quest"] = 4,
-},
-["260807"] = {
-["quest"] = 5,
-["resource"] = 200,
-},
-["250108"] = {
-["quest"] = 1,
-},
-["260822"] = {
-["quest"] = 1,
-},
-["241107"] = {
-["quest"] = 1,
-},
-["241001"] = {
-["quest"] = 2,
-},
-["260606"] = {
-["quest"] = 1,
-["resource"] = 75,
-},
-["260620"] = {
-["quest"] = 1,
-},
-["260407"] = {
-["quest"] = 1,
-},
-["250204"] = {
-["quest"] = 2,
-},
-["250417"] = {
-["artifact"] = 200,
-["quest"] = 6,
-["resource"] = 200,
-},
-["251209"] = {
-["resource"] = 600,
-["quest"] = 4,
-["gold"] = 1872000,
-},
-["250828"] = {
-["quest"] = 5,
-["gold"] = 9797100,
-},
-["260501"] = {
-["quest"] = 1,
-["gold"] = 10941972,
-},
-["260428"] = {
-["quest"] = 2,
-["gold"] = 11283572,
-},
-["250814"] = {
-["resource"] = 45,
-["quest"] = 5,
-["gold"] = 10010500,
-},
-["260316"] = {
-["quest"] = 4,
-["gold"] = 341600,
-},
-["260330"] = {
-["quest"] = 1,
-},
-["251022"] = {
-["resource"] = 400,
-["quest"] = 13,
-["gold"] = 468000,
-},
-["250911"] = {
-["quest"] = 6,
-},
-["260311"] = {
-["quest"] = 3,
-["gold"] = 319000,
-},
-["260309"] = {
-["quest"] = 4,
-["gold"] = 319000,
-},
-["250228"] = {
-["quest"] = 1,
-},
-["260405"] = {
-["quest"] = 1,
-["resource"] = 40,
-},
-["241122"] = {
-["quest"] = 4,
-["resource"] = 100,
-},
-["250923"] = {
-["quest"] = 6,
-["resource"] = 94,
-},
-["240929"] = {
-["quest"] = 2,
-},
-["250905"] = {
-["quest"] = 6,
-["gold"] = 8189800,
-},
-["250826"] = {
-["quest"] = 12,
-["resource"] = 101,
-},
-["251129"] = {
-["quest"] = 6,
-["gold"] = 7655500,
-},
-["250309"] = {
-["quest"] = 5,
-},
-["260307"] = {
-["quest"] = 8,
-},
-["241226"] = {
-["quest"] = 1,
-},
-["250906"] = {
-["quest"] = 13,
-["resource"] = 450,
-},
-["250409"] = {
-["quest"] = 2,
-},
-["241012"] = {
-["quest"] = 2,
-},
-["250306"] = {
-["resource"] = 45,
-["quest"] = 4,
-["gold"] = 17969800,
-},
-["250126"] = {
-["quest"] = 14,
-["gold"] = 9590300,
-},
-["250415"] = {
-["quest"] = 7,
-},
-["250807"] = {
-["resource"] = 116,
-["quest"] = 14,
-["gold"] = 17831700,
-},
-["250316"] = {
-["quest"] = 1,
-},
-["251110"] = {
-["quest"] = 1,
-},
-["250301"] = {
-["quest"] = 3,
-},
-["251215"] = {
-["quest"] = 4,
-["resource"] = 200,
-["gold"] = 702000,
-},
-["250527"] = {
-["quest"] = 1,
-},
-["250818"] = {
-["quest"] = 2,
-},
-["250507"] = {
-["quest"] = 1,
-["resource"] = 1000,
-},
-["250809"] = {
-["quest"] = 10,
-["gold"] = 7968300,
-},
-["251128"] = {
-["quest"] = 8,
-["resource"] = 687,
-["gold"] = 1170000,
-},
-["250429"] = {
-["quest"] = 1,
-},
-["260911"] = {
-["quest"] = 1,
-["gold"] = 341600,
-},
-["250607"] = {
-["quest"] = 4,
-},
-["260321"] = {
-["quest"] = 1,
-["gold"] = 341600,
-},
-["250829"] = {
-["quest"] = 6,
-},
-["241019"] = {
-["artifact"] = 30,
-["quest"] = 1,
-["resource"] = 30,
-["gold"] = 702000,
-},
-["260422"] = {
-["quest"] = 3,
-},
-["251016"] = {
-["resource"] = 1000,
-["quest"] = 40,
-["gold"] = 1170000,
-},
-["241225"] = {
-["quest"] = 2,
-},
-["250325"] = {
-["quest"] = 9,
-["resource"] = 250,
-},
-["251029"] = {
-["quest"] = 1,
-},
-["241121"] = {
-["artifact"] = 200,
-["quest"] = 8,
-["resource"] = 200,
-["gold"] = 17301300,
-},
-["250401"] = {
-["artifact"] = 200,
-["resource"] = 1200,
-["quest"] = 3,
-},
-["240922"] = {
-["quest"] = 6,
-["resource"] = 34,
-},
-["260423"] = {
-["quest"] = 1,
-},
-["250909"] = {
-["quest"] = 13,
-["gold"] = 10018700,
-},
-["250823"] = {
-["quest"] = 5,
-},
-["260212"] = {
-["quest"] = 3,
-},
-["260415"] = {
-["quest"] = 2,
-},
-["250223"] = {
-["quest"] = 4,
-["gold"] = 7936300,
-},
-["260306"] = {
-["quest"] = 1,
-},
-["251010"] = {
-["quest"] = 7,
-},
-["260302"] = {
-["quest"] = 7,
-},
-["240924"] = {
-["quest"] = 5,
-["gold"] = 10085200,
-},
-["241029"] = {
-["quest"] = 8,
-["gold"] = 20274600,
-},
-["250328"] = {
-["quest"] = 3,
-},
-["250531"] = {
-["quest"] = 3,
-},
-["260818"] = {
-["quest"] = 1,
-},
-["251017"] = {
-["quest"] = 43,
-["resource"] = 1600,
-["gold"] = 1872000,
-},
-["241110"] = {
-["quest"] = 3,
-["gold"] = 9928000,
-},
-["251107"] = {
-["quest"] = 2,
-["resource"] = 1000,
-},
-["260829"] = {
-["quest"] = 1,
-},
-["251104"] = {
-["quest"] = 12,
-["resource"] = 600,
-["gold"] = 1170000,
-},
-["250825"] = {
-["artifact"] = 200,
-["quest"] = 25,
-["resource"] = 300,
-["gold"] = 31177200,
-},
-["250218"] = {
-["quest"] = 1,
-},
-["241103"] = {
-["quest"] = 3,
-},
-["250903"] = {
-["quest"] = 6,
-["gold"] = 8189800,
-},
-["250312"] = {
-["resource"] = 50,
-["quest"] = 1,
-["gold"] = 8196300,
-},
-["251030"] = {
-["quest"] = 3,
-["resource"] = 1000,
-},
-["250305"] = {
-["quest"] = 1,
-["resource"] = 1000,
-},
-["251027"] = {
-["quest"] = 1,
-},
-["241230"] = {
-["quest"] = 3,
-},
-["260325"] = {
-["quest"] = 3,
-["gold"] = 341600,
-},
-["251113"] = {
-["quest"] = 1,
-},
-["250815"] = {
-["quest"] = 3,
-},
-["250917"] = {
-["artifact"] = 30,
-["resource"] = 121,
-["quest"] = 6,
-},
-["250702"] = {
-["quest"] = 2,
-},
-["251106"] = {
-["quest"] = 6,
-["resource"] = 400,
-["gold"] = 1404000,
-},
-["250902"] = {
-["quest"] = 12,
-["gold"] = 8189800,
-},
-["250907"] = {
-["quest"] = 5,
-["resource"] = 77,
-},
-["240921"] = {
-["quest"] = 2,
-},
-["260305"] = {
-["quest"] = 4,
-},
-["250314"] = {
-["artifact"] = 200,
-["quest"] = 2,
-["resource"] = 200,
-},
-["251118"] = {
-["quest"] = 12,
-["resource"] = 697,
-["gold"] = 1170000,
-},
-["261003"] = {
-["quest"] = 8,
-["gold"] = 10265967,
-},
-["241219"] = {
-["quest"] = 2,
-["gold"] = 234000,
-},
-["260128"] = {
-["artifact"] = 20,
-["quest"] = 2,
-["resource"] = 20,
-},
-["250515"] = {
-["quest"] = 1,
-},
-["250318"] = {
-["quest"] = 4,
-["resource"] = 1000,
-},
-["250904"] = {
-["quest"] = 6,
-["gold"] = 8189800,
-},
-["260127"] = {
-["quest"] = 4,
-["resource"] = 30,
-},
-["250110"] = {
-["quest"] = 1,
-},
-["250118"] = {
-["quest"] = 9,
-},
-["241109"] = {
-["quest"] = 3,
-},
-["250916"] = {
-["quest"] = 6,
-["resource"] = 241,
-},
-["250104"] = {
-["quest"] = 4,
-["resource"] = 150,
-},
-["251025"] = {
-["quest"] = 2,
-["gold"] = 234000,
-},
-["250331"] = {
-["resource"] = 150,
-["quest"] = 6,
-["gold"] = 8423800,
-},
-["251103"] = {
-["quest"] = 1,
-},
-["250317"] = {
-["quest"] = 1,
-["resource"] = 92,
-},
-["250618"] = {
-["quest"] = 1,
-},
-["250225"] = {
-["quest"] = 1,
-},
-["251019"] = {
-["resource"] = 800,
-["quest"] = 24,
-["gold"] = 936000,
-},
-["250802"] = {
-["quest"] = 1,
-},
-["251105"] = {
-["quest"] = 2,
-["resource"] = 200,
-},
-["251212"] = {
-["resource"] = 200,
-["quest"] = 4,
-["gold"] = 702000,
-},
-["251031"] = {
-["quest"] = 1,
-},
-["260411"] = {
-["quest"] = 1,
-["resource"] = 40,
-},
-["241106"] = {
-["quest"] = 10,
-},
-["260906"] = {
-["quest"] = 1,
-},
-["250528"] = {
-["quest"] = 1,
-},
-["260413"] = {
-["quest"] = 3,
-["gold"] = 11077588,
-},
-["260403"] = {
-["quest"] = 1,
-["gold"] = 341600,
-},
-["260418"] = {
-["quest"] = 2,
-["gold"] = 341600,
-},
-["250604"] = {
-["quest"] = 1,
-},
-["251003"] = {
-["artifact"] = 30,
-["quest"] = 6,
-["resource"] = 30,
-},
-["260424"] = {
-["quest"] = 2,
-["resource"] = 75,
-},
-["250303"] = {
-["quest"] = 4,
-["resource"] = 150,
-},
-["250420"] = {
-["resource"] = 34,
-["quest"] = 4,
-["gold"] = 8110600,
-},
-["250327"] = {
-["resource"] = 45,
-["quest"] = 1,
-["gold"] = 9651200,
-},
-["251206"] = {
-["resource"] = 600,
-["quest"] = 4,
-["gold"] = 1638000,
-},
-["260830"] = {
-["quest"] = 4,
-},
-["260927"] = {
-["quest"] = 5,
-["gold"] = 683200,
-},
-},
-["character"] = {
-["Player-3685-07180DDD"] = {
-["250410"] = {
-["resource"] = 150,
-["quest"] = 5,
-["gold"] = 9749600,
-},
-["250409"] = {
-["quest"] = 1,
-},
-["250217"] = {
-["quest"] = 5,
-},
-["250218"] = {
-["quest"] = 1,
-},
-["250415"] = {
-["quest"] = 7,
-},
-["250408"] = {
-["quest"] = 1,
-},
-["250223"] = {
-["quest"] = 2,
-},
-["250407"] = {
-["quest"] = 1,
-["resource"] = 100,
-["gold"] = 9982300,
-},
-["250216"] = {
-["quest"] = 2,
-["resource"] = 1000,
-["gold"] = 702000,
-},
-},
-["Player-3685-0EBFE1C9"] = {
-["251020"] = {
-["quest"] = 4,
-},
-["251025"] = {
-["quest"] = 2,
-["gold"] = 234000,
-},
-["251019"] = {
-["resource"] = 800,
-["quest"] = 20,
-["gold"] = 936000,
-},
-["251104"] = {
-["quest"] = 12,
-["resource"] = 600,
-["gold"] = 1170000,
-},
-["251031"] = {
-["quest"] = 1,
-},
-["251108"] = {
-["quest"] = 1,
-},
-["251011"] = {
-["quest"] = 9,
-["resource"] = 600,
-["gold"] = 702000,
-},
-["251018"] = {
-["resource"] = 2084,
-["quest"] = 35,
-["gold"] = 2574000,
-},
-["251027"] = {
-["quest"] = 1,
-},
-["251113"] = {
-["quest"] = 1,
-},
-["251106"] = {
-["quest"] = 6,
-["resource"] = 400,
-["gold"] = 1404000,
-},
-["251024"] = {
-["quest"] = 2,
-["gold"] = 234000,
-},
-["251107"] = {
-["quest"] = 1,
-},
-["251118"] = {
-["quest"] = 12,
-["resource"] = 697,
-["gold"] = 1170000,
-},
-["251116"] = {
-["quest"] = 1,
-},
-["251012"] = {
-["quest"] = 1,
-},
-["251110"] = {
-["quest"] = 1,
-},
-["251215"] = {
-["quest"] = 4,
-["resource"] = 200,
-["gold"] = 702000,
-},
-["251206"] = {
-["resource"] = 600,
-["quest"] = 4,
-["gold"] = 1638000,
-},
-["251021"] = {
-["quest"] = 12,
-["resource"] = 1078,
-["gold"] = 1404000,
-},
-["251128"] = {
-["quest"] = 8,
-["resource"] = 687,
-["gold"] = 1170000,
-},
-["251015"] = {
-["quest"] = 37,
-["resource"] = 1936,
-["gold"] = 2340000,
-},
-["251026"] = {
-["quest"] = 1,
-},
-["251103"] = {
-["quest"] = 1,
-},
-["251014"] = {
-["resource"] = 1000,
-["quest"] = 25,
-["gold"] = 1170000,
-},
-["251114"] = {
-["quest"] = 1,
-},
-["251029"] = {
-["quest"] = 1,
-},
-["251023"] = {
-["quest"] = 2,
-["gold"] = 234000,
-},
-["251213"] = {
-["quest"] = 1,
-["gold"] = 234000,
-},
-["251212"] = {
-["resource"] = 200,
-["quest"] = 4,
-["gold"] = 702000,
-},
-["251117"] = {
-["resource"] = 200,
-["quest"] = 1,
-["gold"] = 234000,
-},
-["251016"] = {
-["resource"] = 1000,
-["quest"] = 38,
-["gold"] = 1170000,
-},
-["251013"] = {
-["quest"] = 31,
-["resource"] = 1148,
-["gold"] = 1404000,
-},
-["251028"] = {
-["quest"] = 1,
-},
-["251010"] = {
-["quest"] = 7,
-},
-["251017"] = {
-["quest"] = 31,
-["resource"] = 1000,
-["gold"] = 1170000,
-},
-["251130"] = {
-["resource"] = 200,
-["quest"] = 4,
-["gold"] = 702000,
-},
-["251009"] = {
-["quest"] = 1,
-},
-["251105"] = {
-["quest"] = 2,
-["resource"] = 200,
-},
-["251209"] = {
-["resource"] = 600,
-["quest"] = 4,
-["gold"] = 1872000,
-},
-["251022"] = {
-["resource"] = 400,
-["quest"] = 13,
-["gold"] = 468000,
-},
-["251127"] = {
-["quest"] = 16,
-["resource"] = 1980,
-["gold"] = 5148000,
-},
-},
-["Player-3685-099FD3E3"] = {
-["250507"] = {
-["quest"] = 1,
-["resource"] = 1000,
-},
-["250119"] = {
-["quest"] = 2,
-},
-["241229"] = {
-["quest"] = 4,
-["gold"] = 8506600,
-},
-["250509"] = {
-["quest"] = 1,
-},
-["241124"] = {
-["quest"] = 1,
-["resource"] = 43,
-},
-["241227"] = {
-["quest"] = 3,
-["gold"] = 8179900,
-},
-["250430"] = {
-["quest"] = 1,
-},
-["260201"] = {
-["quest"] = 1,
-},
-["241225"] = {
-["quest"] = 1,
-},
-["250419"] = {
-["quest"] = 9,
-["resource"] = 85,
-},
-["250424"] = {
-["quest"] = 2,
-},
-["250125"] = {
-["quest"] = 1,
-},
-["241224"] = {
-["quest"] = 1,
-},
-["250901"] = {
-["quest"] = 6,
-["resource"] = 388,
-},
-["250514"] = {
-["quest"] = 1,
-},
-["250515"] = {
-["quest"] = 1,
-},
-["241223"] = {
-["quest"] = 3,
-["gold"] = 9852100,
-},
-["250421"] = {
-["quest"] = 2,
-},
-["250616"] = {
-["quest"] = 2,
-},
-["250531"] = {
-["quest"] = 1,
-},
-["241122"] = {
-["quest"] = 4,
-["resource"] = 100,
-},
-["260207"] = {
-["quest"] = 4,
-},
-},
-["Player-3685-0ACADE27"] = {
-["250802"] = {
-["quest"] = 1,
-},
-["250803"] = {
-["quest"] = 1,
-},
-["250810"] = {
-["quest"] = 1,
-},
-},
-["Player-3685-0A7F3116"] = {
-["250110"] = {
-["quest"] = 1,
-},
-["250118"] = {
-["quest"] = 9,
-},
-["250824"] = {
-["quest"] = 8,
-["resource"] = 345,
-},
-["250108"] = {
-["quest"] = 1,
-},
-["260621"] = {
-["quest"] = 4,
-},
-["250905"] = {
-["quest"] = 6,
-["gold"] = 8189800,
-},
-["250126"] = {
-["quest"] = 9,
-["gold"] = 9590300,
-},
-["260628"] = {
-["quest"] = 1,
-},
-["250208"] = {
-["quest"] = 2,
-["resource"] = 35,
-},
-["250202"] = {
-["quest"] = 1,
-},
-["250829"] = {
-["quest"] = 6,
-},
-["250816"] = {
-["quest"] = 5,
-},
-["260620"] = {
-["quest"] = 1,
-},
-["250109"] = {
-["quest"] = 2,
-},
-["250116"] = {
-["quest"] = 6,
-},
-},
-["Player-3685-0717C7FF"] = {
-["241112"] = {
-["artifact"] = 55,
-["resource"] = 155,
-["quest"] = 12,
-["gold"] = 702000,
-},
-["241021"] = {
-["quest"] = 1,
-},
-["241105"] = {
-["quest"] = 6,
-["resource"] = 1000,
-},
-["241103"] = {
-["quest"] = 3,
-},
-["241026"] = {
-["quest"] = 7,
-["resource"] = 33,
-},
-["241110"] = {
-["quest"] = 3,
-["gold"] = 9928000,
-},
-["241114"] = {
-["quest"] = 1,
-["resource"] = 100,
-},
-["241219"] = {
-["quest"] = 2,
-["gold"] = 234000,
-},
-["261014"] = {
-["quest"] = 5,
-},
-["241018"] = {
-["quest"] = 2,
-},
-["241029"] = {
-["quest"] = 7,
-["gold"] = 10137300,
-},
-["241121"] = {
-["artifact"] = 200,
-["quest"] = 8,
-["resource"] = 200,
-["gold"] = 17301300,
-},
-["251129"] = {
-["quest"] = 6,
-["gold"] = 7655500,
-},
-},
-["Player-3685-07F1620A"] = {
-["250225"] = {
-["quest"] = 1,
-},
-["241124"] = {
-["quest"] = 1,
-},
-["250228"] = {
-["quest"] = 1,
-},
-["250826"] = {
-["quest"] = 6,
-["resource"] = 101,
-},
-["250424"] = {
-["quest"] = 1,
-},
-["250302"] = {
-["quest"] = 2,
-["resource"] = 150,
-["gold"] = 9854900,
-},
-["250405"] = {
-["quest"] = 1,
-},
-["250812"] = {
-["quest"] = 11,
-["resource"] = 1000,
-["gold"] = 9951100,
-},
-["260922"] = {
-["quest"] = 1,
-},
-["260303"] = {
-["quest"] = 7,
-},
-["250304"] = {
-["quest"] = 8,
-},
-["250301"] = {
-["quest"] = 2,
-},
-["250818"] = {
-["quest"] = 1,
-},
-["241025"] = {
-["quest"] = 1,
-},
-["250313"] = {
-["quest"] = 1,
-},
-["260422"] = {
-["quest"] = 3,
-},
-["250325"] = {
-["quest"] = 2,
-},
-["250419"] = {
-["quest"] = 2,
-},
-["241231"] = {
-["quest"] = 1,
-["gold"] = 702000,
-},
-["251213"] = {
-["quest"] = 8,
-["resource"] = 300,
-},
-["241006"] = {
-["quest"] = 1,
-["gold"] = 9849700,
-},
-["250806"] = {
-["quest"] = 1,
-["resource"] = 1000,
-},
-["241224"] = {
-["quest"] = 1,
-["gold"] = 702000,
-},
-["260306"] = {
-["quest"] = 1,
-},
-["260302"] = {
-["quest"] = 7,
-},
-["260128"] = {
-["artifact"] = 20,
-["quest"] = 2,
-["resource"] = 20,
-},
-["250930"] = {
-["quest"] = 6,
-},
-["250227"] = {
-["quest"] = 2,
-},
-["250811"] = {
-["quest"] = 5,
-},
-["250825"] = {
-["quest"] = 14,
-["gold"] = 10618300,
-},
-["250813"] = {
-["quest"] = 4,
-},
-["241026"] = {
-["quest"] = 5,
-["resource"] = 49,
-},
-["250312"] = {
-["resource"] = 50,
-["quest"] = 1,
-["gold"] = 8196300,
-},
-["241230"] = {
-["quest"] = 3,
-},
-["250328"] = {
-["quest"] = 3,
-},
-["250808"] = {
-["quest"] = 1,
-},
-["240921"] = {
-["quest"] = 2,
-},
-["240922"] = {
-["quest"] = 6,
-["resource"] = 34,
-},
-["260307"] = {
-["quest"] = 8,
-},
-["250902"] = {
-["quest"] = 6,
-["gold"] = 8189800,
-},
-["260304"] = {
-["quest"] = 6,
-},
-["260829"] = {
-["quest"] = 1,
-},
-["261003"] = {
-["quest"] = 8,
-["gold"] = 10265967,
-},
-["250810"] = {
-["quest"] = 2,
-},
-["241009"] = {
-["quest"] = 1,
-["gold"] = 9836900,
-},
-["240920"] = {
-["quest"] = 3,
-["gold"] = 10634700,
-},
-["260415"] = {
-["quest"] = 1,
-},
-["250311"] = {
-["quest"] = 8,
-},
-["260319"] = {
-["quest"] = 1,
-["gold"] = 341600,
-},
-["260324"] = {
-["quest"] = 2,
-},
-["250303"] = {
-["quest"] = 1,
-["resource"] = 150,
-},
-["260401"] = {
-["quest"] = 1,
-["resource"] = 50,
-},
-["260325"] = {
-["quest"] = 3,
-["gold"] = 341600,
-},
-["250322"] = {
-["quest"] = 3,
-["resource"] = 11,
-},
-["260331"] = {
-["quest"] = 1,
-},
-["260305"] = {
-["quest"] = 4,
-},
-["261004"] = {
-["quest"] = 2,
-},
-["250429"] = {
-["quest"] = 1,
-},
-["250719"] = {
-["quest"] = 1,
-},
-["261011"] = {
-["quest"] = 1,
-["gold"] = 341600,
-},
-["260310"] = {
-["quest"] = 12,
-["resource"] = 300,
-["gold"] = 1024800,
-},
-["241227"] = {
-["quest"] = 1,
-},
-["250223"] = {
-["quest"] = 2,
-["gold"] = 7936300,
-},
-["250401"] = {
-["quest"] = 2,
-["resource"] = 1000,
-},
-["250318"] = {
-["quest"] = 4,
-["resource"] = 1000,
-},
-["250807"] = {
-["quest"] = 9,
-["gold"] = 86400,
-},
-["241029"] = {
-["quest"] = 1,
-["gold"] = 10137300,
-},
-["250103"] = {
-["quest"] = 4,
-["gold"] = 9712200,
-},
-["250306"] = {
-["quest"] = 3,
-["gold"] = 8228900,
-},
-["250305"] = {
-["quest"] = 1,
-["resource"] = 1000,
-},
-["240925"] = {
-["quest"] = 9,
-["gold"] = 10085200,
-},
-["260308"] = {
-["quest"] = 8,
-["resource"] = 150,
-["gold"] = 683200,
-},
-["250706"] = {
-["quest"] = 1,
-},
-["250222"] = {
-["quest"] = 1,
-},
-["241016"] = {
-["quest"] = 4,
-},
-["260514"] = {
-["quest"] = 1,
-["gold"] = 341600,
-},
-["250409"] = {
-["quest"] = 1,
-},
-["241019"] = {
-["artifact"] = 30,
-["quest"] = 1,
-["resource"] = 30,
-["gold"] = 702000,
-},
-["260407"] = {
-["quest"] = 1,
-},
-["250909"] = {
-["quest"] = 7,
-},
-["250327"] = {
-["resource"] = 45,
-["quest"] = 1,
-["gold"] = 9651200,
-},
-["250815"] = {
-["quest"] = 2,
-},
-["260818"] = {
-["quest"] = 1,
-},
-["250819"] = {
-["quest"] = 10,
-["resource"] = 150,
-},
-},
-["Player-3685-0DFC95BB"] = {
-["241231"] = {
-["quest"] = 1,
-["gold"] = 702000,
-},
-["241106"] = {
-["quest"] = 10,
-},
-["260606"] = {
-["quest"] = 1,
-["resource"] = 75,
-},
-["241107"] = {
-["quest"] = 1,
-},
-["250105"] = {
-["quest"] = 2,
-["resource"] = 29,
-},
-["241105"] = {
-["quest"] = 4,
-["resource"] = 27,
-},
-["250101"] = {
-["quest"] = 3,
-},
-["241120"] = {
-["quest"] = 1,
-},
-["241112"] = {
-["quest"] = 4,
-},
-["241109"] = {
-["quest"] = 3,
-},
-},
-["Player-3685-0EC4EEC1"] = {
-["251020"] = {
-["resource"] = 200,
-["quest"] = 12,
-["gold"] = 234000,
-},
-["251023"] = {
-["quest"] = 1,
-},
-},
-["Player-3685-0A95F80C"] = {
-["251004"] = {
-["quest"] = 1,
-},
-["250821"] = {
-["quest"] = 4,
-},
-["250504"] = {
-["quest"] = 1,
-},
-["250321"] = {
-["quest"] = 4,
-["resource"] = 50,
-},
-["250411"] = {
-["quest"] = 1,
-},
-["250923"] = {
-["quest"] = 6,
-["resource"] = 94,
-},
-["250317"] = {
-["quest"] = 1,
-["resource"] = 92,
-},
-["251030"] = {
-["quest"] = 1,
-},
-["250816"] = {
-["quest"] = 5,
-["resource"] = 45,
-},
-["250817"] = {
-["quest"] = 1,
-},
-["260807"] = {
-["quest"] = 5,
-["resource"] = 200,
-},
-["250323"] = {
-["quest"] = 4,
-["resource"] = 100,
-},
-["261006"] = {
-["quest"] = 5,
-["gold"] = 341600,
-},
-["250401"] = {
-["artifact"] = 200,
-["quest"] = 1,
-["resource"] = 200,
-},
-["250307"] = {
-["quest"] = 3,
-["resource"] = 45,
-},
-["250806"] = {
-["quest"] = 3,
-["gold"] = 86400,
-},
-["250818"] = {
-["quest"] = 1,
-},
-["251001"] = {
-["artifact"] = 30,
-["quest"] = 6,
-["resource"] = 30,
-},
-["250326"] = {
-["quest"] = 2,
-},
-["250510"] = {
-["quest"] = 1,
-["resource"] = 100,
-},
-["250827"] = {
-["quest"] = 7,
-["resource"] = 202,
-},
-["250807"] = {
-["resource"] = 116,
-["quest"] = 5,
-["gold"] = 17745300,
-},
-["250303"] = {
-["quest"] = 3,
-},
-["250316"] = {
-["quest"] = 1,
-},
-["250907"] = {
-["quest"] = 5,
-["resource"] = 77,
-},
-["250531"] = {
-["quest"] = 1,
-},
-["260208"] = {
-["quest"] = 4,
-["resource"] = 32,
-},
-["250315"] = {
-["quest"] = 7,
-["gold"] = 702000,
-},
-},
-["Player-3685-0EC41CD1"] = {
-["251017"] = {
-["quest"] = 12,
-["resource"] = 600,
-["gold"] = 702000,
-},
-["251019"] = {
-["quest"] = 4,
-},
-["251023"] = {
-["quest"] = 1,
-},
-["251018"] = {
-["quest"] = 6,
-},
-["251016"] = {
-["quest"] = 2,
-},
-},
-["Player-3685-0722C2B9"] = {
-["250911"] = {
-["quest"] = 6,
-},
-["250427"] = {
-["artifact"] = 200,
-["quest"] = 1,
-["resource"] = 200,
-},
-["240929"] = {
-["quest"] = 1,
-},
-["260516"] = {
-["quest"] = 2,
-["gold"] = 683200,
-},
-["250114"] = {
-["quest"] = 1,
-},
-["250417"] = {
-["artifact"] = 200,
-["quest"] = 6,
-["resource"] = 200,
-},
-["251208"] = {
-["quest"] = 1,
-},
-["250306"] = {
-["resource"] = 45,
-["quest"] = 1,
-["gold"] = 9740900,
-},
-["250701"] = {
-["quest"] = 1,
-},
-["250107"] = {
-["quest"] = 4,
-["resource"] = 29,
-},
-["241003"] = {
-["quest"] = 1,
-},
-["250313"] = {
-["quest"] = 1,
-},
-["251026"] = {
-["quest"] = 1,
-["gold"] = 606600,
-},
-["240919"] = {
-["quest"] = 3,
-},
-["250814"] = {
-["resource"] = 45,
-["quest"] = 5,
-["gold"] = 10010500,
-},
-["260402"] = {
-["quest"] = 1,
-},
-["250618"] = {
-["quest"] = 1,
-},
-["241218"] = {
-["quest"] = 2,
-},
-["241231"] = {
-["quest"] = 2,
-["gold"] = 702000,
-},
-["260501"] = {
-["quest"] = 1,
-["gold"] = 10941972,
-},
-["241024"] = {
-["quest"] = 6,
-["resource"] = 1049,
-},
-["260405"] = {
-["quest"] = 1,
-["resource"] = 40,
-},
-["241224"] = {
-["quest"] = 1,
-},
-["250520"] = {
-["quest"] = 1,
-},
-["260415"] = {
-["quest"] = 1,
-},
-["240924"] = {
-["quest"] = 5,
-["gold"] = 10085200,
-},
-["250526"] = {
-["quest"] = 2,
-},
-["241120"] = {
-["quest"] = 1,
-},
-["260315"] = {
-["quest"] = 10,
-["gold"] = 341600,
-},
-["260330"] = {
-["quest"] = 1,
-},
-["241021"] = {
-["artifact"] = 36,
-["quest"] = 1,
-["resource"] = 36,
-},
-["241015"] = {
-["quest"] = 2,
-},
-["250331"] = {
-["resource"] = 150,
-["quest"] = 6,
-["gold"] = 8423800,
-},
-["250825"] = {
-["artifact"] = 200,
-["quest"] = 11,
-["resource"] = 300,
-["gold"] = 20558900,
-},
-["260313"] = {
-["quest"] = 1,
-["resource"] = 150,
-},
-["260208"] = {
-["quest"] = 4,
-},
-["251030"] = {
-["quest"] = 2,
-["resource"] = 1000,
-},
-["250103"] = {
-["quest"] = 1,
-["gold"] = 8290600,
-},
-["241217"] = {
-["quest"] = 2,
-},
-["260311"] = {
-["quest"] = 3,
-["gold"] = 319000,
-},
-["250722"] = {
-["quest"] = 2,
-},
-["250902"] = {
-["quest"] = 6,
-},
-["260911"] = {
-["quest"] = 1,
-["gold"] = 341600,
-},
-["251107"] = {
-["quest"] = 1,
-["resource"] = 1000,
-},
-["250314"] = {
-["artifact"] = 200,
-["quest"] = 2,
-["resource"] = 200,
-},
-["240930"] = {
-["quest"] = 4,
-["gold"] = 8336800,
-},
-["260321"] = {
-["quest"] = 1,
-["gold"] = 341600,
-},
-["260320"] = {
-["quest"] = 1,
-["gold"] = 341600,
-},
-["260316"] = {
-["quest"] = 4,
-["gold"] = 341600,
-},
-["260309"] = {
-["quest"] = 4,
-["gold"] = 319000,
-},
-["241008"] = {
-["quest"] = 2,
-},
-["251003"] = {
-["artifact"] = 30,
-["quest"] = 6,
-["resource"] = 30,
-},
-["241105"] = {
-["quest"] = 1,
-["gold"] = 9928000,
-},
-["241229"] = {
-["quest"] = 6,
-["gold"] = 8506600,
-},
-["250325"] = {
-["quest"] = 7,
-["resource"] = 250,
-},
-["260413"] = {
-["quest"] = 1,
-},
-["250321"] = {
-["artifact"] = 200,
-["resource"] = 211,
-["quest"] = 9,
-},
-["250104"] = {
-["quest"] = 4,
-["resource"] = 150,
-},
-["241226"] = {
-["quest"] = 1,
-},
-["260411"] = {
-["quest"] = 1,
-["resource"] = 40,
-},
-["260126"] = {
-["quest"] = 1,
-["gold"] = 9950100,
-},
-["260906"] = {
-["quest"] = 1,
-},
-["250408"] = {
-["quest"] = 1,
-},
-["250717"] = {
-["quest"] = 1,
-},
-["260127"] = {
-["quest"] = 4,
-["resource"] = 30,
-},
-["241225"] = {
-["quest"] = 1,
-},
-["250702"] = {
-["quest"] = 2,
-},
-["250617"] = {
-["quest"] = 1,
-},
-["260927"] = {
-["quest"] = 5,
-["gold"] = 683200,
-},
-["250917"] = {
-["artifact"] = 30,
-["resource"] = 121,
-["quest"] = 6,
-},
-["250531"] = {
-["quest"] = 1,
-},
-["240925"] = {
-["quest"] = 2,
-["gold"] = 8194800,
-},
-["250516"] = {
-["quest"] = 1,
-},
-["241020"] = {
-["quest"] = 4,
-},
-["250608"] = {
-["quest"] = 1,
-},
-["250322"] = {
-["quest"] = 3,
-["resource"] = 150,
-},
-["250309"] = {
-["quest"] = 5,
-},
-["250601"] = {
-["quest"] = 1,
-},
-["250310"] = {
-["quest"] = 1,
-},
-["241001"] = {
-["quest"] = 2,
-},
-["250420"] = {
-["resource"] = 34,
-["quest"] = 4,
-["gold"] = 8110600,
-},
-["250811"] = {
-["quest"] = 11,
-["resource"] = 43,
-["gold"] = 8096500,
-},
-["260403"] = {
-["quest"] = 1,
-["gold"] = 341600,
-},
-["250828"] = {
-["quest"] = 5,
-["gold"] = 9797100,
-},
-["260319"] = {
-["quest"] = 3,
-["resource"] = 50,
-},
-},
-["Player-3685-0990B6B7"] = {
-["250908"] = {
-["quest"] = 3,
-},
-["250811"] = {
-["quest"] = 8,
-},
-["250813"] = {
-["quest"] = 4,
-["resource"] = 45,
-},
-["250916"] = {
-["quest"] = 6,
-["resource"] = 241,
-},
-["240929"] = {
-["quest"] = 1,
-},
-["250826"] = {
-["quest"] = 6,
-},
-["250820"] = {
-["quest"] = 7,
-["resource"] = 45,
-["gold"] = 9994900,
-},
-["250903"] = {
-["quest"] = 6,
-["gold"] = 8189800,
-},
-["251006"] = {
-["quest"] = 6,
-["resource"] = 130,
-},
-["241005"] = {
-["artifact"] = 200,
-["quest"] = 1,
-["resource"] = 200,
-},
-["250603"] = {
-["quest"] = 1,
-},
-["250124"] = {
-["quest"] = 1,
-["gold"] = 702000,
-},
-["250810"] = {
-["quest"] = 1,
-},
-["241017"] = {
-["artifact"] = 230,
-["resource"] = 230,
-["quest"] = 2,
-["gold"] = 702000,
-},
-["240920"] = {
-["quest"] = 2,
-["gold"] = 10634700,
-},
-["250527"] = {
-["quest"] = 1,
-},
-["250809"] = {
-["quest"] = 10,
-["gold"] = 7968300,
-},
-["250824"] = {
-["quest"] = 1,
-},
-["241004"] = {
-["quest"] = 1,
-["gold"] = 9849700,
-},
-["241011"] = {
-["quest"] = 7,
-["gold"] = 9836900,
-},
-["260822"] = {
-["quest"] = 1,
-},
-["260523"] = {
-["quest"] = 1,
-["gold"] = 341600,
-},
-["250620"] = {
-["quest"] = 3,
-},
-["250910"] = {
-["quest"] = 6,
-["gold"] = 10018700,
-},
-["260417"] = {
-["quest"] = 6,
-["gold"] = 10180286,
-},
-["250528"] = {
-["quest"] = 1,
-},
-["260830"] = {
-["quest"] = 4,
-},
-["241016"] = {
-["quest"] = 4,
-},
-["241012"] = {
-["quest"] = 2,
-},
-["260423"] = {
-["quest"] = 1,
-},
-["260424"] = {
-["quest"] = 2,
-["resource"] = 75,
-},
-["250604"] = {
-["quest"] = 1,
-},
-["250815"] = {
-["quest"] = 1,
-},
-["250823"] = {
-["quest"] = 5,
-},
-["240926"] = {
-["quest"] = 6,
-},
-["250526"] = {
-["quest"] = 1,
-},
-["260413"] = {
-["quest"] = 2,
-["gold"] = 11077588,
-},
-["260418"] = {
-["quest"] = 2,
-["gold"] = 341600,
-},
-["260428"] = {
-["quest"] = 2,
-["gold"] = 11283572,
-},
-["240923"] = {
-["quest"] = 6,
-},
-},
-["Player-3685-0722B5D5"] = {
-["250212"] = {
-["quest"] = 3,
-},
-["250202"] = {
-["quest"] = 2,
-["gold"] = 8241700,
-},
-["260212"] = {
-["quest"] = 3,
-},
-["250301"] = {
-["quest"] = 1,
-},
-["250130"] = {
-["quest"] = 7,
-},
-["250129"] = {
-["quest"] = 4,
-},
-["260209"] = {
-["quest"] = 4,
-},
-},
-["Player-3685-0717BEFC"] = {
-["250131"] = {
-["quest"] = 13,
-},
-["250909"] = {
-["quest"] = 6,
-["gold"] = 10018700,
-},
-["250906"] = {
-["quest"] = 13,
-["resource"] = 450,
-},
-["250205"] = {
-["quest"] = 4,
-["gold"] = 8153500,
-},
-["250918"] = {
-["artifact"] = 30,
-["resource"] = 121,
-["quest"] = 6,
-},
-["250913"] = {
-["quest"] = 1,
-},
-["250126"] = {
-["quest"] = 5,
-},
-["250904"] = {
-["quest"] = 6,
-["gold"] = 8189800,
-},
-["250204"] = {
-["quest"] = 2,
-},
-["250202"] = {
-["quest"] = 3,
-["gold"] = 8001400,
-},
-["250201"] = {
-["resource"] = 1000,
-["quest"] = 5,
-["gold"] = 702000,
-},
-},
-["Player-3685-09491807"] = {
-["250607"] = {
-["quest"] = 4,
-},
-},
-},
-},
 ["quest"] = {
 ["global"] = {
 [43605] = 1,
@@ -3208,7 +652,7 @@ WQTrackerDB = {
 [86707] = 3,
 [81656] = 2,
 [42075] = 1,
-[94572] = 2,
+[94572] = 3,
 [81465] = 2,
 [82552] = 4,
 [92143] = 3,
@@ -3256,8 +700,9 @@ WQTrackerDB = {
 [92149] = 1,
 [48728] = 1,
 [87354] = 10,
+[95794] = 2,
 [44892] = 2,
-[95922] = 1,
+[95922] = 2,
 [92086] = 1,
 [44157] = 1,
 [44189] = 1,
@@ -3267,10 +712,11 @@ WQTrackerDB = {
 [43710] = 1,
 [94581] = 1,
 [43774] = 1,
+[98801] = 1,
 [44893] = 3,
 [46012] = 1,
 [41984] = 1,
-[92152] = 4,
+[92152] = 5,
 [42080] = 2,
 [42112] = 1,
 [42176] = 2,
@@ -3355,12 +801,12 @@ WQTrackerDB = {
 [88904] = 9,
 [48736] = 1,
 [89288] = 21,
-[92549] = 1,
+[92549] = 2,
 [91590] = 1,
 [44932] = 3,
 [41927] = 1,
 [48097] = 1,
-[91207] = 3,
+[91207] = 4,
 [78995] = 7,
 [42119] = 1,
 [42151] = 3,
@@ -3511,7 +957,7 @@ WQTrackerDB = {
 [82787] = 2,
 [81828] = 3,
 [40978] = 1,
-["total"] = 1460,
+["total"] = 1476,
 [95575] = 1,
 [44303] = 1,
 [82468] = 8,
@@ -3529,148 +975,149 @@ WQTrackerDB = {
 [82533] = 5,
 [91804] = 4,
 [44943] = 1,
-[41980] = 2,
+[91792] = 1,
+[41308] = 1,
 [95449] = 1,
-[82363] = 7,
-[42028] = 1,
-[42108] = 2,
+[46264] = 2,
+[84851] = 6,
+[45046] = 1,
 [92636] = 3,
 [82470] = 1,
-[89294] = 22,
-[91805] = 1,
+[42169] = 1,
+[91805] = 2,
 [81639] = 6,
-[42172] = 1,
+[42105] = 2,
 [41427] = 1,
 [81831] = 3,
-[42795] = 1,
+[42859] = 2,
 [92583] = 2,
-[92034] = 4,
-[81630] = 11,
-[43738] = 1,
+[93438] = 1,
+[81621] = 8,
+[82387] = 8,
 [46766] = 2,
-[41965] = 1,
+[85399] = 2,
 [42013] = 2,
-[88902] = 14,
-[86610] = 2,
+[81620] = 1,
+[46261] = 3,
 [81512] = 6,
 [91806] = 2,
 [82653] = 8,
-[42183] = 2,
+[41705] = 2,
 [43985] = 1,
 [44017] = 1,
-[82238] = 1,
-[91596] = 1,
-[79959] = 9,
+[44936] = 3,
+[91596] = 2,
+[42725] = 1,
 [82088] = 1,
-[95451] = 1,
-[44026] = 1,
-[81824] = 2,
-[48512] = 1,
+[95451] = 2,
+[44194] = 2,
+[45921] = 1,
+[48106] = 1,
 [44305] = 1,
-[43611] = 1,
+[44011] = 1,
 [48099] = 3,
-[41926] = 1,
-[43755] = 3,
-[85466] = 2,
-[45927] = 1,
+[86429] = 4,
+[91523] = 2,
+[42111] = 1,
+[47728] = 1,
 [86948] = 2,
-[95392] = 1,
+[92162] = 3,
 [91759] = 5,
 [83048] = 3,
-[91791] = 1,
-[42506] = 2,
-[44023] = 2,
-[43756] = 2,
-[41824] = 1,
-[45928] = 1,
-[44938] = 1,
-[43709] = 1,
-[91808] = 2,
-[44811] = 1,
+[42021] = 2,
+[43460] = 3,
+[41414] = 1,
+[92122] = 1,
+[43777] = 2,
+[43175] = 1,
+[43617] = 1,
+[85925] = 4,
+[91808] = 3,
+[86939] = 2,
 [86821] = 15,
 [91790] = 1,
-[41925] = 2,
+[42004] = 1,
 [44050] = 2,
-[46504] = 3,
+[41956] = 1,
 [44114] = 1,
 [46192] = 1,
-[85822] = 1,
-[79722] = 4,
-[42101] = 1,
+[97128] = 8,
+[41078] = 1,
+[42962] = 1,
 [43767] = 1,
-[86941] = 2,
+[43798] = 1,
 [81767] = 6,
 [41794] = 1,
-[85473] = 4,
-[45068] = 3,
+[45070] = 1,
+[41844] = 1,
 [91937] = 1,
 [85863] = 2,
 [84962] = 1,
-[53979] = 1,
+[41828] = 1,
 [82455] = 2,
-[85474] = 6,
-[46075] = 1,
+[83080] = 2,
+[42864] = 1,
 [45069] = 3,
 [41930] = 2,
 [91490] = 1,
-[42864] = 1,
-[83080] = 2,
+[46075] = 1,
+[85474] = 6,
 [43827] = 2,
-[41828] = 1,
+[53979] = 1,
 [91810] = 4,
-[41844] = 1,
-[45070] = 1,
+[45068] = 3,
+[85473] = 4,
 [85864] = 14,
 [86951] = 1,
-[43798] = 1,
+[86941] = 2,
 [48175] = 1,
-[42962] = 1,
-[41078] = 1,
-[97128] = 6,
-[41956] = 1,
-[42004] = 1,
+[79722] = 4,
+[42101] = 1,
+[85822] = 1,
+[46504] = 3,
+[41925] = 2,
 [91555] = 1,
-[86939] = 2,
-[85925] = 4,
-[43617] = 1,
-[43175] = 1,
-[43777] = 2,
-[92122] = 1,
-[41414] = 1,
-[43460] = 3,
-[42021] = 2,
+[44811] = 1,
+[43709] = 1,
+[44938] = 1,
+[45928] = 1,
+[41824] = 1,
+[43756] = 2,
+[44023] = 2,
+[42506] = 2,
+[91791] = 1,
 [92195] = 2,
-[92162] = 3,
-[47728] = 1,
-[42111] = 1,
-[91523] = 2,
-[86429] = 4,
+[45927] = 1,
+[95392] = 1,
+[85466] = 2,
+[43755] = 3,
+[41926] = 1,
 [43764] = 1,
-[44011] = 1,
-[48106] = 1,
-[45921] = 1,
-[44194] = 2,
-[42725] = 1,
+[43611] = 1,
+[48512] = 1,
+[81824] = 2,
+[44026] = 1,
+[79959] = 9,
 [81710] = 1,
-[44936] = 3,
-[41705] = 2,
+[82238] = 1,
+[42183] = 2,
 [84971] = 1,
-[46261] = 3,
-[81620] = 1,
+[86610] = 2,
+[88902] = 14,
 [46194] = 1,
-[85399] = 2,
-[82387] = 8,
-[81621] = 8,
-[93438] = 1,
+[41965] = 1,
+[43738] = 1,
+[81630] = 11,
+[92034] = 4,
 [82414] = 1,
-[42859] = 2,
-[42105] = 2,
-[42169] = 1,
-[45046] = 1,
-[84851] = 6,
-[46264] = 2,
-[41308] = 1,
-[91792] = 1,
+[42795] = 1,
+[42172] = 1,
+[89294] = 22,
+[42108] = 2,
+[42028] = 1,
+[82363] = 7,
+[41980] = 2,
+[96593] = 2,
 },
 ["character"] = {
 ["Player-3685-07180DDD"] = {
@@ -3686,271 +1133,271 @@ WQTrackerDB = {
 [82658] = 1,
 [85512] = 1,
 [81825] = 1,
+[85488] = 1,
 [85270] = 1,
-[82387] = 1,
-[79722] = 1,
+[76586] = 4,
 [85088] = 2,
 ["total"] = 25,
 [81465] = 1,
-[76586] = 4,
-[85488] = 1,
+[79722] = 1,
+[82387] = 1,
 },
 ["Player-3685-0EBFE1C9"] = {
 [41692] = 1,
+[42274] = 2,
+[44067] = 2,
 [43756] = 2,
 [43764] = 1,
-[48091] = 1,
-[48099] = 3,
 [43772] = 1,
 [46075] = 1,
-[43453] = 1,
-[45804] = 4,
+[42178] = 2,
+[42864] = 1,
 [42019] = 1,
 [42027] = 1,
-[42927] = 1,
+[43437] = 1,
 [43063] = 1,
-[43429] = 1,
+[44194] = 1,
 [43079] = 1,
-[43963] = 4,
+[46194] = 1,
 [43605] = 1,
 [41828] = 1,
-[41980] = 2,
+[48100] = 1,
 [45924] = 2,
-[43709] = 1,
+[43454] = 2,
 [41095] = 3,
 [42123] = 1,
 [44936] = 3,
-[44012] = 1,
+[42211] = 2,
 [43932] = 1,
 [43430] = 3,
-[47724] = 1,
-[48100] = 1,
-[43454] = 2,
+[42624] = 2,
+[46825] = 1,
+[43709] = 1,
 [46012] = 1,
 [40920] = 1,
-[41078] = 1,
+[48728] = 1,
 [41956] = 1,
-[44895] = 1,
-[45032] = 1,
-[46825] = 1,
+[42090] = 2,
+[44012] = 1,
+[41980] = 2,
 [42075] = 1,
 [42506] = 1,
 [42004] = 1,
 [39462] = 1,
 [43804] = 1,
 [42028] = 1,
-[41414] = 1,
+[43327] = 1,
 [41789] = 3,
 [44857] = 1,
-[41844] = 1,
-[43630] = 1,
+[42076] = 2,
+[41925] = 2,
 [43606] = 1,
-[44847] = 1,
-[48106] = 1,
-[45925] = 2,
+[43827] = 1,
+[42172] = 1,
+[43630] = 1,
 [42108] = 2,
-[44730] = 4,
+[43710] = 1,
 [42124] = 3,
 [44937] = 2,
-[42969] = 3,
-[45070] = 1,
-[44026] = 1,
+[41949] = 1,
+[44050] = 2,
+[42021] = 2,
 [41144] = 2,
 [43192] = 1,
-[43710] = 1,
-[44021] = 1,
+[44730] = 4,
+[42101] = 1,
 [47551] = 1,
-[41949] = 1,
-[43771] = 2,
+[42969] = 3,
+[45046] = 1,
 [41965] = 1,
-[46197] = 1,
-[43766] = 1,
-[41926] = 1,
-[41623] = 1,
-[44759] = 3,
+[44157] = 1,
+[44021] = 1,
+[46261] = 3,
+[44938] = 1,
+[42209] = 2,
 [42013] = 2,
 [42276] = 1,
-[41691] = 1,
-[43193] = 1,
-[43460] = 2,
+[44751] = 1,
+[42014] = 2,
+[46010] = 1,
 [43328] = 3,
 [43336] = 1,
-[42177] = 2,
+[43452] = 2,
 ["total"] = 360,
 [43615] = 1,
 [48723] = 1,
 [45926] = 1,
-[46504] = 1,
-[44157] = 1,
-[46261] = 3,
-[44938] = 1,
-[42962] = 1,
-[44189] = 1,
-[42269] = 1,
-[41145] = 4,
-[43448] = 1,
+[42169] = 1,
+[46197] = 1,
 [46006] = 2,
-[43807] = 2,
-[47552] = 1,
+[41623] = 1,
+[42022] = 1,
+[44189] = 1,
+[42779] = 1,
+[41145] = 4,
+[43193] = 1,
+[41926] = 1,
+[46867] = 1,
+[42962] = 1,
 [41950] = 2,
-[41090] = 1,
+[42620] = 2,
 [43751] = 5,
 [43759] = 1,
 [43767] = 1,
 [46325] = 1,
 [40978] = 1,
 [44811] = 1,
-[44054] = 1,
-[46867] = 1,
+[42269] = 1,
+[43807] = 2,
 [42795] = 1,
-[43616] = 1,
-[42620] = 2,
+[48732] = 1,
+[48740] = 1,
 [42819] = 1,
-[43951] = 1,
+[48286] = 1,
 [91789] = 1,
-[42174] = 1,
-[42086] = 1,
+[43959] = 2,
+[43616] = 1,
 [42859] = 2,
 [45927] = 1,
-[48740] = 1,
+[41090] = 1,
 [47728] = 1,
-[44894] = 2,
+[42089] = 1,
 [44939] = 3,
 [42652] = 2,
 [42150] = 1,
 [43943] = 4,
-[48286] = 1,
-[43959] = 2,
+[43951] = 1,
+[42174] = 1,
 [41927] = 1,
 [41930] = 2,
 [91790] = 1,
-[41818] = 1,
-[43513] = 1,
+[41308] = 1,
 [48103] = 1,
-[48095] = 1,
 [44023] = 1,
+[48095] = 1,
+[43513] = 1,
 [41416] = 2,
 [43784] = 1,
 [44815] = 1,
 [42780] = 1,
-[42071] = 1,
 [48701] = 2,
-[46932] = 1,
-[42725] = 1,
+[44119] = 1,
+[44892] = 2,
+[43745] = 1,
 [48175] = 1,
-[42511] = 1,
-[91791] = 1,
+[43786] = 2,
+[42071] = 1,
 [41824] = 1,
-[43617] = 1,
-[43458] = 1,
+[46932] = 1,
+[42183] = 1,
 [45928] = 1,
 [42111] = 1,
 [42119] = 1,
 [44932] = 3,
-[46016] = 1,
-[44017] = 1,
-[42151] = 2,
-[48829] = 1,
-[41961] = 3,
-[43745] = 1,
-[42183] = 1,
 [41936] = 2,
-[46279] = 1,
-[41697] = 2,
+[48097] = 1,
+[42151] = 2,
+[91792] = 1,
+[41706] = 1,
 [41705] = 1,
+[43458] = 1,
+[46016] = 1,
+[48829] = 1,
+[41697] = 2,
+[42725] = 1,
 [43753] = 1,
 [48096] = 1,
 [41984] = 1,
 [43777] = 1,
-[45068] = 3,
 [44303] = 1,
-[46017] = 1,
+[45068] = 3,
+[41427] = 1,
 [42024] = 1,
 [42797] = 1,
 [44287] = 1,
-[46766] = 2,
-[41992] = 3,
+[42176] = 2,
+[43769] = 1,
 [41091] = 1,
-[43722] = 1,
+[44305] = 1,
 [42080] = 2,
 [44893] = 2,
 [45921] = 1,
-[44011] = 1,
-[42112] = 1,
-[43618] = 1,
-[44933] = 1,
-[42991] = 1,
 [46192] = 1,
-[44305] = 1,
+[42112] = 1,
+[42991] = 1,
+[44933] = 1,
+[43618] = 1,
+[44011] = 1,
+[43722] = 1,
 [45985] = 1,
-[43769] = 1,
-[42176] = 2,
+[41992] = 3,
+[46766] = 2,
 [46264] = 2,
-[41427] = 1,
+[46017] = 1,
 [43985] = 1,
 [43738] = 1,
-[41706] = 1,
-[91792] = 1,
-[48097] = 1,
+[41961] = 3,
+[46279] = 1,
+[44017] = 1,
 [48105] = 1,
 [43778] = 2,
-[43786] = 2,
+[42511] = 1,
 [45069] = 2,
-[44892] = 2,
-[44119] = 1,
+[43617] = 1,
+[91791] = 1,
 [42798] = 1,
 [42806] = 1,
 [41794] = 1,
 [43332] = 1,
 [42830] = 3,
-[41308] = 1,
+[41818] = 1,
 [43611] = 1,
-[42089] = 1,
+[44894] = 2,
 [45922] = 1,
 [42105] = 1,
 [42623] = 1,
-[48732] = 1,
+[42086] = 1,
 [44934] = 4,
 [48512] = 1,
-[42779] = 1,
-[42022] = 1,
+[44054] = 1,
+[47552] = 1,
 [43436] = 1,
-[42169] = 1,
-[43452] = 2,
-[46010] = 1,
-[42014] = 2,
-[44751] = 1,
-[42209] = 2,
+[46504] = 1,
+[42177] = 2,
+[43460] = 2,
+[43448] = 1,
+[41691] = 1,
+[44759] = 3,
 [44002] = 1,
 [43755] = 2,
 [48098] = 1,
-[45046] = 1,
-[42101] = 1,
-[42021] = 2,
-[44050] = 2,
+[48106] = 1,
+[43766] = 1,
+[43771] = 2,
+[45070] = 1,
 [42018] = 2,
 [42026] = 1,
-[42172] = 1,
-[43827] = 1,
-[41925] = 2,
-[42076] = 2,
-[43327] = 1,
+[44026] = 1,
+[44847] = 1,
+[45925] = 2,
+[41844] = 1,
+[41414] = 1,
 [44114] = 1,
 [43612] = 2,
-[42090] = 2,
-[48728] = 1,
+[44895] = 1,
+[41078] = 1,
 [48736] = 1,
-[42624] = 2,
-[42211] = 2,
+[47724] = 1,
+[45032] = 1,
 [44935] = 2,
 [44943] = 1,
-[46194] = 1,
-[44194] = 1,
-[43437] = 1,
-[42864] = 1,
-[42178] = 2,
-[44067] = 2,
-[42274] = 2,
+[43963] = 4,
+[43429] = 1,
+[42927] = 1,
+[45804] = 4,
+[43453] = 1,
+[48099] = 3,
+[48091] = 1,
 },
 ["Player-3685-099FD3E3"] = {
 [84948] = 4,
@@ -3976,30 +1423,32 @@ WQTrackerDB = {
 [86939] = 1,
 [82852] = 1,
 [88904] = 1,
-[89293] = 1,
+[85524] = 1,
 [82234] = 1,
 [84994] = 1,
 [81675] = 1,
 [91759] = 1,
 [81620] = 1,
 [81624] = 2,
-[87354] = 1,
-[82455] = 1,
-[82518] = 2,
-[86869] = 1,
-[85513] = 1,
-[82324] = 1,
-[82266] = 1,
-[82237] = 1,
-[91779] = 1,
 [82363] = 1,
+[91779] = 1,
+[82455] = 1,
+[86869] = 1,
+[82237] = 1,
+[82266] = 1,
+[82324] = 1,
+[85513] = 1,
+[82518] = 2,
+[87354] = 1,
 [89291] = 1,
-[85524] = 1,
+[89293] = 1,
 },
-["Player-3685-0ACADE27"] = {
-[83079] = 1,
-["total"] = 3,
-[76586] = 2,
+["Player-3685-09491807"] = {
+[82456] = 1,
+[82523] = 1,
+[82584] = 1,
+[83930] = 1,
+["total"] = 4,
 },
 ["Player-3685-0A7F3116"] = {
 [85460] = 3,
@@ -4026,86 +1475,48 @@ WQTrackerDB = {
 [84962] = 1,
 [96432] = 1,
 [82387] = 1,
+[86872] = 2,
 [81639] = 1,
-[84852] = 1,
 [85864] = 1,
 [89293] = 2,
-[86429] = 1,
+[87354] = 1,
 [86821] = 3,
 [82531] = 1,
+[79722] = 1,
+[86707] = 1,
 [89294] = 2,
-[86707] = 1,
-[82364] = 1,
 [81675] = 1,
-[96268] = 1,
-[85400] = 1,
-[82256] = 1,
-[82524] = 1,
-[81825] = 1,
-[79116] = 1,
-[86869] = 2,
-[83080] = 1,
-[82332] = 1,
 [95575] = 1,
-[79722] = 1,
-[79959] = 1,
-[87354] = 1,
-[89291] = 1,
-[86872] = 2,
-},
-["Player-3685-0717C7FF"] = {
-[81621] = 1,
-[92146] = 1,
-[82456] = 1,
-[81767] = 1,
-[82653] = 1,
-[81649] = 1,
-[81653] = 1,
-[79960] = 1,
-[89288] = 1,
-["total"] = 63,
-[76586] = 5,
-[81630] = 1,
-[82583] = 1,
-[81831] = 1,
-[83536] = 1,
-[82481] = 1,
-[82225] = 1,
-[83930] = 1,
-[91804] = 1,
-[82531] = 1,
-[82288] = 1,
-[81615] = 1,
-[82586] = 1,
-[84852] = 1,
-[82533] = 2,
-[82387] = 2,
-[81824] = 1,
-[82521] = 1,
-[85864] = 1,
-[92105] = 1,
-[82470] = 1,
+[85400] = 1,
+[82332] = 1,
+[83080] = 1,
+[79116] = 1,
+[81825] = 1,
+[86869] = 2,
+[82524] = 1,
+[82256] = 1,
+[96268] = 1,
 [82364] = 1,
-[81675] = 2,
-[92121] = 1,
-[86707] = 1,
-[89294] = 1,
-[79722] = 1,
-[82518] = 1,
-[78974] = 1,
-[81624] = 2,
-[81750] = 1,
-[82451] = 1,
-[82266] = 1,
-[86869] = 1,
-[82526] = 3,
-[85113] = 1,
-[81828] = 1,
-[81656] = 1,
-[79959] = 3,
-[78995] = 1,
+[79959] = 1,
+[86429] = 1,
 [89291] = 1,
-[97128] = 1,
+[84852] = 1,
+},
+["Player-3685-0EC4EEC1"] = {
+["total"] = 13,
+[43436] = 1,
+[42071] = 1,
+[41949] = 1,
+[43513] = 1,
+[43774] = 1,
+[42183] = 1,
+[42926] = 1,
+[45049] = 1,
+[43827] = 1,
+[43175] = 1,
+[44893] = 1,
+[42243] = 1,
+[42178] = 1,
 },
 ["Player-3685-07F1620A"] = {
 [82363] = 2,
@@ -4156,7 +1567,7 @@ WQTrackerDB = {
 [82288] = 2,
 [93524] = 1,
 [93046] = 1,
-["total"] = 278,
+["total"] = 280,
 [85460] = 6,
 [91596] = 1,
 [93397] = 1,
@@ -4169,6 +1580,7 @@ WQTrackerDB = {
 [92123] = 2,
 [93669] = 1,
 [85270] = 2,
+[98801] = 1,
 [82258] = 1,
 [88904] = 1,
 [81828] = 1,
@@ -4208,84 +1620,85 @@ WQTrackerDB = {
 [78995] = 2,
 [82852] = 1,
 [86948] = 1,
-[94611] = 1,
+[97128] = 2,
+[85863] = 1,
 [85466] = 1,
 [91602] = 1,
-[95918] = 1,
-[94572] = 1,
+[87759] = 1,
+[91803] = 1,
 [92160] = 1,
 [86821] = 4,
 [91937] = 1,
 [82518] = 1,
 [86869] = 5,
-[95449] = 1,
+[85088] = 2,
 [86391] = 1,
-[83048] = 1,
+[93244] = 1,
 [91523] = 1,
 [93579] = 1,
 [91810] = 2,
-[92120] = 1,
+[92143] = 1,
 [85467] = 1,
-[93053] = 1,
-[91555] = 1,
+[91601] = 2,
+[92549] = 1,
 [85515] = 1,
-[86800] = 1,
-[85263] = 1,
-[92122] = 1,
+[85518] = 3,
+[87354] = 2,
+[91799] = 1,
 [82519] = 1,
-[79722] = 1,
 [81767] = 2,
-[81854] = 2,
-[81831] = 1,
+[92141] = 1,
+[91390] = 1,
+[81827] = 1,
 [92034] = 1,
 [92560] = 1,
-[89291] = 3,
 [81862] = 1,
+[82585] = 1,
 [89293] = 3,
 [91604] = 1,
-[85390] = 1,
+[92731] = 1,
 [81691] = 1,
 [92162] = 2,
-[82225] = 2,
+[89288] = 4,
 [86584] = 1,
-[91595] = 1,
-[91207] = 1,
+[86872] = 3,
+[82266] = 1,
 [46504] = 1,
-[82521] = 3,
+[96593] = 1,
 [86409] = 1,
 [84948] = 11,
 [91796] = 1,
 [82584] = 1,
 [92085] = 1,
 [89294] = 4,
-[82456] = 1,
-[92146] = 1,
 [82120] = 1,
+[92146] = 1,
+[82456] = 1,
 [93438] = 1,
 [82234] = 1,
 [92195] = 1,
-[82266] = 1,
-[86872] = 3,
-[89288] = 4,
-[92731] = 1,
-[82585] = 1,
+[82521] = 3,
+[91207] = 1,
+[91595] = 1,
+[82225] = 2,
+[85390] = 1,
 [92546] = 1,
-[81827] = 1,
-[91390] = 1,
-[92141] = 1,
+[89291] = 3,
+[81831] = 1,
+[81854] = 2,
 [91590] = 1,
-[91799] = 1,
-[87354] = 2,
-[85518] = 3,
-[92549] = 1,
-[91601] = 2,
-[92143] = 1,
-[93244] = 1,
-[85088] = 2,
-[91803] = 1,
-[87759] = 1,
-[85863] = 1,
-[97128] = 2,
+[79722] = 1,
+[92122] = 1,
+[85263] = 1,
+[86800] = 1,
+[91555] = 1,
+[93053] = 1,
+[92120] = 1,
+[83048] = 1,
+[95449] = 1,
+[94572] = 1,
+[95918] = 1,
+[94611] = 1,
 },
 ["Player-3685-0DFC95BB"] = {
 [82120] = 1,
@@ -4298,100 +1711,174 @@ WQTrackerDB = {
 [81828] = 1,
 [83537] = 1,
 [82206] = 1,
-[82585] = 1,
+[82526] = 2,
 [81621] = 1,
 [82088] = 1,
 [82586] = 1,
 [84851] = 1,
-[81653] = 1,
+[82552] = 1,
 [92636] = 1,
 [79959] = 1,
 [82658] = 1,
 [82133] = 1,
 [76586] = 2,
-["total"] = 30,
+[81656] = 1,
 [82852] = 1,
 [81512] = 1,
 [83079] = 1,
 [82238] = 1,
-[81656] = 1,
-[82552] = 1,
-[82526] = 2,
+["total"] = 30,
+[81653] = 1,
+[82585] = 1,
 },
-["Player-3685-0EC4EEC1"] = {
-["total"] = 13,
-[44893] = 1,
-[42183] = 1,
-[41949] = 1,
-[42178] = 1,
-[45049] = 1,
-[42243] = 1,
-[42926] = 1,
-[43774] = 1,
-[43827] = 1,
-[43175] = 1,
-[43513] = 1,
-[42071] = 1,
-[43436] = 1,
-},
-["Player-3685-0A95F80C"] = {
-[85515] = 1,
-[85397] = 1,
-[87354] = 2,
+["Player-3685-0717C7FF"] = {
+[81621] = 1,
 [92146] = 1,
-[85925] = 1,
-[88902] = 2,
-[92560] = 1,
-[89288] = 4,
-[94572] = 1,
-[81862] = 1,
-["total"] = 89,
-[85460] = 6,
-[82256] = 1,
-[76586] = 6,
-[97128] = 1,
-[86800] = 1,
-[84852] = 1,
-[85863] = 1,
-[93904] = 1,
-[82658] = 1,
-[92364] = 1,
-[82225] = 1,
-[82332] = 2,
-[86391] = 1,
-[85513] = 1,
-[86872] = 3,
-[81615] = 1,
-[92140] = 1,
-[85466] = 1,
-[82206] = 1,
-[82324] = 1,
-[86305] = 1,
-[81639] = 1,
-[85864] = 3,
-[94425] = 1,
-[86821] = 2,
-[84994] = 1,
-[85088] = 4,
-[92121] = 1,
-[86959] = 1,
-[89294] = 4,
-[85514] = 1,
-[91759] = 1,
-[89293] = 3,
-[81750] = 1,
-[82258] = 2,
-[91523] = 1,
-[91779] = 1,
-[86869] = 4,
-[83718] = 1,
-[86584] = 1,
-[86429] = 1,
-[82288] = 1,
-[86957] = 1,
-[85855] = 1,
-[89291] = 1,
 [78995] = 1,
+[89288] = 1,
+[82456] = 1,
+[81767] = 1,
+[82653] = 1,
+[81649] = 1,
+[81653] = 1,
+[94572] = 1,
+[79960] = 1,
+[91808] = 1,
+[82531] = 1,
+[81630] = 1,
+["total"] = 74,
+[81831] = 1,
+[82481] = 1,
+[76586] = 5,
+[97128] = 3,
+[82225] = 1,
+[82583] = 1,
+[91596] = 1,
+[83536] = 1,
+[92549] = 1,
+[91805] = 1,
+[82288] = 1,
+[83930] = 1,
+[91207] = 1,
+[82266] = 1,
+[82387] = 2,
+[81615] = 1,
+[95794] = 1,
+[82521] = 1,
+[81750] = 1,
+[92152] = 1,
+[81824] = 1,
+[84852] = 1,
+[85864] = 1,
+[92105] = 1,
+[82470] = 1,
+[81828] = 1,
+[79722] = 1,
+[92121] = 1,
+[86707] = 1,
+[82364] = 1,
+[81675] = 2,
+[89294] = 1,
+[78974] = 1,
+[81624] = 2,
+[82533] = 2,
+[82451] = 1,
+[82518] = 1,
+[86869] = 1,
+[82526] = 3,
+[85113] = 1,
+[96593] = 1,
+[81656] = 1,
+[79959] = 3,
+[82586] = 1,
+[89291] = 1,
+[91804] = 1,
+},
+["Player-3685-0990B6B7"] = {
+[81827] = 1,
+[92138] = 1,
+[82526] = 1,
+[82288] = 1,
+[94996] = 1,
+[85487] = 1,
+[91591] = 1,
+[92123] = 1,
+[85400] = 1,
+[86821] = 3,
+[81630] = 1,
+[92560] = 1,
+[84948] = 2,
+[86869] = 4,
+[81710] = 1,
+[85925] = 1,
+[81615] = 1,
+[85822] = 1,
+[81512] = 1,
+[89267] = 1,
+[88902] = 2,
+[89291] = 2,
+[91601] = 2,
+[85513] = 1,
+[91490] = 1,
+[81854] = 1,
+[81862] = 1,
+[81624] = 1,
+[82521] = 1,
+[91800] = 1,
+[85474] = 1,
+[85514] = 1,
+[82363] = 1,
+[82387] = 1,
+[83538] = 1,
+[78974] = 1,
+[88904] = 3,
+[89293] = 3,
+[82324] = 2,
+[82332] = 1,
+[85515] = 1,
+["total"] = 132,
+[82364] = 2,
+[97128] = 1,
+[82531] = 2,
+[85460] = 6,
+[92143] = 1,
+[76586] = 11,
+[89294] = 5,
+[84994] = 1,
+[82206] = 1,
+[95922] = 1,
+[82237] = 1,
+[89288] = 4,
+[91810] = 1,
+[93524] = 1,
+[92152] = 1,
+[82787] = 1,
+[79960] = 1,
+[81653] = 2,
+[85834] = 1,
+[94574] = 1,
+[92141] = 1,
+[85864] = 3,
+[81675] = 1,
+[82653] = 1,
+[90962] = 1,
+[87354] = 2,
+[85263] = 2,
+[85398] = 1,
+[82266] = 1,
+[86872] = 5,
+[82120] = 1,
+[92034] = 1,
+[85473] = 1,
+[81824] = 1,
+[82533] = 1,
+[82414] = 1,
+[88774] = 1,
+[86367] = 2,
+[84851] = 1,
+[86584] = 2,
+[86391] = 1,
+[91801] = 1,
 },
 ["Player-3685-0EC41CD1"] = {
 [41961] = 1,
@@ -4402,24 +1889,24 @@ WQTrackerDB = {
 [45069] = 1,
 [42623] = 1,
 [43430] = 1,
-[43460] = 1,
+[41992] = 1,
 [43429] = 1,
-[42274] = 1,
+[43328] = 1,
 [44023] = 1,
 [42124] = 1,
 [43777] = 1,
-["total"] = 25,
+[42506] = 1,
 [42105] = 1,
 [44287] = 1,
+[43193] = 1,
 [41705] = 1,
 [42511] = 1,
-[43193] = 1,
 [43753] = 1,
-[42506] = 1,
+["total"] = 25,
 [43755] = 1,
-[43328] = 1,
+[42274] = 1,
 [42269] = 1,
-[41992] = 1,
+[43460] = 1,
 },
 ["Player-3685-0722C2B9"] = {
 [82363] = 3,
@@ -4445,6 +1932,7 @@ WQTrackerDB = {
 [91801] = 1,
 [82653] = 2,
 [91594] = 1,
+[95451] = 1,
 [92152] = 2,
 [79960] = 1,
 [82526] = 2,
@@ -4505,143 +1993,118 @@ WQTrackerDB = {
 [83028] = 1,
 [86869] = 3,
 [91810] = 1,
+[95922] = 1,
 [85515] = 2,
 [82519] = 1,
 [82041] = 1,
 [92034] = 2,
 [92560] = 1,
-[91779] = 1,
+[91592] = 1,
+[91798] = 1,
 [89293] = 3,
-[79959] = 1,
+[81827] = 2,
 [81675] = 1,
 [82456] = 3,
 [92162] = 1,
-[82531] = 2,
+[92146] = 1,
 [86584] = 1,
-["total"] = 236,
-[92138] = 1,
+["total"] = 239,
+[86939] = 1,
 [82552] = 1,
-[82324] = 1,
-[85514] = 1,
-[85474] = 2,
-[79116] = 1,
-[85263] = 2,
-[81854] = 1,
+[82518] = 1,
+[86367] = 2,
+[82455] = 1,
+[85518] = 2,
+[81630] = 3,
+[46504] = 1,
 [89294] = 4,
-[85513] = 2,
-[92141] = 1,
+[84948] = 5,
+[85512] = 1,
 [53979] = 1,
-[91207] = 2,
+[86957] = 1,
 [82234] = 2,
 [92195] = 1,
 [82521] = 2,
-[86872] = 5,
-[81512] = 1,
+[91207] = 2,
+[85925] = 1,
 [82266] = 2,
 [82585] = 1,
 [92546] = 1,
-[85925] = 1,
-[86957] = 1,
-[85512] = 1,
-[84948] = 5,
-[46504] = 1,
-[81630] = 3,
-[85518] = 2,
-[82455] = 1,
-[86367] = 2,
-[82518] = 1,
-[86939] = 1,
-[85088] = 5,
-[92146] = 1,
-[81827] = 2,
-[91798] = 1,
-[91592] = 1,
-},
-["Player-3685-0990B6B7"] = {
-[81827] = 1,
-[92138] = 1,
-[82526] = 1,
-[82288] = 1,
-[94996] = 1,
-[85487] = 1,
-[91591] = 1,
-[92123] = 1,
-[85400] = 1,
-[86821] = 3,
-[81630] = 1,
-[92560] = 1,
-[84948] = 2,
-[86869] = 4,
-[81710] = 1,
-[85925] = 1,
-[81615] = 1,
-[85822] = 1,
 [81512] = 1,
-[89267] = 1,
-[88902] = 2,
-[89291] = 2,
-[91601] = 2,
-[85513] = 1,
-[91490] = 1,
-[81854] = 1,
-[81862] = 1,
-[81624] = 1,
-[82521] = 1,
-[91800] = 1,
-[85474] = 1,
-[85514] = 1,
-[82363] = 1,
-[82387] = 1,
-[83538] = 1,
-[78974] = 1,
-[88904] = 3,
-[89293] = 3,
-[82324] = 2,
-[82332] = 1,
-[85515] = 1,
-["total"] = 132,
-[82364] = 2,
-[97128] = 1,
-[82531] = 2,
-[85460] = 6,
-[91801] = 1,
-[76586] = 11,
-[89294] = 5,
-[86391] = 1,
-[86584] = 2,
-[95922] = 1,
-[82237] = 1,
-[86367] = 2,
-[88774] = 1,
-[93524] = 1,
-[92152] = 1,
-[82533] = 1,
-[81824] = 1,
-[85473] = 1,
-[85834] = 1,
-[92034] = 1,
-[92141] = 1,
 [86872] = 5,
-[81675] = 1,
-[82266] = 1,
-[90962] = 1,
-[87354] = 2,
+[92141] = 1,
+[85513] = 2,
+[81854] = 1,
+[79116] = 1,
 [85263] = 2,
-[85398] = 1,
-[82653] = 1,
-[85864] = 3,
-[82120] = 1,
-[94574] = 1,
-[81653] = 2,
-[79960] = 1,
-[82787] = 1,
-[82414] = 1,
-[91810] = 1,
+[85474] = 2,
+[85514] = 1,
+[82324] = 1,
+[92138] = 1,
+[85088] = 5,
+[82531] = 2,
+[79959] = 1,
+[91779] = 1,
+[95794] = 1,
+},
+["Player-3685-0A95F80C"] = {
+[85515] = 1,
+[85397] = 1,
+[87354] = 2,
+[92146] = 1,
+[85925] = 1,
+[88902] = 2,
+[92560] = 1,
 [89288] = 4,
-[84851] = 1,
-[82206] = 1,
+[78995] = 1,
+[81862] = 1,
+["total"] = 89,
+[85460] = 6,
+[85855] = 1,
+[82256] = 1,
+[97128] = 1,
+[86800] = 1,
+[86957] = 1,
+[85863] = 1,
+[82288] = 1,
+[82658] = 1,
+[92364] = 1,
+[82225] = 1,
+[86429] = 1,
+[86391] = 1,
+[85513] = 1,
+[86584] = 1,
+[81615] = 1,
+[93904] = 1,
+[85466] = 1,
+[84852] = 1,
+[82324] = 1,
+[85864] = 3,
+[82332] = 2,
+[86872] = 3,
+[91779] = 1,
 [84994] = 1,
-[92143] = 1,
+[86821] = 2,
+[85088] = 4,
+[92121] = 1,
+[86959] = 1,
+[89294] = 4,
+[85514] = 1,
+[91759] = 1,
+[89293] = 3,
+[81750] = 1,
+[82258] = 2,
+[91523] = 1,
+[94425] = 1,
+[86869] = 4,
+[83718] = 1,
+[86305] = 1,
+[81639] = 1,
+[92140] = 1,
+[82206] = 1,
+[76586] = 6,
+[89291] = 1,
+[94572] = 1,
 },
 ["Player-3685-0722B5D5"] = {
 [82523] = 1,
@@ -4654,19 +2117,19 @@ WQTrackerDB = {
 [82237] = 2,
 [82456] = 1,
 [82526] = 1,
-[86951] = 1,
-[83048] = 1,
+[82266] = 1,
+[91759] = 1,
 [82658] = 2,
-[82197] = 1,
 [81639] = 1,
+[82197] = 1,
 [91778] = 1,
-[86959] = 1,
+["total"] = 24,
 [82234] = 1,
 [86948] = 1,
-["total"] = 24,
+[86959] = 1,
 [82519] = 1,
-[91759] = 1,
-[82266] = 1,
+[83048] = 1,
+[86951] = 1,
 },
 ["Player-3685-0717BEFC"] = {
 [84948] = 2,
@@ -4689,45 +2152,2661 @@ WQTrackerDB = {
 [82481] = 1,
 [86391] = 1,
 [82237] = 1,
-[82523] = 1,
-[82288] = 1,
+[82552] = 1,
+[89293] = 1,
 [85399] = 1,
-[82524] = 1,
+[89241] = 1,
 [83048] = 1,
-[81512] = 1,
-[86872] = 2,
+[85397] = 1,
+[82584] = 2,
 [84852] = 1,
-[85864] = 1,
-[82364] = 1,
-[82526] = 1,
+[86872] = 2,
+[89294] = 2,
+[85487] = 1,
 [86821] = 1,
 [88904] = 2,
 [82041] = 1,
 [82234] = 1,
-[89294] = 2,
+[82364] = 1,
 [81639] = 1,
-[82266] = 1,
+[79116] = 1,
 [85400] = 1,
 [81750] = 1,
-[82852] = 1,
 [82332] = 1,
-[79116] = 1,
+[82852] = 1,
+[82266] = 1,
 [86869] = 2,
-[85487] = 1,
+[82526] = 1,
 [83538] = 1,
-[82584] = 2,
-[85397] = 1,
+[85864] = 1,
+[81512] = 1,
 [79959] = 1,
-[89241] = 1,
-[89293] = 1,
-[82552] = 1,
+[82524] = 1,
+[82288] = 1,
+[82523] = 1,
+},
+["Player-3685-0ACADE27"] = {
+[83079] = 1,
+["total"] = 3,
+[76586] = 2,
+},
+},
+},
+["period"] = {
+["global"] = {
+["251004"] = {
+["quest"] = 1,
+},
+["250504"] = {
+["quest"] = 1,
+},
+["250321"] = {
+["artifact"] = 200,
+["resource"] = 261,
+["quest"] = 13,
+},
+["250427"] = {
+["artifact"] = 200,
+["quest"] = 1,
+["resource"] = 200,
+},
+["251108"] = {
+["quest"] = 1,
+},
+["250803"] = {
+["quest"] = 1,
+},
+["260516"] = {
+["quest"] = 2,
+["gold"] = 683200,
+},
+["251006"] = {
+["quest"] = 6,
+["resource"] = 130,
+},
+["250125"] = {
+["quest"] = 1,
+},
+["250603"] = {
+["quest"] = 1,
+},
+["250812"] = {
+["resource"] = 1000,
+["quest"] = 11,
+["gold"] = 9951100,
+},
+["260922"] = {
+["quest"] = 1,
+},
+["251116"] = {
+["quest"] = 1,
+},
+["250701"] = {
+["quest"] = 1,
+},
+["241004"] = {
+["quest"] = 1,
+["gold"] = 9849700,
+},
+["250205"] = {
+["quest"] = 4,
+["gold"] = 8153500,
+},
+["240919"] = {
+["quest"] = 3,
+},
+["250608"] = {
+["quest"] = 1,
+},
+["251014"] = {
+["quest"] = 25,
+["resource"] = 1000,
+["gold"] = 1170000,
+},
+["260319"] = {
+["quest"] = 4,
+["resource"] = 50,
+["gold"] = 341600,
+},
+["250419"] = {
+["quest"] = 11,
+["resource"] = 85,
+},
+["241006"] = {
+["quest"] = 1,
+["gold"] = 9849700,
+},
+["250806"] = {
+["quest"] = 4,
+["resource"] = 1000,
+["gold"] = 86400,
+},
+["250510"] = {
+["quest"] = 1,
+["resource"] = 100,
+},
+["250930"] = {
+["quest"] = 6,
+},
+["251020"] = {
+["quest"] = 16,
+["resource"] = 200,
+["gold"] = 234000,
+},
+["240926"] = {
+["quest"] = 6,
+},
+["250811"] = {
+["resource"] = 43,
+["quest"] = 24,
+["gold"] = 8096500,
+},
+["250617"] = {
+["quest"] = 1,
+},
+["241217"] = {
+["quest"] = 2,
+},
+["260304"] = {
+["quest"] = 6,
+},
+["260320"] = {
+["quest"] = 1,
+["gold"] = 341600,
+},
+["250722"] = {
+["quest"] = 2,
+},
+["250620"] = {
+["quest"] = 3,
+},
+["241005"] = {
+["artifact"] = 200,
+["quest"] = 1,
+["resource"] = 200,
+},
+["250212"] = {
+["quest"] = 3,
+},
+["250311"] = {
+["quest"] = 8,
+},
+["250616"] = {
+["quest"] = 2,
+},
+["241105"] = {
+["quest"] = 11,
+["resource"] = 1027,
+["gold"] = 9928000,
+},
+["250410"] = {
+["quest"] = 5,
+["resource"] = 150,
+["gold"] = 9749600,
+},
+["250322"] = {
+["quest"] = 6,
+["resource"] = 161,
+},
+["250821"] = {
+["quest"] = 4,
+},
+["261004"] = {
+["quest"] = 2,
+},
+["250408"] = {
+["quest"] = 2,
+},
+["250717"] = {
+["quest"] = 1,
+},
+["250323"] = {
+["quest"] = 4,
+["resource"] = 100,
+},
+["241223"] = {
+["quest"] = 3,
+["gold"] = 9852100,
+},
+["250326"] = {
+["quest"] = 2,
+},
+["250307"] = {
+["quest"] = 3,
+["resource"] = 45,
+},
+["260308"] = {
+["resource"] = 150,
+["quest"] = 8,
+["gold"] = 683200,
+},
+["250706"] = {
+["quest"] = 1,
+},
+["250217"] = {
+["quest"] = 5,
+},
+["250105"] = {
+["quest"] = 2,
+["resource"] = 29,
+},
+["250601"] = {
+["quest"] = 1,
+},
+["251028"] = {
+["quest"] = 1,
+},
+["250130"] = {
+["quest"] = 7,
+},
+["250819"] = {
+["quest"] = 10,
+["resource"] = 150,
+},
+["250816"] = {
+["quest"] = 10,
+["resource"] = 45,
+},
+["251018"] = {
+["quest"] = 41,
+["resource"] = 2084,
+["gold"] = 2574000,
+},
+["250817"] = {
+["quest"] = 1,
+},
+["250424"] = {
+["quest"] = 3,
+},
+["250302"] = {
+["resource"] = 150,
+["quest"] = 2,
+["gold"] = 9854900,
+},
+["250405"] = {
+["quest"] = 1,
+},
+["251024"] = {
+["quest"] = 2,
+["gold"] = 234000,
+},
+["251208"] = {
+["quest"] = 1,
+},
+["250514"] = {
+["quest"] = 1,
+},
+["260523"] = {
+["quest"] = 1,
+["gold"] = 341600,
+},
+["241017"] = {
+["artifact"] = 230,
+["quest"] = 2,
+["resource"] = 230,
+["gold"] = 702000,
+},
+["251012"] = {
+["quest"] = 1,
+},
+["250101"] = {
+["quest"] = 3,
+},
+["241112"] = {
+["artifact"] = 55,
+["quest"] = 16,
+["resource"] = 155,
+["gold"] = 702000,
+},
+["251015"] = {
+["resource"] = 1936,
+["quest"] = 37,
+["gold"] = 2340000,
+},
+["260209"] = {
+["quest"] = 4,
+},
+["250208"] = {
+["quest"] = 2,
+["resource"] = 35,
+},
+["250430"] = {
+["quest"] = 1,
+},
+["251114"] = {
+["quest"] = 1,
+},
+["241018"] = {
+["quest"] = 2,
+},
+["260417"] = {
+["quest"] = 6,
+["gold"] = 10180286,
+},
+["241024"] = {
+["quest"] = 6,
+["resource"] = 1049,
+},
+["241016"] = {
+["quest"] = 8,
+},
+["250901"] = {
+["quest"] = 6,
+["resource"] = 388,
+},
+["250526"] = {
+["quest"] = 3,
+},
+["260315"] = {
+["quest"] = 10,
+["gold"] = 341600,
+},
+["241021"] = {
+["artifact"] = 36,
+["quest"] = 2,
+["resource"] = 36,
+},
+["241015"] = {
+["quest"] = 2,
+},
+["241008"] = {
+["quest"] = 2,
+},
+["250116"] = {
+["quest"] = 6,
+},
+["250918"] = {
+["artifact"] = 30,
+["resource"] = 121,
+["quest"] = 6,
+},
+["250411"] = {
+["quest"] = 1,
+},
+["251117"] = {
+["quest"] = 1,
+["resource"] = 200,
+["gold"] = 234000,
+},
+["260208"] = {
+["quest"] = 8,
+["resource"] = 32,
+},
+["250310"] = {
+["quest"] = 1,
+},
+["241114"] = {
+["quest"] = 1,
+["resource"] = 100,
+},
+["261014"] = {
+["quest"] = 5,
+},
+["250808"] = {
+["quest"] = 1,
+},
+["250820"] = {
+["resource"] = 45,
+["quest"] = 7,
+["gold"] = 9994900,
+},
+["250109"] = {
+["quest"] = 2,
+},
+["240920"] = {
+["quest"] = 5,
+["gold"] = 21269400,
+},
+["260324"] = {
+["quest"] = 2,
+},
+["240923"] = {
+["quest"] = 6,
+},
+["250509"] = {
+["quest"] = 1,
+},
+["260310"] = {
+["resource"] = 300,
+["quest"] = 12,
+["gold"] = 1024800,
+},
+["250222"] = {
+["quest"] = 1,
+},
+["260201"] = {
+["quest"] = 1,
+},
+["251023"] = {
+["quest"] = 4,
+["gold"] = 234000,
+},
+["240925"] = {
+["quest"] = 11,
+["gold"] = 18280000,
+},
+["250516"] = {
+["quest"] = 1,
+},
+["250719"] = {
+["quest"] = 1,
+},
+["250913"] = {
+["quest"] = 1,
+},
+["260514"] = {
+["quest"] = 1,
+["gold"] = 341600,
+},
+["251009"] = {
+["quest"] = 1,
+},
+["251013"] = {
+["resource"] = 1148,
+["quest"] = 31,
+["gold"] = 1404000,
+},
+["250908"] = {
+["quest"] = 3,
+},
+["250421"] = {
+["quest"] = 2,
+},
+["250827"] = {
+["quest"] = 7,
+["resource"] = 202,
+},
+["241124"] = {
+["quest"] = 2,
+["resource"] = 43,
+},
+["251011"] = {
+["resource"] = 600,
+["quest"] = 9,
+["gold"] = 702000,
+},
+["250910"] = {
+["quest"] = 6,
+["gold"] = 10018700,
+},
+["250114"] = {
+["quest"] = 1,
+},
+["260401"] = {
+["quest"] = 1,
+["resource"] = 50,
+},
+["260303"] = {
+["quest"] = 7,
+},
+["250304"] = {
+["quest"] = 8,
+},
+["250107"] = {
+["quest"] = 4,
+["resource"] = 29,
+},
+["241003"] = {
+["quest"] = 1,
+},
+["251021"] = {
+["resource"] = 1078,
+["quest"] = 12,
+["gold"] = 1404000,
+},
+["250131"] = {
+["quest"] = 13,
+},
+["241025"] = {
+["quest"] = 1,
+},
+["250313"] = {
+["quest"] = 2,
+},
+["251026"] = {
+["quest"] = 2,
+["gold"] = 606600,
+},
+["241020"] = {
+["quest"] = 4,
+},
+["260402"] = {
+["quest"] = 1,
+},
+["241011"] = {
+["quest"] = 7,
+["gold"] = 9836900,
+},
+["241218"] = {
+["quest"] = 2,
+},
+["241231"] = {
+["quest"] = 4,
+["gold"] = 2106000,
+},
+["251213"] = {
+["quest"] = 9,
+["resource"] = 300,
+["gold"] = 234000,
+},
+["241224"] = {
+["quest"] = 3,
+["gold"] = 702000,
+},
+["250520"] = {
+["quest"] = 1,
+},
+["260628"] = {
+["quest"] = 1,
+},
+["250216"] = {
+["resource"] = 1000,
+["quest"] = 2,
+["gold"] = 702000,
+},
+["241120"] = {
+["quest"] = 2,
+},
+["250227"] = {
+["quest"] = 2,
+},
+["241229"] = {
+["quest"] = 10,
+["gold"] = 17013200,
+},
+["260313"] = {
+["quest"] = 1,
+["resource"] = 150,
+},
+["250813"] = {
+["quest"] = 8,
+["resource"] = 45,
+},
+["241026"] = {
+["quest"] = 12,
+["resource"] = 82,
+},
+["250103"] = {
+["quest"] = 5,
+["gold"] = 18002800,
+},
+["251001"] = {
+["artifact"] = 30,
+["quest"] = 6,
+["resource"] = 30,
+},
+["250201"] = {
+["quest"] = 5,
+["resource"] = 1000,
+["gold"] = 702000,
+},
+["261028"] = {
+["quest"] = 2,
+["gold"] = 341600,
+},
+["251127"] = {
+["resource"] = 1980,
+["quest"] = 16,
+["gold"] = 5148000,
+},
+["250124"] = {
+["quest"] = 1,
+["gold"] = 702000,
+},
+["250129"] = {
+["quest"] = 4,
+},
+["250810"] = {
+["quest"] = 4,
+},
+["241009"] = {
+["quest"] = 1,
+["gold"] = 9836900,
+},
+["250407"] = {
+["resource"] = 100,
+["quest"] = 1,
+["gold"] = 9982300,
+},
+["250315"] = {
+["quest"] = 7,
+["gold"] = 702000,
+},
+["261102"] = {
+["quest"] = 2,
+},
+["250824"] = {
+["quest"] = 9,
+["resource"] = 345,
+},
+["250119"] = {
+["quest"] = 2,
+},
+["260621"] = {
+["quest"] = 4,
+},
+["261023"] = {
+["quest"] = 2,
+},
+["260927"] = {
+["quest"] = 5,
+["gold"] = 683200,
+},
+["250327"] = {
+["quest"] = 1,
+["resource"] = 45,
+["gold"] = 9651200,
+},
+["241227"] = {
+["quest"] = 4,
+["gold"] = 8179900,
+},
+["261011"] = {
+["quest"] = 1,
+["gold"] = 341600,
+},
+["250303"] = {
+["quest"] = 4,
+["resource"] = 150,
+},
+["261006"] = {
+["quest"] = 5,
+["gold"] = 341600,
+},
+["251206"] = {
+["quest"] = 4,
+["resource"] = 600,
+["gold"] = 1638000,
+},
+["240930"] = {
+["quest"] = 4,
+["gold"] = 8336800,
+},
+["260424"] = {
+["quest"] = 2,
+["resource"] = 75,
+},
+["260807"] = {
+["quest"] = 5,
+["resource"] = 200,
+},
+["260418"] = {
+["quest"] = 2,
+["gold"] = 341600,
+},
+["241001"] = {
+["quest"] = 2,
+},
+["260207"] = {
+["quest"] = 4,
+},
+["260403"] = {
+["quest"] = 1,
+["gold"] = 341600,
+},
+["250108"] = {
+["quest"] = 1,
+},
+["260606"] = {
+["quest"] = 1,
+["resource"] = 75,
+},
+["241107"] = {
+["quest"] = 1,
+},
+["250417"] = {
+["artifact"] = 200,
+["quest"] = 6,
+["resource"] = 200,
+},
+["260428"] = {
+["quest"] = 2,
+["gold"] = 11283572,
+},
+["260620"] = {
+["quest"] = 1,
+},
+["260407"] = {
+["quest"] = 1,
+},
+["250204"] = {
+["quest"] = 2,
+},
+["250814"] = {
+["quest"] = 5,
+["resource"] = 45,
+["gold"] = 10010500,
+},
+["251209"] = {
+["quest"] = 4,
+["resource"] = 600,
+["gold"] = 1872000,
+},
+["250828"] = {
+["quest"] = 5,
+["gold"] = 9797100,
+},
+["260316"] = {
+["quest"] = 4,
+["gold"] = 341600,
+},
+["251031"] = {
+["quest"] = 1,
+},
+["260311"] = {
+["quest"] = 3,
+["gold"] = 319000,
+},
+["260309"] = {
+["quest"] = 4,
+["gold"] = 319000,
+},
+["251019"] = {
+["quest"] = 24,
+["resource"] = 800,
+["gold"] = 936000,
+},
+["251022"] = {
+["quest"] = 13,
+["resource"] = 400,
+["gold"] = 468000,
+},
+["250911"] = {
+["quest"] = 6,
+},
+["250317"] = {
+["quest"] = 1,
+["resource"] = 92,
+},
+["250923"] = {
+["quest"] = 6,
+["resource"] = 94,
+},
+["250228"] = {
+["quest"] = 1,
+},
+["250905"] = {
+["quest"] = 6,
+["gold"] = 8189800,
+},
+["241122"] = {
+["quest"] = 4,
+["resource"] = 100,
+},
+["260307"] = {
+["quest"] = 8,
+},
+["240929"] = {
+["quest"] = 2,
+},
+["250309"] = {
+["quest"] = 5,
+},
+["250826"] = {
+["quest"] = 12,
+["resource"] = 101,
+},
+["251129"] = {
+["quest"] = 6,
+["gold"] = 7655500,
+},
+["241226"] = {
+["quest"] = 1,
+},
+["241012"] = {
+["quest"] = 2,
+},
+["250118"] = {
+["quest"] = 9,
+},
+["250906"] = {
+["quest"] = 13,
+["resource"] = 450,
+},
+["251025"] = {
+["quest"] = 2,
+["gold"] = 234000,
+},
+["250126"] = {
+["quest"] = 14,
+["gold"] = 9590300,
+},
+["250306"] = {
+["quest"] = 4,
+["resource"] = 45,
+["gold"] = 17969800,
+},
+["251215"] = {
+["resource"] = 200,
+["quest"] = 4,
+["gold"] = 702000,
+},
+["250415"] = {
+["quest"] = 7,
+},
+["250807"] = {
+["quest"] = 14,
+["resource"] = 116,
+["gold"] = 17831700,
+},
+["250316"] = {
+["quest"] = 1,
+},
+["251110"] = {
+["quest"] = 1,
+},
+["250301"] = {
+["quest"] = 3,
+},
+["250607"] = {
+["quest"] = 4,
+},
+["260127"] = {
+["quest"] = 4,
+["resource"] = 30,
+},
+["241109"] = {
+["quest"] = 3,
+},
+["250507"] = {
+["quest"] = 1,
+["resource"] = 1000,
+},
+["250809"] = {
+["quest"] = 10,
+["gold"] = 7968300,
+},
+["251128"] = {
+["resource"] = 687,
+["quest"] = 8,
+["gold"] = 1170000,
+},
+["250429"] = {
+["quest"] = 1,
+},
+["260911"] = {
+["quest"] = 1,
+["gold"] = 341600,
+},
+["250904"] = {
+["quest"] = 6,
+["gold"] = 8189800,
+},
+["260321"] = {
+["quest"] = 1,
+["gold"] = 341600,
+},
+["250318"] = {
+["quest"] = 4,
+["resource"] = 1000,
+},
+["241225"] = {
+["quest"] = 2,
+},
+["260422"] = {
+["quest"] = 3,
+},
+["240922"] = {
+["quest"] = 6,
+["resource"] = 34,
+},
+["251029"] = {
+["quest"] = 1,
+},
+["250325"] = {
+["quest"] = 9,
+["resource"] = 250,
+},
+["250401"] = {
+["artifact"] = 200,
+["resource"] = 1200,
+["quest"] = 3,
+},
+["241121"] = {
+["artifact"] = 200,
+["resource"] = 200,
+["quest"] = 8,
+["gold"] = 17301300,
+},
+["260305"] = {
+["quest"] = 4,
+},
+["240921"] = {
+["quest"] = 2,
+},
+["250515"] = {
+["quest"] = 1,
+},
+["250909"] = {
+["quest"] = 13,
+["gold"] = 10018700,
+},
+["250823"] = {
+["quest"] = 5,
+},
+["260212"] = {
+["quest"] = 3,
+},
+["260306"] = {
+["quest"] = 1,
+},
+["260415"] = {
+["quest"] = 2,
+},
+["260423"] = {
+["quest"] = 1,
+},
+["251010"] = {
+["quest"] = 7,
+},
+["260302"] = {
+["quest"] = 7,
+},
+["260128"] = {
+["artifact"] = 20,
+["quest"] = 2,
+["resource"] = 20,
+},
+["241110"] = {
+["quest"] = 3,
+["gold"] = 9928000,
+},
+["250917"] = {
+["artifact"] = 30,
+["resource"] = 121,
+["quest"] = 6,
+},
+["250531"] = {
+["quest"] = 3,
+},
+["260818"] = {
+["quest"] = 1,
+},
+["250305"] = {
+["quest"] = 1,
+["resource"] = 1000,
+},
+["251107"] = {
+["quest"] = 2,
+["resource"] = 1000,
+},
+["260325"] = {
+["quest"] = 3,
+["gold"] = 341600,
+},
+["260829"] = {
+["quest"] = 1,
+},
+["250815"] = {
+["quest"] = 3,
+},
+["250825"] = {
+["artifact"] = 200,
+["resource"] = 300,
+["quest"] = 25,
+["gold"] = 31177200,
+},
+["251104"] = {
+["resource"] = 600,
+["quest"] = 12,
+["gold"] = 1170000,
+},
+["250218"] = {
+["quest"] = 1,
+},
+["251027"] = {
+["quest"] = 1,
+},
+["250312"] = {
+["quest"] = 1,
+["resource"] = 50,
+["gold"] = 8196300,
+},
+["251030"] = {
+["quest"] = 3,
+["resource"] = 1000,
+},
+["241103"] = {
+["quest"] = 3,
+},
+["251106"] = {
+["resource"] = 400,
+["quest"] = 6,
+["gold"] = 1404000,
+},
+["241230"] = {
+["quest"] = 3,
+},
+["250702"] = {
+["quest"] = 2,
+},
+["251113"] = {
+["quest"] = 1,
+},
+["250907"] = {
+["quest"] = 5,
+["resource"] = 77,
+},
+["250903"] = {
+["quest"] = 6,
+["gold"] = 8189800,
+},
+["251017"] = {
+["resource"] = 1600,
+["quest"] = 43,
+["gold"] = 1872000,
+},
+["240924"] = {
+["quest"] = 5,
+["gold"] = 10085200,
+},
+["250902"] = {
+["quest"] = 12,
+["gold"] = 8189800,
+},
+["250223"] = {
+["quest"] = 4,
+["gold"] = 7936300,
+},
+["250328"] = {
+["quest"] = 3,
+},
+["241029"] = {
+["quest"] = 8,
+["gold"] = 20274600,
+},
+["250314"] = {
+["artifact"] = 200,
+["quest"] = 2,
+["resource"] = 200,
+},
+["251118"] = {
+["resource"] = 697,
+["quest"] = 12,
+["gold"] = 1170000,
+},
+["261003"] = {
+["quest"] = 8,
+["gold"] = 10265967,
+},
+["241219"] = {
+["quest"] = 2,
+["gold"] = 234000,
+},
+["251016"] = {
+["quest"] = 40,
+["resource"] = 1000,
+["gold"] = 1170000,
+},
+["241019"] = {
+["artifact"] = 30,
+["resource"] = 30,
+["quest"] = 1,
+["gold"] = 702000,
+},
+["250818"] = {
+["quest"] = 2,
+},
+["250527"] = {
+["quest"] = 1,
+},
+["250916"] = {
+["quest"] = 6,
+["resource"] = 241,
+},
+["250110"] = {
+["quest"] = 1,
+},
+["250829"] = {
+["quest"] = 6,
+},
+["250409"] = {
+["quest"] = 2,
+},
+["250331"] = {
+["quest"] = 6,
+["resource"] = 150,
+["gold"] = 8423800,
+},
+["250104"] = {
+["quest"] = 4,
+["resource"] = 150,
+},
+["250618"] = {
+["quest"] = 1,
+},
+["250225"] = {
+["quest"] = 1,
+},
+["251103"] = {
+["quest"] = 1,
+},
+["261030"] = {
+["quest"] = 3,
+},
+["260405"] = {
+["quest"] = 1,
+["resource"] = 40,
+},
+["251105"] = {
+["quest"] = 2,
+["resource"] = 200,
+},
+["260330"] = {
+["quest"] = 1,
+},
+["250802"] = {
+["quest"] = 1,
+},
+["260411"] = {
+["quest"] = 1,
+["resource"] = 40,
+},
+["251212"] = {
+["quest"] = 4,
+["resource"] = 200,
+["gold"] = 702000,
+},
+["260501"] = {
+["quest"] = 1,
+["gold"] = 10941972,
+},
+["260413"] = {
+["quest"] = 3,
+["gold"] = 11077588,
+},
+["241106"] = {
+["quest"] = 10,
+},
+["260906"] = {
+["quest"] = 1,
+},
+["250528"] = {
+["quest"] = 1,
+},
+["260822"] = {
+["quest"] = 1,
+},
+["260331"] = {
+["quest"] = 1,
+},
+["260126"] = {
+["quest"] = 1,
+["gold"] = 9950100,
+},
+["250604"] = {
+["quest"] = 1,
+},
+["251003"] = {
+["artifact"] = 30,
+["quest"] = 6,
+["resource"] = 30,
+},
+["260830"] = {
+["quest"] = 4,
+},
+["250202"] = {
+["quest"] = 6,
+["gold"] = 16243100,
+},
+["250420"] = {
+["quest"] = 4,
+["resource"] = 34,
+["gold"] = 8110600,
+},
+["251130"] = {
+["quest"] = 4,
+["resource"] = 200,
+["gold"] = 702000,
+},
+["261022"] = {
+["quest"] = 5,
+["gold"] = 683200,
+},
+["261027"] = {
+["quest"] = 1,
+["gold"] = 341600,
+},
+["261103"] = {
+["quest"] = 1,
+},
+},
+["character"] = {
+["Player-3685-07180DDD"] = {
+["250410"] = {
+["quest"] = 5,
+["resource"] = 150,
+["gold"] = 9749600,
+},
+["250409"] = {
+["quest"] = 1,
+},
+["250217"] = {
+["quest"] = 5,
+},
+["250218"] = {
+["quest"] = 1,
+},
+["250415"] = {
+["quest"] = 7,
+},
+["250408"] = {
+["quest"] = 1,
+},
+["250223"] = {
+["quest"] = 2,
+},
+["250407"] = {
+["resource"] = 100,
+["quest"] = 1,
+["gold"] = 9982300,
+},
+["250216"] = {
+["resource"] = 1000,
+["quest"] = 2,
+["gold"] = 702000,
+},
+},
+["Player-3685-0EBFE1C9"] = {
+["251020"] = {
+["quest"] = 4,
+},
+["251025"] = {
+["quest"] = 2,
+["gold"] = 234000,
+},
+["251019"] = {
+["quest"] = 20,
+["resource"] = 800,
+["gold"] = 936000,
+},
+["251104"] = {
+["resource"] = 600,
+["quest"] = 12,
+["gold"] = 1170000,
+},
+["251031"] = {
+["quest"] = 1,
+},
+["251108"] = {
+["quest"] = 1,
+},
+["251011"] = {
+["resource"] = 600,
+["quest"] = 9,
+["gold"] = 702000,
+},
+["251018"] = {
+["quest"] = 35,
+["resource"] = 2084,
+["gold"] = 2574000,
+},
+["251027"] = {
+["quest"] = 1,
+},
+["251113"] = {
+["quest"] = 1,
+},
+["251106"] = {
+["resource"] = 400,
+["quest"] = 6,
+["gold"] = 1404000,
+},
+["251024"] = {
+["quest"] = 2,
+["gold"] = 234000,
+},
+["251107"] = {
+["quest"] = 1,
+},
+["251118"] = {
+["resource"] = 697,
+["quest"] = 12,
+["gold"] = 1170000,
+},
+["251116"] = {
+["quest"] = 1,
+},
+["251012"] = {
+["quest"] = 1,
+},
+["251110"] = {
+["quest"] = 1,
+},
+["251215"] = {
+["resource"] = 200,
+["quest"] = 4,
+["gold"] = 702000,
+},
+["251206"] = {
+["quest"] = 4,
+["resource"] = 600,
+["gold"] = 1638000,
+},
+["251021"] = {
+["resource"] = 1078,
+["quest"] = 12,
+["gold"] = 1404000,
+},
+["251128"] = {
+["resource"] = 687,
+["quest"] = 8,
+["gold"] = 1170000,
+},
+["251015"] = {
+["resource"] = 1936,
+["quest"] = 37,
+["gold"] = 2340000,
+},
+["251026"] = {
+["quest"] = 1,
+},
+["251103"] = {
+["quest"] = 1,
+},
+["251014"] = {
+["quest"] = 25,
+["resource"] = 1000,
+["gold"] = 1170000,
+},
+["251114"] = {
+["quest"] = 1,
+},
+["251029"] = {
+["quest"] = 1,
+},
+["251023"] = {
+["quest"] = 2,
+["gold"] = 234000,
+},
+["251213"] = {
+["quest"] = 1,
+["gold"] = 234000,
+},
+["251127"] = {
+["resource"] = 1980,
+["quest"] = 16,
+["gold"] = 5148000,
+},
+["251022"] = {
+["quest"] = 13,
+["resource"] = 400,
+["gold"] = 468000,
+},
+["251016"] = {
+["quest"] = 38,
+["resource"] = 1000,
+["gold"] = 1170000,
+},
+["251105"] = {
+["quest"] = 2,
+["resource"] = 200,
+},
+["251017"] = {
+["resource"] = 1000,
+["quest"] = 31,
+["gold"] = 1170000,
+},
+["251010"] = {
+["quest"] = 7,
+},
+["251028"] = {
+["quest"] = 1,
+},
+["251130"] = {
+["quest"] = 4,
+["resource"] = 200,
+["gold"] = 702000,
+},
+["251009"] = {
+["quest"] = 1,
+},
+["251013"] = {
+["resource"] = 1148,
+["quest"] = 31,
+["gold"] = 1404000,
+},
+["251209"] = {
+["quest"] = 4,
+["resource"] = 600,
+["gold"] = 1872000,
+},
+["251117"] = {
+["quest"] = 1,
+["resource"] = 200,
+["gold"] = 234000,
+},
+["251212"] = {
+["quest"] = 4,
+["resource"] = 200,
+["gold"] = 702000,
+},
+},
+["Player-3685-099FD3E3"] = {
+["250507"] = {
+["quest"] = 1,
+["resource"] = 1000,
+},
+["250119"] = {
+["quest"] = 2,
+},
+["241229"] = {
+["quest"] = 4,
+["gold"] = 8506600,
+},
+["250509"] = {
+["quest"] = 1,
+},
+["241124"] = {
+["quest"] = 1,
+["resource"] = 43,
+},
+["241227"] = {
+["quest"] = 3,
+["gold"] = 8179900,
+},
+["250430"] = {
+["quest"] = 1,
+},
+["260201"] = {
+["quest"] = 1,
+},
+["241225"] = {
+["quest"] = 1,
+},
+["250419"] = {
+["quest"] = 9,
+["resource"] = 85,
+},
+["250424"] = {
+["quest"] = 2,
+},
+["250125"] = {
+["quest"] = 1,
+},
+["241224"] = {
+["quest"] = 1,
+},
+["250901"] = {
+["quest"] = 6,
+["resource"] = 388,
+},
+["250514"] = {
+["quest"] = 1,
+},
+["250515"] = {
+["quest"] = 1,
+},
+["260207"] = {
+["quest"] = 4,
+},
+["241122"] = {
+["quest"] = 4,
+["resource"] = 100,
+},
+["250616"] = {
+["quest"] = 2,
+},
+["250531"] = {
+["quest"] = 1,
+},
+["250421"] = {
+["quest"] = 2,
+},
+["241223"] = {
+["quest"] = 3,
+["gold"] = 9852100,
+},
 },
 ["Player-3685-09491807"] = {
-[82456] = 1,
-[82523] = 1,
-[82584] = 1,
-["total"] = 4,
-[83930] = 1,
+["250607"] = {
+["quest"] = 4,
+},
+},
+["Player-3685-0A7F3116"] = {
+["250110"] = {
+["quest"] = 1,
+},
+["250118"] = {
+["quest"] = 9,
+},
+["250824"] = {
+["quest"] = 8,
+["resource"] = 345,
+},
+["250108"] = {
+["quest"] = 1,
+},
+["250116"] = {
+["quest"] = 6,
+},
+["250109"] = {
+["quest"] = 2,
+},
+["250126"] = {
+["quest"] = 9,
+["gold"] = 9590300,
+},
+["260620"] = {
+["quest"] = 1,
+},
+["260628"] = {
+["quest"] = 1,
+},
+["250202"] = {
+["quest"] = 1,
+},
+["250816"] = {
+["quest"] = 5,
+},
+["250829"] = {
+["quest"] = 6,
+},
+["250208"] = {
+["quest"] = 2,
+["resource"] = 35,
+},
+["250905"] = {
+["quest"] = 6,
+["gold"] = 8189800,
+},
+["260621"] = {
+["quest"] = 4,
+},
+},
+["Player-3685-0EC4EEC1"] = {
+["251020"] = {
+["quest"] = 12,
+["resource"] = 200,
+["gold"] = 234000,
+},
+["251023"] = {
+["quest"] = 1,
+},
+},
+["Player-3685-07F1620A"] = {
+["250225"] = {
+["quest"] = 1,
+},
+["241124"] = {
+["quest"] = 1,
+},
+["250228"] = {
+["quest"] = 1,
+},
+["250826"] = {
+["quest"] = 6,
+["resource"] = 101,
+},
+["250424"] = {
+["quest"] = 1,
+},
+["250302"] = {
+["resource"] = 150,
+["quest"] = 2,
+["gold"] = 9854900,
+},
+["250405"] = {
+["quest"] = 1,
+},
+["250812"] = {
+["resource"] = 1000,
+["quest"] = 11,
+["gold"] = 9951100,
+},
+["260922"] = {
+["quest"] = 1,
+},
+["260303"] = {
+["quest"] = 7,
+},
+["250304"] = {
+["quest"] = 8,
+},
+["250301"] = {
+["quest"] = 2,
+},
+["250818"] = {
+["quest"] = 1,
+},
+["241025"] = {
+["quest"] = 1,
+},
+["250313"] = {
+["quest"] = 1,
+},
+["260422"] = {
+["quest"] = 3,
+},
+["261027"] = {
+["quest"] = 1,
+["gold"] = 341600,
+},
+["250325"] = {
+["quest"] = 2,
+},
+["250419"] = {
+["quest"] = 2,
+},
+["241231"] = {
+["quest"] = 1,
+["gold"] = 702000,
+},
+["251213"] = {
+["quest"] = 8,
+["resource"] = 300,
+},
+["241006"] = {
+["quest"] = 1,
+["gold"] = 9849700,
+},
+["250806"] = {
+["quest"] = 1,
+["resource"] = 1000,
+},
+["241224"] = {
+["quest"] = 1,
+["gold"] = 702000,
+},
+["260306"] = {
+["quest"] = 1,
+},
+["260302"] = {
+["quest"] = 7,
+},
+["260128"] = {
+["artifact"] = 20,
+["quest"] = 2,
+["resource"] = 20,
+},
+["250930"] = {
+["quest"] = 6,
+},
+["250227"] = {
+["quest"] = 2,
+},
+["250811"] = {
+["quest"] = 5,
+},
+["250825"] = {
+["quest"] = 14,
+["gold"] = 10618300,
+},
+["250813"] = {
+["quest"] = 4,
+},
+["241026"] = {
+["quest"] = 5,
+["resource"] = 49,
+},
+["250312"] = {
+["quest"] = 1,
+["resource"] = 50,
+["gold"] = 8196300,
+},
+["241230"] = {
+["quest"] = 3,
+},
+["250328"] = {
+["quest"] = 3,
+},
+["250808"] = {
+["quest"] = 1,
+},
+["240921"] = {
+["quest"] = 2,
+},
+["240922"] = {
+["quest"] = 6,
+["resource"] = 34,
+},
+["260307"] = {
+["quest"] = 8,
+},
+["261023"] = {
+["quest"] = 1,
+},
+["250902"] = {
+["quest"] = 6,
+["gold"] = 8189800,
+},
+["260818"] = {
+["quest"] = 1,
+},
+["250815"] = {
+["quest"] = 2,
+},
+["240920"] = {
+["quest"] = 3,
+["gold"] = 10634700,
+},
+["250810"] = {
+["quest"] = 2,
+},
+["241009"] = {
+["quest"] = 1,
+["gold"] = 9836900,
+},
+["261003"] = {
+["quest"] = 8,
+["gold"] = 10265967,
+},
+["250909"] = {
+["quest"] = 7,
+},
+["250311"] = {
+["quest"] = 8,
+},
+["260407"] = {
+["quest"] = 1,
+},
+["260324"] = {
+["quest"] = 2,
+},
+["241019"] = {
+["artifact"] = 30,
+["resource"] = 30,
+["quest"] = 1,
+["gold"] = 702000,
+},
+["250409"] = {
+["quest"] = 1,
+},
+["260325"] = {
+["quest"] = 3,
+["gold"] = 341600,
+},
+["241016"] = {
+["quest"] = 4,
+},
+["250322"] = {
+["quest"] = 3,
+["resource"] = 11,
+},
+["250429"] = {
+["quest"] = 1,
+},
+["261004"] = {
+["quest"] = 2,
+},
+["250706"] = {
+["quest"] = 1,
+},
+["250222"] = {
+["quest"] = 1,
+},
+["241227"] = {
+["quest"] = 1,
+},
+["260310"] = {
+["resource"] = 300,
+["quest"] = 12,
+["gold"] = 1024800,
+},
+["261011"] = {
+["quest"] = 1,
+["gold"] = 341600,
+},
+["250223"] = {
+["quest"] = 2,
+["gold"] = 7936300,
+},
+["250306"] = {
+["quest"] = 3,
+["gold"] = 8228900,
+},
+["250103"] = {
+["quest"] = 4,
+["gold"] = 9712200,
+},
+["241029"] = {
+["quest"] = 1,
+["gold"] = 10137300,
+},
+["250807"] = {
+["quest"] = 9,
+["gold"] = 86400,
+},
+["250318"] = {
+["quest"] = 4,
+["resource"] = 1000,
+},
+["250401"] = {
+["quest"] = 2,
+["resource"] = 1000,
+},
+["250305"] = {
+["quest"] = 1,
+["resource"] = 1000,
+},
+["240925"] = {
+["quest"] = 9,
+["gold"] = 10085200,
+},
+["260308"] = {
+["resource"] = 150,
+["quest"] = 8,
+["gold"] = 683200,
+},
+["250719"] = {
+["quest"] = 1,
+},
+["260305"] = {
+["quest"] = 4,
+},
+["260331"] = {
+["quest"] = 1,
+},
+["260514"] = {
+["quest"] = 1,
+["gold"] = 341600,
+},
+["260401"] = {
+["quest"] = 1,
+["resource"] = 50,
+},
+["260319"] = {
+["quest"] = 1,
+["gold"] = 341600,
+},
+["250303"] = {
+["quest"] = 1,
+["resource"] = 150,
+},
+["260415"] = {
+["quest"] = 1,
+},
+["250327"] = {
+["quest"] = 1,
+["resource"] = 45,
+["gold"] = 9651200,
+},
+["260829"] = {
+["quest"] = 1,
+},
+["260304"] = {
+["quest"] = 6,
+},
+["250819"] = {
+["quest"] = 10,
+["resource"] = 150,
+},
+},
+["Player-3685-0DFC95BB"] = {
+["241231"] = {
+["quest"] = 1,
+["gold"] = 702000,
+},
+["241106"] = {
+["quest"] = 10,
+},
+["260606"] = {
+["quest"] = 1,
+["resource"] = 75,
+},
+["241107"] = {
+["quest"] = 1,
+},
+["250105"] = {
+["quest"] = 2,
+["resource"] = 29,
+},
+["241109"] = {
+["quest"] = 3,
+},
+["250101"] = {
+["quest"] = 3,
+},
+["241120"] = {
+["quest"] = 1,
+},
+["241112"] = {
+["quest"] = 4,
+},
+["241105"] = {
+["quest"] = 4,
+["resource"] = 27,
+},
+},
+["Player-3685-0717C7FF"] = {
+["241112"] = {
+["artifact"] = 55,
+["quest"] = 12,
+["resource"] = 155,
+["gold"] = 702000,
+},
+["241021"] = {
+["quest"] = 1,
+},
+["261103"] = {
+["quest"] = 1,
+},
+["241103"] = {
+["quest"] = 3,
+},
+["241026"] = {
+["quest"] = 7,
+["resource"] = 33,
+},
+["241114"] = {
+["quest"] = 1,
+["resource"] = 100,
+},
+["261014"] = {
+["quest"] = 5,
+},
+["241018"] = {
+["quest"] = 2,
+},
+["241121"] = {
+["artifact"] = 200,
+["resource"] = 200,
+["quest"] = 8,
+["gold"] = 17301300,
+},
+["251129"] = {
+["quest"] = 6,
+["gold"] = 7655500,
+},
+["261028"] = {
+["quest"] = 2,
+["gold"] = 341600,
+},
+["261102"] = {
+["quest"] = 2,
+},
+["241110"] = {
+["quest"] = 3,
+["gold"] = 9928000,
+},
+["241219"] = {
+["quest"] = 2,
+["gold"] = 234000,
+},
+["261023"] = {
+["quest"] = 1,
+},
+["241029"] = {
+["quest"] = 7,
+["gold"] = 10137300,
+},
+["261022"] = {
+["quest"] = 5,
+["gold"] = 683200,
+},
+["241105"] = {
+["quest"] = 6,
+["resource"] = 1000,
+},
+},
+["Player-3685-0990B6B7"] = {
+["250908"] = {
+["quest"] = 3,
+},
+["250811"] = {
+["quest"] = 8,
+},
+["250813"] = {
+["quest"] = 4,
+["resource"] = 45,
+},
+["250916"] = {
+["quest"] = 6,
+["resource"] = 241,
+},
+["240929"] = {
+["quest"] = 1,
+},
+["250826"] = {
+["quest"] = 6,
+},
+["250820"] = {
+["resource"] = 45,
+["quest"] = 7,
+["gold"] = 9994900,
+},
+["250903"] = {
+["quest"] = 6,
+["gold"] = 8189800,
+},
+["251006"] = {
+["quest"] = 6,
+["resource"] = 130,
+},
+["241005"] = {
+["artifact"] = 200,
+["quest"] = 1,
+["resource"] = 200,
+},
+["250603"] = {
+["quest"] = 1,
+},
+["250124"] = {
+["quest"] = 1,
+["gold"] = 702000,
+},
+["250810"] = {
+["quest"] = 1,
+},
+["241017"] = {
+["artifact"] = 230,
+["quest"] = 2,
+["resource"] = 230,
+["gold"] = 702000,
+},
+["240920"] = {
+["quest"] = 2,
+["gold"] = 10634700,
+},
+["250527"] = {
+["quest"] = 1,
+},
+["250809"] = {
+["quest"] = 10,
+["gold"] = 7968300,
+},
+["250824"] = {
+["quest"] = 1,
+},
+["241004"] = {
+["quest"] = 1,
+["gold"] = 9849700,
+},
+["241011"] = {
+["quest"] = 7,
+["gold"] = 9836900,
+},
+["260822"] = {
+["quest"] = 1,
+},
+["240923"] = {
+["quest"] = 6,
+},
+["260428"] = {
+["quest"] = 2,
+["gold"] = 11283572,
+},
+["260418"] = {
+["quest"] = 2,
+["gold"] = 341600,
+},
+["260417"] = {
+["quest"] = 6,
+["gold"] = 10180286,
+},
+["260413"] = {
+["quest"] = 2,
+["gold"] = 11077588,
+},
+["260830"] = {
+["quest"] = 4,
+},
+["250528"] = {
+["quest"] = 1,
+},
+["250526"] = {
+["quest"] = 1,
+},
+["240926"] = {
+["quest"] = 6,
+},
+["260424"] = {
+["quest"] = 2,
+["resource"] = 75,
+},
+["260423"] = {
+["quest"] = 1,
+},
+["250823"] = {
+["quest"] = 5,
+},
+["250815"] = {
+["quest"] = 1,
+},
+["250604"] = {
+["quest"] = 1,
+},
+["241012"] = {
+["quest"] = 2,
+},
+["241016"] = {
+["quest"] = 4,
+},
+["250910"] = {
+["quest"] = 6,
+["gold"] = 10018700,
+},
+["250620"] = {
+["quest"] = 3,
+},
+["260523"] = {
+["quest"] = 1,
+["gold"] = 341600,
+},
+},
+["Player-3685-0EC41CD1"] = {
+["251017"] = {
+["resource"] = 600,
+["quest"] = 12,
+["gold"] = 702000,
+},
+["251019"] = {
+["quest"] = 4,
+},
+["251016"] = {
+["quest"] = 2,
+},
+["251018"] = {
+["quest"] = 6,
+},
+["251023"] = {
+["quest"] = 1,
+},
+},
+["Player-3685-0722C2B9"] = {
+["250911"] = {
+["quest"] = 6,
+},
+["250427"] = {
+["artifact"] = 200,
+["quest"] = 1,
+["resource"] = 200,
+},
+["240929"] = {
+["quest"] = 1,
+},
+["260516"] = {
+["quest"] = 2,
+["gold"] = 683200,
+},
+["250114"] = {
+["quest"] = 1,
+},
+["250417"] = {
+["artifact"] = 200,
+["quest"] = 6,
+["resource"] = 200,
+},
+["251208"] = {
+["quest"] = 1,
+},
+["250306"] = {
+["quest"] = 1,
+["resource"] = 45,
+["gold"] = 9740900,
+},
+["250701"] = {
+["quest"] = 1,
+},
+["250107"] = {
+["quest"] = 4,
+["resource"] = 29,
+},
+["241003"] = {
+["quest"] = 1,
+},
+["250313"] = {
+["quest"] = 1,
+},
+["251026"] = {
+["quest"] = 1,
+["gold"] = 606600,
+},
+["240919"] = {
+["quest"] = 3,
+},
+["250814"] = {
+["quest"] = 5,
+["resource"] = 45,
+["gold"] = 10010500,
+},
+["260402"] = {
+["quest"] = 1,
+},
+["250618"] = {
+["quest"] = 1,
+},
+["241218"] = {
+["quest"] = 2,
+},
+["241231"] = {
+["quest"] = 2,
+["gold"] = 702000,
+},
+["260501"] = {
+["quest"] = 1,
+["gold"] = 10941972,
+},
+["241024"] = {
+["quest"] = 6,
+["resource"] = 1049,
+},
+["260405"] = {
+["quest"] = 1,
+["resource"] = 40,
+},
+["241224"] = {
+["quest"] = 1,
+},
+["250520"] = {
+["quest"] = 1,
+},
+["260415"] = {
+["quest"] = 1,
+},
+["240924"] = {
+["quest"] = 5,
+["gold"] = 10085200,
+},
+["250526"] = {
+["quest"] = 2,
+},
+["241120"] = {
+["quest"] = 1,
+},
+["260315"] = {
+["quest"] = 10,
+["gold"] = 341600,
+},
+["260330"] = {
+["quest"] = 1,
+},
+["241021"] = {
+["artifact"] = 36,
+["quest"] = 1,
+["resource"] = 36,
+},
+["241015"] = {
+["quest"] = 2,
+},
+["250331"] = {
+["quest"] = 6,
+["resource"] = 150,
+["gold"] = 8423800,
+},
+["250825"] = {
+["artifact"] = 200,
+["resource"] = 300,
+["quest"] = 11,
+["gold"] = 20558900,
+},
+["260313"] = {
+["quest"] = 1,
+["resource"] = 150,
+},
+["260208"] = {
+["quest"] = 4,
+},
+["251030"] = {
+["quest"] = 2,
+["resource"] = 1000,
+},
+["250103"] = {
+["quest"] = 1,
+["gold"] = 8290600,
+},
+["241217"] = {
+["quest"] = 2,
+},
+["260311"] = {
+["quest"] = 3,
+["gold"] = 319000,
+},
+["250722"] = {
+["quest"] = 2,
+},
+["250902"] = {
+["quest"] = 6,
+},
+["260319"] = {
+["quest"] = 3,
+["resource"] = 50,
+},
+["260403"] = {
+["quest"] = 1,
+["gold"] = 341600,
+},
+["250314"] = {
+["artifact"] = 200,
+["quest"] = 2,
+["resource"] = 200,
+},
+["251107"] = {
+["quest"] = 1,
+["resource"] = 1000,
+},
+["240930"] = {
+["quest"] = 4,
+["gold"] = 8336800,
+},
+["250811"] = {
+["resource"] = 43,
+["quest"] = 11,
+["gold"] = 8096500,
+},
+["250420"] = {
+["quest"] = 4,
+["resource"] = 34,
+["gold"] = 8110600,
+},
+["241001"] = {
+["quest"] = 2,
+},
+["250310"] = {
+["quest"] = 1,
+},
+["250601"] = {
+["quest"] = 1,
+},
+["250309"] = {
+["quest"] = 5,
+},
+["241105"] = {
+["quest"] = 1,
+["gold"] = 9928000,
+},
+["250608"] = {
+["quest"] = 1,
+},
+["250322"] = {
+["quest"] = 3,
+["resource"] = 150,
+},
+["260413"] = {
+["quest"] = 1,
+},
+["241020"] = {
+["quest"] = 4,
+},
+["250104"] = {
+["quest"] = 4,
+["resource"] = 150,
+},
+["260126"] = {
+["quest"] = 1,
+["gold"] = 9950100,
+},
+["260411"] = {
+["quest"] = 1,
+["resource"] = 40,
+},
+["240925"] = {
+["quest"] = 2,
+["gold"] = 8194800,
+},
+["261030"] = {
+["quest"] = 3,
+},
+["250408"] = {
+["quest"] = 1,
+},
+["250717"] = {
+["quest"] = 1,
+},
+["250531"] = {
+["quest"] = 1,
+},
+["250917"] = {
+["artifact"] = 30,
+["resource"] = 121,
+["quest"] = 6,
+},
+["250702"] = {
+["quest"] = 2,
+},
+["250617"] = {
+["quest"] = 1,
+},
+["260927"] = {
+["quest"] = 5,
+["gold"] = 683200,
+},
+["241225"] = {
+["quest"] = 1,
+},
+["260127"] = {
+["quest"] = 4,
+["resource"] = 30,
+},
+["260906"] = {
+["quest"] = 1,
+},
+["250516"] = {
+["quest"] = 1,
+},
+["241226"] = {
+["quest"] = 1,
+},
+["250321"] = {
+["artifact"] = 200,
+["resource"] = 211,
+["quest"] = 9,
+},
+["250325"] = {
+["quest"] = 7,
+["resource"] = 250,
+},
+["241229"] = {
+["quest"] = 6,
+["gold"] = 8506600,
+},
+["251003"] = {
+["artifact"] = 30,
+["quest"] = 6,
+["resource"] = 30,
+},
+["241008"] = {
+["quest"] = 2,
+},
+["260309"] = {
+["quest"] = 4,
+["gold"] = 319000,
+},
+["260316"] = {
+["quest"] = 4,
+["gold"] = 341600,
+},
+["260320"] = {
+["quest"] = 1,
+["gold"] = 341600,
+},
+["260321"] = {
+["quest"] = 1,
+["gold"] = 341600,
+},
+["250828"] = {
+["quest"] = 5,
+["gold"] = 9797100,
+},
+["260911"] = {
+["quest"] = 1,
+["gold"] = 341600,
+},
+},
+["Player-3685-0A95F80C"] = {
+["251004"] = {
+["quest"] = 1,
+},
+["250821"] = {
+["quest"] = 4,
+},
+["250504"] = {
+["quest"] = 1,
+},
+["250321"] = {
+["quest"] = 4,
+["resource"] = 50,
+},
+["250411"] = {
+["quest"] = 1,
+},
+["250923"] = {
+["quest"] = 6,
+["resource"] = 94,
+},
+["250317"] = {
+["quest"] = 1,
+["resource"] = 92,
+},
+["251030"] = {
+["quest"] = 1,
+},
+["250816"] = {
+["quest"] = 5,
+["resource"] = 45,
+},
+["250817"] = {
+["quest"] = 1,
+},
+["250315"] = {
+["quest"] = 7,
+["gold"] = 702000,
+},
+["250323"] = {
+["quest"] = 4,
+["resource"] = 100,
+},
+["261006"] = {
+["quest"] = 5,
+["gold"] = 341600,
+},
+["250401"] = {
+["artifact"] = 200,
+["quest"] = 1,
+["resource"] = 200,
+},
+["250307"] = {
+["quest"] = 3,
+["resource"] = 45,
+},
+["250806"] = {
+["quest"] = 3,
+["gold"] = 86400,
+},
+["260208"] = {
+["quest"] = 4,
+["resource"] = 32,
+},
+["251001"] = {
+["artifact"] = 30,
+["quest"] = 6,
+["resource"] = 30,
+},
+["250907"] = {
+["quest"] = 5,
+["resource"] = 77,
+},
+["250510"] = {
+["quest"] = 1,
+["resource"] = 100,
+},
+["250316"] = {
+["quest"] = 1,
+},
+["250807"] = {
+["quest"] = 5,
+["resource"] = 116,
+["gold"] = 17745300,
+},
+["250303"] = {
+["quest"] = 3,
+},
+["250827"] = {
+["quest"] = 7,
+["resource"] = 202,
+},
+["250326"] = {
+["quest"] = 2,
+},
+["250531"] = {
+["quest"] = 1,
+},
+["250818"] = {
+["quest"] = 1,
+},
+["260807"] = {
+["quest"] = 5,
+["resource"] = 200,
+},
+},
+["Player-3685-0722B5D5"] = {
+["260209"] = {
+["quest"] = 4,
+},
+["250202"] = {
+["quest"] = 2,
+["gold"] = 8241700,
+},
+["250301"] = {
+["quest"] = 1,
+},
+["260212"] = {
+["quest"] = 3,
+},
+["250130"] = {
+["quest"] = 7,
+},
+["250129"] = {
+["quest"] = 4,
+},
+["250212"] = {
+["quest"] = 3,
+},
+},
+["Player-3685-0717BEFC"] = {
+["250131"] = {
+["quest"] = 13,
+},
+["250909"] = {
+["quest"] = 6,
+["gold"] = 10018700,
+},
+["250906"] = {
+["quest"] = 13,
+["resource"] = 450,
+},
+["250205"] = {
+["quest"] = 4,
+["gold"] = 8153500,
+},
+["250918"] = {
+["artifact"] = 30,
+["resource"] = 121,
+["quest"] = 6,
+},
+["250913"] = {
+["quest"] = 1,
+},
+["250126"] = {
+["quest"] = 5,
+},
+["250904"] = {
+["quest"] = 6,
+["gold"] = 8189800,
+},
+["250204"] = {
+["quest"] = 2,
+},
+["250202"] = {
+["quest"] = 3,
+["gold"] = 8001400,
+},
+["250201"] = {
+["quest"] = 5,
+["resource"] = 1000,
+["gold"] = 702000,
+},
+},
+["Player-3685-0ACADE27"] = {
+["250802"] = {
+["quest"] = 1,
+},
+["250803"] = {
+["quest"] = 1,
+},
+["250810"] = {
+["quest"] = 1,
+},
 },
 },
 },
@@ -4735,7 +4814,7 @@ WQTrackerDB = {
 ["global"] = {
 ["artifact"] = 2091,
 ["resource"] = 39338,
-["gold"] = 608589285,
+["gold"] = 609955685,
 },
 ["character"] = {
 ["Player-3685-07180DDD"] = {
@@ -4750,34 +4829,34 @@ WQTrackerDB = {
 ["resource"] = 1616,
 ["gold"] = 26538600,
 },
-["Player-3685-0ACADE27"] = {
+["Player-3685-09491807"] = {
 },
 ["Player-3685-0A7F3116"] = {
 ["resource"] = 380,
 ["gold"] = 17780100,
 },
-["Player-3685-0717C7FF"] = {
-["artifact"] = 255,
-["resource"] = 1488,
-["gold"] = 45958100,
+["Player-3685-0EC4EEC1"] = {
+["resource"] = 200,
+["gold"] = 234000,
 },
 ["Player-3685-07F1620A"] = {
 ["artifact"] = 50,
 ["resource"] = 6590,
-["gold"] = 148415567,
+["gold"] = 148757167,
 },
 ["Player-3685-0DFC95BB"] = {
 ["resource"] = 131,
 ["gold"] = 702000,
 },
-["Player-3685-0EC4EEC1"] = {
-["resource"] = 200,
-["gold"] = 234000,
+["Player-3685-0717C7FF"] = {
+["artifact"] = 255,
+["resource"] = 1488,
+["gold"] = 46982900,
 },
-["Player-3685-0A95F80C"] = {
-["artifact"] = 230,
-["resource"] = 1383,
-["gold"] = 18875300,
+["Player-3685-0990B6B7"] = {
+["artifact"] = 430,
+["resource"] = 966,
+["gold"] = 101121646,
 },
 ["Player-3685-0EC41CD1"] = {
 ["resource"] = 600,
@@ -4788,10 +4867,10 @@ WQTrackerDB = {
 ["resource"] = 5553,
 ["gold"] = 154334972,
 },
-["Player-3685-0990B6B7"] = {
-["artifact"] = 430,
-["resource"] = 966,
-["gold"] = 101121646,
+["Player-3685-0A95F80C"] = {
+["artifact"] = 230,
+["resource"] = 1383,
+["gold"] = 18875300,
 },
 ["Player-3685-0722B5D5"] = {
 ["gold"] = 8241700,
@@ -4801,7 +4880,7 @@ WQTrackerDB = {
 ["resource"] = 1571,
 ["gold"] = 35065400,
 },
-["Player-3685-09491807"] = {
+["Player-3685-0ACADE27"] = {
 },
 },
 },
@@ -4811,232 +4890,232 @@ WQTrackerDB = {
 [8685] = {
 ["poiID"] = 8685,
 ["mapID"] = 2537,
-["zoneY"] = 0.1840884685516357,
+["tooltipSetId"] = 1918,
 ["worldY"] = 0.06444814801216125,
 ["zoneX"] = 0.4897408485412598,
 ["continentID"] = 13,
 ["worldX"] = 0.6475410461425781,
-["tooltipSetId"] = 1918,
+["zoneY"] = 0.1840884685516357,
 },
 [8693] = {
 ["poiID"] = 8693,
 ["mapID"] = 2537,
-["tooltipSetId"] = 1921,
+["zoneY"] = 0.8548790216445923,
 ["worldY"] = 0.3132497668266296,
 ["zoneX"] = 0.372792661190033,
 ["continentID"] = 13,
 ["worldX"] = 0.6041669845581055,
-["zoneY"] = 0.8548790216445923,
+["tooltipSetId"] = 1921,
 },
 [8585] = {
 ["poiID"] = 8585,
 ["mapID"] = 2405,
-["tooltipSetId"] = 1915,
+["zoneY"] = 0.6922240257263184,
 ["worldY"] = 0,
 ["zoneX"] = 0.3563025593757629,
 ["continentID"] = 2537,
 ["worldX"] = 0,
-["zoneY"] = 0.6922240257263184,
+["tooltipSetId"] = 1915,
 },
 [8686] = {
 ["poiID"] = 8686,
 ["mapID"] = 2537,
-["zoneY"] = 0.1840884685516357,
+["tooltipSetId"] = 1915,
 ["worldY"] = 0.06444814801216125,
 ["zoneX"] = 0.5739741325378418,
 ["continentID"] = 13,
 ["worldX"] = 0.6787816286087036,
-["tooltipSetId"] = 1915,
+["zoneY"] = 0.1840884685516357,
 },
 [7823] = {
 ["poiID"] = 7823,
 ["mapID"] = 2248,
-["tooltipSetId"] = 1108,
+["zoneY"] = 0.3779747486114502,
 ["worldY"] = 0.1785767376422882,
 ["zoneX"] = 0.7312923669815063,
 ["continentID"] = 2274,
 ["worldX"] = 0.8276190161705017,
-["zoneY"] = 0.3779747486114502,
+["tooltipSetId"] = 1108,
 },
 [7827] = {
 ["poiID"] = 7827,
 ["mapID"] = 2215,
-["tooltipSetId"] = 1121,
+["zoneY"] = 0.660647451877594,
 ["worldY"] = 0.5970885157585144,
 ["zoneX"] = 0.6504725217819214,
 ["continentID"] = 2274,
 ["worldX"] = 0.4461714029312134,
-["zoneY"] = 0.660647451877594,
+["tooltipSetId"] = 1121,
 },
 [8524] = {
 ["poiID"] = 8524,
 ["mapID"] = 2413,
-["tooltipSetId"] = 1897,
+["zoneY"] = 0.7589195966720581,
 ["worldY"] = 0,
 ["zoneX"] = 0.3327273726463318,
 ["continentID"] = 2537,
 ["worldX"] = 0,
-["zoneY"] = 0.7589195966720581,
+["tooltipSetId"] = 1897,
 },
 [8695] = {
 ["poiID"] = 8695,
 ["mapID"] = 2395,
-["zoneY"] = 0.818000316619873,
+["tooltipSetId"] = 1975,
 ["worldY"] = 0.7239596247673035,
 ["zoneX"] = 0.6105030179023743,
 ["continentID"] = 2537,
 ["worldX"] = 0.3344846665859222,
-["tooltipSetId"] = 1975,
+["zoneY"] = 0.818000316619873,
 },
 [8688] = {
 ["poiID"] = 8688,
 ["mapID"] = 2537,
-["zoneY"] = 0.1243194937705994,
+["tooltipSetId"] = 1897,
 ["worldY"] = 0.04227935150265694,
 ["zoneX"] = 0.8655507564544678,
 ["continentID"] = 13,
 ["worldX"] = 0.7869222164154053,
-["tooltipSetId"] = 1897,
+["zoneY"] = 0.1243194937705994,
 },
 [7824] = {
 ["poiID"] = 7824,
 ["mapID"] = 2248,
-["tooltipSetId"] = 1117,
+["zoneY"] = 0.7109032869338989,
 ["worldY"] = 0.3270628750324249,
 ["zoneX"] = 0.3140128254890442,
 ["continentID"] = 2274,
 ["worldX"] = 0.6406777501106262,
-["zoneY"] = 0.7109032869338989,
+["tooltipSetId"] = 1117,
 },
 [8611] = {
 ["poiID"] = 8611,
 ["mapID"] = 2437,
-["tooltipSetId"] = 1921,
+["zoneY"] = 0.7738290429115295,
 ["worldY"] = 0.8548790216445923,
 ["zoneX"] = 0.2852997779846191,
 ["continentID"] = 2537,
 ["worldX"] = 0.372792661190033,
-["zoneY"] = 0.7738290429115295,
+["tooltipSetId"] = 1921,
 },
 [8588] = {
 ["poiID"] = 8588,
 ["mapID"] = 2405,
-["tooltipSetId"] = 1918,
+["zoneY"] = 0.855483889579773,
 ["worldY"] = 0,
 ["zoneX"] = 0.3867294192314148,
 ["continentID"] = 2537,
 ["worldX"] = 0,
-["zoneY"] = 0.855483889579773,
+["tooltipSetId"] = 1918,
 },
 [8612] = {
 ["poiID"] = 8612,
 ["mapID"] = 2437,
-["zoneY"] = 0.5443726181983948,
+["tooltipSetId"] = 1922,
 ["worldY"] = 0.7218235731124878,
 ["zoneX"] = 0.323729932308197,
 ["continentID"] = 2537,
 ["worldX"] = 0.3950788378715515,
-["tooltipSetId"] = 1922,
+["zoneY"] = 0.5443726181983948,
 },
 [7887] = {
 ["poiID"] = 7887,
 ["mapID"] = 2248,
-["tooltipSetId"] = 1298,
+["zoneY"] = 0.3083001971244812,
 ["worldY"] = 0.1475018858909607,
 ["zoneX"] = 0.724856436252594,
 ["continentID"] = 2274,
 ["worldX"] = 0.8247356414794922,
-["zoneY"] = 0.3083001971244812,
+["tooltipSetId"] = 1298,
 },
 [7829] = {
 ["poiID"] = 7829,
 ["mapID"] = 2255,
-["zoneY"] = 0.4741144478321075,
+["tooltipSetId"] = 1122,
 ["worldY"] = 0.731215238571167,
 ["zoneX"] = 0.5663099884986877,
 ["continentID"] = 2274,
 ["worldX"] = 0.4659847617149353,
-["tooltipSetId"] = 1122,
-},
-[8471] = {
-["poiID"] = 8471,
-["mapID"] = 2395,
-["zoneY"] = 0.6031304001808167,
-["worldY"] = 0.5928800106048584,
-["zoneX"] = 0.4053011536598206,
-["continentID"] = 2537,
-["worldX"] = 0.2093082666397095,
-["tooltipSetId"] = 1846,
-},
-[7826] = {
-["poiID"] = 7826,
-["mapID"] = 2214,
-["zoneY"] = 0.1255691051483154,
-["worldY"] = 0.4605581760406494,
-["zoneX"] = 0.510077953338623,
-["continentID"] = 2274,
-["worldX"] = 0.5552620887756348,
-["tooltipSetId"] = 1119,
-},
-[8324] = {
-["poiID"] = 8324,
-["mapID"] = 2371,
-["zoneY"] = 0.2729568481445313,
-["worldY"] = 0,
-["zoneX"] = 0.5634082555770874,
-["continentID"] = 2274,
-["worldX"] = 0,
-["tooltipSetId"] = 1596,
-},
-[7825] = {
-["poiID"] = 7825,
-["mapID"] = 2214,
-["tooltipSetId"] = 1118,
-["worldY"] = 0.5881654620170593,
-["zoneX"] = 0.6342707872390747,
-["continentID"] = 2274,
-["worldX"] = 0.597230851650238,
-["zoneY"] = 0.5031269788742065,
-},
-[7886] = {
-["poiID"] = 7886,
-["mapID"] = 2248,
-["tooltipSetId"] = 1297,
-["worldY"] = 0.3303503394126892,
-["zoneX"] = 0.701687216758728,
-["continentID"] = 2274,
-["worldX"] = 0.8143559098243713,
-["zoneY"] = 0.7182743549346924,
-},
-[7828] = {
-["poiID"] = 7828,
-["mapID"] = 2215,
-["tooltipSetId"] = 1120,
-["worldY"] = 0.3747150003910065,
-["zoneX"] = 0.6303520202636719,
-["continentID"] = 2274,
-["worldX"] = 0.4383490979671478,
-["zoneY"] = 0.08865920454263687,
-},
-[8328] = {
-["poiID"] = 8328,
-["mapID"] = 2371,
-["zoneY"] = 0.4840457439422607,
-["worldY"] = 0,
-["zoneX"] = 0.77094966173172,
-["continentID"] = 2274,
-["worldX"] = 0,
-["tooltipSetId"] = 1670,
+["zoneY"] = 0.4741144478321075,
 },
 [8523] = {
 ["poiID"] = 8523,
 ["mapID"] = 2413,
-["tooltipSetId"] = 1895,
+["zoneY"] = 0.3885794878005981,
 ["worldY"] = 0,
 ["zoneX"] = 0.7079315185546875,
 ["continentID"] = 2537,
 ["worldX"] = 0,
-["zoneY"] = 0.3885794878005981,
+["tooltipSetId"] = 1895,
+},
+[8328] = {
+["poiID"] = 8328,
+["mapID"] = 2371,
+["tooltipSetId"] = 1670,
+["worldY"] = 0,
+["zoneX"] = 0.77094966173172,
+["continentID"] = 2274,
+["worldX"] = 0,
+["zoneY"] = 0.4840457439422607,
+},
+[7828] = {
+["poiID"] = 7828,
+["mapID"] = 2215,
+["zoneY"] = 0.08865920454263687,
+["worldY"] = 0.3747150003910065,
+["zoneX"] = 0.6303520202636719,
+["continentID"] = 2274,
+["worldX"] = 0.4383490979671478,
+["tooltipSetId"] = 1120,
+},
+[7886] = {
+["poiID"] = 7886,
+["mapID"] = 2248,
+["zoneY"] = 0.7182743549346924,
+["worldY"] = 0.3303503394126892,
+["zoneX"] = 0.701687216758728,
+["continentID"] = 2274,
+["worldX"] = 0.8143559098243713,
+["tooltipSetId"] = 1297,
+},
+[7825] = {
+["poiID"] = 7825,
+["mapID"] = 2214,
+["zoneY"] = 0.5031269788742065,
+["worldY"] = 0.5881654620170593,
+["zoneX"] = 0.6342707872390747,
+["continentID"] = 2274,
+["worldX"] = 0.597230851650238,
+["tooltipSetId"] = 1118,
+},
+[8324] = {
+["poiID"] = 8324,
+["mapID"] = 2371,
+["tooltipSetId"] = 1596,
+["worldY"] = 0,
+["zoneX"] = 0.5634082555770874,
+["continentID"] = 2274,
+["worldX"] = 0,
+["zoneY"] = 0.2729568481445313,
+},
+[7826] = {
+["poiID"] = 7826,
+["mapID"] = 2214,
+["tooltipSetId"] = 1119,
+["worldY"] = 0.4605581760406494,
+["zoneX"] = 0.510077953338623,
+["continentID"] = 2274,
+["worldX"] = 0.5552620887756348,
+["zoneY"] = 0.1255691051483154,
+},
+[8471] = {
+["poiID"] = 8471,
+["mapID"] = 2395,
+["tooltipSetId"] = 1846,
+["worldY"] = 0.5928800106048584,
+["zoneX"] = 0.4053011536598206,
+["continentID"] = 2537,
+["worldX"] = 0.2093082666397095,
+["zoneY"] = 0.6031304001808167,
 },
 },
 },

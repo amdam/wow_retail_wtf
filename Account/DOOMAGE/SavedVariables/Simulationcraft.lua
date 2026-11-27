@@ -4,122 +4,172 @@ SimulationCraftDB = {
 ["Adamancy - Turalyon"] = {
 ["bonusRolls"] = {
 {
-["currency"] = 3418,
 ["ts"] = 1787708280,
+["currency"] = 3418,
 ["source"] = 279623,
-["season"] = 37,
+["context"] = 16,
 ["keyLevel"] = 11,
 ["spec"] = 63,
-["context"] = 16,
+["season"] = 37,
 ["itemId"] = 251129,
 },
 {
-["ts"] = 1788311100,
 ["currency"] = 3418,
+["ts"] = 1788311100,
 ["source"] = 279623,
-["context"] = 16,
+["season"] = 37,
 ["keyLevel"] = 15,
 ["spec"] = 63,
-["season"] = 37,
+["context"] = 16,
 ["itemId"] = 251136,
 },
 {
-["ts"] = 1789002720,
 ["currency"] = 3418,
+["ts"] = 1789002720,
 ["source"] = 279623,
-["context"] = 16,
+["season"] = 37,
 ["keyLevel"] = 13,
 ["spec"] = 63,
-["season"] = 37,
+["context"] = 16,
 ["itemId"] = 251142,
 },
 {
-["currency"] = 3418,
 ["ts"] = 1790109780,
+["currency"] = 3418,
 ["source"] = 278286,
-["season"] = 37,
+["context"] = 5,
 ["keyLevel"] = 2,
 ["spec"] = 63,
-["context"] = 5,
+["season"] = 37,
 ["itemId"] = 270922,
 },
 {
-["currency"] = 3418,
 ["ts"] = 1791333660,
+["currency"] = 3418,
 ["source"] = 279623,
-["season"] = 37,
+["context"] = 16,
 ["keyLevel"] = 13,
 ["spec"] = 63,
-["context"] = 16,
+["season"] = 37,
 ["itemId"] = 251139,
 },
 {
-["ts"] = 1791418800,
 ["currency"] = 3418,
+["ts"] = 1791418800,
 ["source"] = 279623,
-["context"] = 16,
+["season"] = 37,
 ["keyLevel"] = 16,
 ["spec"] = 63,
-["season"] = 37,
+["context"] = 16,
 ["itemId"] = 251127,
 },
 {
-["currency"] = 3418,
 ["ts"] = 1792282080,
+["currency"] = 3418,
 ["source"] = 279623,
-["season"] = 37,
+["context"] = 16,
 ["keyLevel"] = 12,
 ["spec"] = 63,
-["context"] = 16,
+["season"] = 37,
 ["itemId"] = 251132,
 },
 {
-["currency"] = 3418,
 ["ts"] = 1792283940,
+["currency"] = 3418,
 ["source"] = 279623,
+["context"] = 16,
+["keyLevel"] = 12,
+["spec"] = 63,
+["season"] = 37,
+["itemId"] = 250215,
+},
+{
+["currency"] = 3418,
+["ts"] = 1792714140,
+["source"] = 279621,
 ["season"] = 37,
 ["keyLevel"] = 12,
 ["spec"] = 63,
-["context"] = 16,
-["itemId"] = 250215,
+["context"] = 190,
+["itemId"] = 159667,
+},
+{
+["currency"] = 3418,
+["ts"] = 1793317740,
+["source"] = 279621,
+["season"] = 37,
+["keyLevel"] = 14,
+["spec"] = 63,
+["context"] = 190,
+["itemId"] = 159243,
 },
 },
 },
 ["Badam - Turalyon"] = {
 ["bonusRolls"] = {
 {
+["currency"] = 3418,
 ["ts"] = 1792285560,
+["source"] = 274708,
+["season"] = 37,
+["keyLevel"] = 1,
+["spec"] = 71,
+["context"] = 5,
+["itemId"] = 268226,
+},
+{
+["ts"] = 1792801140,
 ["currency"] = 3418,
 ["source"] = 274708,
-["context"] = 5,
+["context"] = 95,
 ["keyLevel"] = 1,
 ["spec"] = 71,
 ["season"] = 37,
-["itemId"] = 268226,
+["itemId"] = 268266,
+},
+{
+["ts"] = 1793660880,
+["currency"] = 3418,
+["source"] = 274708,
+["context"] = 95,
+["keyLevel"] = 1,
+["spec"] = 71,
+["season"] = 37,
+["itemId"] = 268244,
 },
 },
 },
 ["Amdam - Turalyon"] = {
 ["bonusRolls"] = {
 {
-["currency"] = 3418,
 ["ts"] = 1789005720,
+["currency"] = 3418,
 ["source"] = 279618,
-["season"] = 37,
+["context"] = 16,
 ["keyLevel"] = 11,
 ["spec"] = 66,
-["context"] = 16,
+["season"] = 37,
 ["itemId"] = 273787,
 },
 {
-["ts"] = 1789950900,
 ["currency"] = 3418,
+["ts"] = 1789950900,
 ["source"] = 279623,
-["context"] = 16,
+["season"] = 37,
 ["keyLevel"] = 13,
 ["spec"] = 70,
-["season"] = 37,
+["context"] = 16,
 ["itemId"] = 251136,
+},
+{
+["currency"] = 3418,
+["ts"] = 1793064300,
+["source"] = 279623,
+["season"] = 37,
+["keyLevel"] = 12,
+["spec"] = 70,
+["context"] = 190,
+["itemId"] = 251138,
 },
 },
 },
@@ -143,15 +193,15 @@ SimulationCraftDB = {
 ["Artoc - Silvermoon"] = "Artoc - Silvermoon",
 ["Adamantium - Turalyon"] = "Adamantium - Turalyon",
 ["Adamn - Turalyon"] = "Adamn - Turalyon",
-["Fredus - Turalyon"] = "Fredus - Turalyon",
-["Adomic - Turalyon"] = "Adomic - Turalyon",
+["Shado - Turalyon"] = "Shado - Turalyon",
+["Ninjee - Whisperwind"] = "Ninjee - Whisperwind",
 ["Fernie - Turalyon"] = "Fernie - Turalyon",
 ["Broddah - Doomhammer"] = "Broddah - Doomhammer",
 ["Donnd - Turalyon"] = "Donnd - Turalyon",
 ["Kurate - Turalyon"] = "Kurate - Turalyon",
-["Sterbodhehm - Turalyon"] = "Sterbodhehm - Turalyon",
-["Asaam - Turalyon"] = "Asaam - Turalyon",
 ["Jeryn - Bloodscalp"] = "Jeryn - Bloodscalp",
+["Asaam - Turalyon"] = "Asaam - Turalyon",
+["Sterbodhehm - Turalyon"] = "Sterbodhehm - Turalyon",
 ["Amdam - Turalyon"] = "Amdam - Turalyon",
 ["Caseann - Turalyon"] = "Caseann - Turalyon",
 ["Badam - Turalyon"] = "Badam - Turalyon",
@@ -159,24 +209,24 @@ SimulationCraftDB = {
 ["Kaydan - Turalyon"] = "Kaydan - Turalyon",
 ["Christoff - Turalyon"] = "Christoff - Turalyon",
 ["Adreya - Bloodscalp"] = "Adreya - Bloodscalp",
-["Brewenjoyer - Turalyon"] = "Brewenjoyer - Turalyon",
+["Drunkan - Turalyon"] = "Drunkan - Turalyon",
 ["Amdamn - Bloodscalp"] = "Amdamn - Bloodscalp",
 ["Fife - The Forgotten Coast"] = "Fife - The Forgotten Coast",
-["Christifur - Turalyon"] = "Christifur - Turalyon",
-["Dreg - Turalyon"] = "Dreg - Turalyon",
-["Adonis - Turalyon"] = "Adonis - Turalyon",
+["Adrid - Turalyon"] = "Adrid - Turalyon",
+["Kayne - Turalyon"] = "Kayne - Turalyon",
+["Luthro - Turalyon"] = "Luthro - Turalyon",
 ["Powerpriest - Turalyon"] = "Powerpriest - Turalyon",
 ["Frake - Turalyon"] = "Frake - Turalyon",
-["Luthro - Turalyon"] = "Luthro - Turalyon",
-["Kayne - Turalyon"] = "Kayne - Turalyon",
-["Adrid - Turalyon"] = "Adrid - Turalyon",
-["Drunkan - Turalyon"] = "Drunkan - Turalyon",
+["Adonis - Turalyon"] = "Adonis - Turalyon",
+["Dreg - Turalyon"] = "Dreg - Turalyon",
+["Christifur - Turalyon"] = "Christifur - Turalyon",
+["Brewenjoyer - Turalyon"] = "Brewenjoyer - Turalyon",
 ["Dugan - Turalyon"] = "Dugan - Turalyon",
 ["Taybae - Turalyon"] = "Taybae - Turalyon",
 ["Adris - Turalyon"] = "Adris - Turalyon",
 ["Tupac - Turalyon"] = "Tupac - Turalyon",
-["Ninjee - Whisperwind"] = "Ninjee - Whisperwind",
-["Shado - Turalyon"] = "Shado - Turalyon",
+["Adomic - Turalyon"] = "Adomic - Turalyon",
+["Fredus - Turalyon"] = "Fredus - Turalyon",
 },
 ["profiles"] = {
 ["Ezray - Turalyon"] = {
@@ -202,12 +252,12 @@ SimulationCraftDB = {
 ["Abel - Turalyon"] = {
 },
 ["Adamancy - Turalyon"] = {
-["minimap"] = {
-["minimapPos"] = 335.8394311084543,
-},
 ["frame"] = {
 ["ofsx"] = -20.74075317382813,
 ["ofsy"] = 16.59272956848145,
+},
+["minimap"] = {
+["minimapPos"] = 335.8394311084543,
 },
 },
 ["Furrys - Turalyon"] = {
@@ -222,9 +272,9 @@ SimulationCraftDB = {
 },
 ["Adamn - Turalyon"] = {
 },
-["Fredus - Turalyon"] = {
+["Shado - Turalyon"] = {
 },
-["Adomic - Turalyon"] = {
+["Ninjee - Whisperwind"] = {
 },
 ["Fernie - Turalyon"] = {
 },
@@ -234,11 +284,11 @@ SimulationCraftDB = {
 },
 ["Kurate - Turalyon"] = {
 },
-["Sterbodhehm - Turalyon"] = {
+["Jeryn - Bloodscalp"] = {
 },
 ["Asaam - Turalyon"] = {
 },
-["Jeryn - Bloodscalp"] = {
+["Sterbodhehm - Turalyon"] = {
 },
 ["Amdam - Turalyon"] = {
 ["frame"] = {
@@ -262,23 +312,17 @@ SimulationCraftDB = {
 },
 ["Adreya - Bloodscalp"] = {
 },
-["Brewenjoyer - Turalyon"] = {
+["Drunkan - Turalyon"] = {
 },
 ["Amdamn - Bloodscalp"] = {
 },
 ["Fife - The Forgotten Coast"] = {
 },
-["Christifur - Turalyon"] = {
+["Adrid - Turalyon"] = {
+["frame"] = {
+["ofsx"] = 7.780948362778872e-05,
+["ofsy"] = 3.890474181389436e-05,
 },
-["Dreg - Turalyon"] = {
-},
-["Adonis - Turalyon"] = {
-},
-["Powerpriest - Turalyon"] = {
-},
-["Frake - Turalyon"] = {
-},
-["Luthro - Turalyon"] = {
 },
 ["Kayne - Turalyon"] = {
 ["minimap"] = {
@@ -290,13 +334,19 @@ SimulationCraftDB = {
 ["ofsy"] = 5.171670436859131,
 },
 },
-["Adrid - Turalyon"] = {
-["frame"] = {
-["ofsx"] = 7.780948362778872e-05,
-["ofsy"] = 3.890474181389436e-05,
+["Luthro - Turalyon"] = {
 },
+["Powerpriest - Turalyon"] = {
 },
-["Drunkan - Turalyon"] = {
+["Frake - Turalyon"] = {
+},
+["Adonis - Turalyon"] = {
+},
+["Dreg - Turalyon"] = {
+},
+["Christifur - Turalyon"] = {
+},
+["Brewenjoyer - Turalyon"] = {
 },
 ["Dugan - Turalyon"] = {
 },
@@ -306,9 +356,9 @@ SimulationCraftDB = {
 },
 ["Tupac - Turalyon"] = {
 },
-["Ninjee - Whisperwind"] = {
+["Adomic - Turalyon"] = {
 },
-["Shado - Turalyon"] = {
+["Fredus - Turalyon"] = {
 },
 },
 }

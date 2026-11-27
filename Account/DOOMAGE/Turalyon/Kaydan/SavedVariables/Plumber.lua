@@ -1,6 +1,7 @@
 
 PlumberDB_PC = {
 ["TransmogRestoreLastOutfit"] = 3,
+["CurrencyCap:3286"] = 90,
 ["DelvesRecords"] = {
 {
 ["instanceID"] = 3003,
@@ -15,5 +16,4 @@ PlumberDB_PC = {
 ["tier"] = 11,
 },
 },
-["CurrencyCap:3286"] = 90,
 }

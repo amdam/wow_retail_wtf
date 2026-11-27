@@ -53,6 +53,10 @@ VER 3 000000000000001B " tri" "INV_MISC_QUESTIONMARK"
 /click CompactRaidFrameManagerDisplayFrameLeaderOptionsRaidWorldMarkerButton
 /click DropDownList1Button2
 END
+VER 3 0000000000000070 "dundun" "7853755"
+/target dundun
+/ping [@target] assist
+END
 VER 3 0000000000000017 "elemente" "SPELL_NATURE_SWIFTNESS"
 pull timer's up, it's on now
 pop all your cds and watch the meters like 'wow'
@@ -64,7 +68,8 @@ VER 3 000000000000006C "EnhanceQoLBuffFoodMacro" "INV_Misc_QuestionMark"
 /use item:242747
 END
 VER 3 000000000000006B "EnhanceQoLFlaskMacro" "INV_Misc_QuestionMark"
-#showtooltip
+#showtooltip item:241323
+/use item:241323
 END
 VER 3 000000000000006A "EnhanceQoLHealthMacro" "INV_Misc_QuestionMark"
 #showtooltip

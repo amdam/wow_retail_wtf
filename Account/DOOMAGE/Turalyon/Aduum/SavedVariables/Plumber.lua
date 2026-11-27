@@ -1,11 +1,28 @@
 
 PlumberDB_PC = {
+["TransmogRestoreLastOutfit"] = 2,
+["TransmogRestorePending"] = {
+["shoulderSecondary"] = false,
+["snapshot"] = "v1 67226,67232,67232,77345,67230,83202,83203,186185,67224,67219,67228,9687,70182,-1,0,0,0",
+["pendingSlots"] = "1,3,5,6,7,8,9,10,15",
+["weaponOptions"] = {
+{
+16,
+2,
+70182,
+false,
+0,
+12,
+false,
+},
+},
+},
 ["DelvesRecords"] = {
 {
 ["instanceID"] = 2826,
-["overrideName"] = "Sidestreet Sluice",
-["time"] = 1754888406,
 ["tier"] = 8,
+["time"] = 1754888406,
+["overrideName"] = "Sidestreet Sluice",
 },
 {
 ["instanceID"] = 2826,

@@ -59,12 +59,12 @@ PreydatorDB = {
 ["nightmare"] = 0,
 ["hard"] = 0,
 },
-["server-week-1781017194"] = {
+["server-week-1782226800"] = {
 ["normal"] = 0,
 ["nightmare"] = 0,
 ["hard"] = 0,
 },
-["server-week-1780412400"] = {
+["server-week-1785250799"] = {
 ["normal"] = 0,
 ["nightmare"] = 0,
 ["hard"] = 0,
@@ -89,7 +89,7 @@ PreydatorDB = {
 ["nightmare"] = 0,
 ["hard"] = 0,
 },
-["server-week-1785855600"] = {
+["server-week-1782831599"] = {
 ["normal"] = 0,
 ["nightmare"] = 0,
 ["hard"] = 0,
@@ -124,17 +124,17 @@ PreydatorDB = {
 ["nightmare"] = 0,
 ["hard"] = 0,
 },
-["server-week-1782831599"] = {
+["server-week-1785855600"] = {
 ["normal"] = 0,
 ["nightmare"] = 0,
 ["hard"] = 0,
 },
-["server-week-1785250799"] = {
+["server-week-1780412400"] = {
 ["normal"] = 0,
 ["nightmare"] = 0,
 ["hard"] = 0,
 },
-["server-week-1782226800"] = {
+["server-week-1781017194"] = {
 ["normal"] = 0,
 ["nightmare"] = 0,
 ["hard"] = 0,
@@ -381,12 +381,12 @@ PreydatorDB = {
 ["nightmare"] = 0,
 ["hard"] = 0,
 },
-["server-week-1782831599"] = {
+["server-week-1786460399"] = {
 ["normal"] = 0,
 ["nightmare"] = 0,
 ["hard"] = 0,
 },
-["server-week-1777388397"] = {
+["server-week-1786460400"] = {
 ["normal"] = 0,
 ["nightmare"] = 0,
 ["hard"] = 0,
@@ -396,7 +396,7 @@ PreydatorDB = {
 ["nightmare"] = 0,
 ["hard"] = 0,
 },
-["server-week-1785855600"] = {
+["server-week-1780412391"] = {
 ["normal"] = 0,
 ["nightmare"] = 0,
 ["hard"] = 0,
@@ -411,7 +411,7 @@ PreydatorDB = {
 ["nightmare"] = 0,
 ["hard"] = 0,
 },
-["server-week-1774969198"] = {
+["server-week-1777993201"] = {
 ["normal"] = 0,
 ["nightmare"] = 0,
 ["hard"] = 0,
@@ -426,9 +426,9 @@ PreydatorDB = {
 ["nightmare"] = 0,
 ["hard"] = 0,
 },
-["server-week-1779202800"] = {
+["server-week-1776178799"] = {
 ["normal"] = 0,
-["nightmare"] = 1,
+["nightmare"] = 0,
 ["hard"] = 0,
 },
 ["server-week-1779807601"] = {
@@ -441,12 +441,12 @@ PreydatorDB = {
 ["nightmare"] = 0,
 ["hard"] = 0,
 },
-["server-week-1776178799"] = {
+["server-week-1779202800"] = {
 ["normal"] = 0,
-["nightmare"] = 0,
+["nightmare"] = 1,
 ["hard"] = 0,
 },
-["server-week-1777993201"] = {
+["server-week-1774969198"] = {
 ["normal"] = 0,
 ["nightmare"] = 0,
 ["hard"] = 0,
@@ -461,7 +461,7 @@ PreydatorDB = {
 ["nightmare"] = 0,
 ["hard"] = 0,
 },
-["server-week-1780412391"] = {
+["server-week-1785855600"] = {
 ["normal"] = 0,
 ["nightmare"] = 0,
 ["hard"] = 0,
@@ -471,12 +471,12 @@ PreydatorDB = {
 ["nightmare"] = 0,
 ["hard"] = 0,
 },
-["server-week-1786460400"] = {
+["server-week-1777388397"] = {
 ["normal"] = 0,
 ["nightmare"] = 0,
 ["hard"] = 0,
 },
-["server-week-1786460399"] = {
+["server-week-1782831599"] = {
 ["normal"] = 0,
 ["nightmare"] = 0,
 ["hard"] = 0,
@@ -558,7 +558,7 @@ PreydatorDB = {
 ["nightmare"] = 0,
 ["hard"] = 0,
 },
-["server-week-1781017199"] = {
+["server-week-1786460400"] = {
 ["normal"] = 0,
 ["nightmare"] = 0,
 ["hard"] = 0,
@@ -578,7 +578,7 @@ PreydatorDB = {
 ["nightmare"] = 0,
 ["hard"] = 0,
 },
-["server-week-1777388399"] = {
+["server-week-1776783554"] = {
 ["normal"] = 0,
 ["nightmare"] = 0,
 ["hard"] = 0,
@@ -588,12 +588,7 @@ PreydatorDB = {
 ["nightmare"] = 0,
 ["hard"] = 0,
 },
-["server-week-1780412391"] = {
-["normal"] = 0,
-["nightmare"] = 0,
-["hard"] = 0,
-},
-["server-week-1785855600"] = {
+["server-week-1782831599"] = {
 ["normal"] = 0,
 ["nightmare"] = 0,
 ["hard"] = 0,
@@ -603,12 +598,17 @@ PreydatorDB = {
 ["nightmare"] = 0,
 ["hard"] = 0,
 },
+["server-week-1775573998"] = {
+["normal"] = 0,
+["nightmare"] = 0,
+["hard"] = 0,
+},
 ["server-week-1778597999"] = {
 ["normal"] = 0,
 ["nightmare"] = 0,
 ["hard"] = 0,
 },
-["server-week-1775573998"] = {
+["server-week-1785855600"] = {
 ["normal"] = 0,
 ["nightmare"] = 0,
 ["hard"] = 0,
@@ -618,7 +618,7 @@ PreydatorDB = {
 ["nightmare"] = 0,
 ["hard"] = 0,
 },
-["server-week-1776178799"] = {
+["server-week-1779807600"] = {
 ["normal"] = 0,
 ["nightmare"] = 0,
 ["hard"] = 0,
@@ -633,12 +633,12 @@ PreydatorDB = {
 ["nightmare"] = 0,
 ["hard"] = 0,
 },
-["server-week-1778598001"] = {
+["server-week-1775574001"] = {
 ["normal"] = 0,
 ["nightmare"] = 0,
 ["hard"] = 0,
 },
-["server-week-1777388397"] = {
+["server-week-1778598001"] = {
 ["normal"] = 0,
 ["nightmare"] = 0,
 ["hard"] = 0,
@@ -668,19 +668,19 @@ PreydatorDB = {
 ["nightmare"] = 0,
 ["hard"] = 0,
 },
+["server-week-1781622000"] = {
+["normal"] = 0,
+["nightmare"] = 0,
+["hard"] = 0,
+},
 ["server-week-1785250799"] = {
 ["normal"] = 0,
 ["nightmare"] = 0,
 ["hard"] = 0,
 },
-["server-week-1781017194"] = {
+["server-week-1786460399"] = {
 ["normal"] = 0,
-["nightmare"] = 0,
-["hard"] = 0,
-},
-["server-week-1779807601"] = {
-["normal"] = 0,
-["nightmare"] = 0,
+["nightmare"] = 1,
 ["hard"] = 0,
 },
 ["server-week-1778598000"] = {
@@ -693,7 +693,7 @@ PreydatorDB = {
 ["nightmare"] = 0,
 ["hard"] = 0,
 },
-["server-week-1777388398"] = {
+["server-week-1779807595"] = {
 ["normal"] = 0,
 ["nightmare"] = 0,
 ["hard"] = 0,
@@ -703,7 +703,7 @@ PreydatorDB = {
 ["nightmare"] = 0,
 ["hard"] = 0,
 },
-["server-week-1775573999"] = {
+["server-week-1777993198"] = {
 ["normal"] = 0,
 ["nightmare"] = 0,
 ["hard"] = 0,
@@ -723,7 +723,7 @@ PreydatorDB = {
 ["nightmare"] = 0,
 ["hard"] = 0,
 },
-["server-week-1777993198"] = {
+["server-week-1775573999"] = {
 ["normal"] = 0,
 ["nightmare"] = 0,
 ["hard"] = 0,
@@ -733,27 +733,27 @@ PreydatorDB = {
 ["nightmare"] = 0,
 ["hard"] = 0,
 },
-["server-week-1779807595"] = {
+["server-week-1777388398"] = {
 ["normal"] = 0,
 ["nightmare"] = 0,
 ["hard"] = 0,
 },
-["server-week-1786460399"] = {
-["normal"] = 0,
-["nightmare"] = 1,
-["hard"] = 0,
-},
-["server-week-1781622000"] = {
+["server-week-1779807601"] = {
 ["normal"] = 0,
 ["nightmare"] = 0,
 ["hard"] = 0,
 },
-["server-week-1775574001"] = {
+["server-week-1781017194"] = {
 ["normal"] = 0,
 ["nightmare"] = 0,
 ["hard"] = 0,
 },
-["server-week-1779807600"] = {
+["server-week-1777388397"] = {
+["normal"] = 0,
+["nightmare"] = 0,
+["hard"] = 0,
+},
+["server-week-1776178799"] = {
 ["normal"] = 0,
 ["nightmare"] = 0,
 ["hard"] = 0,
@@ -768,7 +768,7 @@ PreydatorDB = {
 ["nightmare"] = 0,
 ["hard"] = 0,
 },
-["server-week-1782831599"] = {
+["server-week-1780412391"] = {
 ["normal"] = 0,
 ["nightmare"] = 0,
 ["hard"] = 0,
@@ -778,12 +778,12 @@ PreydatorDB = {
 ["nightmare"] = 0,
 ["hard"] = 0,
 },
-["server-week-1776783554"] = {
+["server-week-1777388399"] = {
 ["normal"] = 0,
 ["nightmare"] = 0,
 ["hard"] = 0,
 },
-["server-week-1786460400"] = {
+["server-week-1781017199"] = {
 ["normal"] = 0,
 ["nightmare"] = 0,
 ["hard"] = 0,
@@ -1037,12 +1037,12 @@ PreydatorDB = {
 ["nightmare"] = 0,
 ["hard"] = 0,
 },
-["server-week-1776178799"] = {
+["server-week-1786460399"] = {
 ["normal"] = 0,
 ["nightmare"] = 0,
 ["hard"] = 0,
 },
-["server-week-1780412391"] = {
+["server-week-1786460400"] = {
 ["normal"] = 0,
 ["nightmare"] = 0,
 ["hard"] = 0,
@@ -1052,7 +1052,7 @@ PreydatorDB = {
 ["nightmare"] = 0,
 ["hard"] = 0,
 },
-["server-week-1778598001"] = {
+["server-week-1780412400"] = {
 ["normal"] = 0,
 ["nightmare"] = 0,
 ["hard"] = 0,
@@ -1067,7 +1067,7 @@ PreydatorDB = {
 ["nightmare"] = 0,
 ["hard"] = 0,
 },
-["server-week-1782831599"] = {
+["server-week-1777993201"] = {
 ["normal"] = 0,
 ["nightmare"] = 0,
 ["hard"] = 0,
@@ -1082,7 +1082,7 @@ PreydatorDB = {
 ["nightmare"] = 0,
 ["hard"] = 0,
 },
-["server-week-1774969198"] = {
+["server-week-1775573998"] = {
 ["normal"] = 0,
 ["nightmare"] = 0,
 ["hard"] = 0,
@@ -1097,12 +1097,12 @@ PreydatorDB = {
 ["nightmare"] = 0,
 ["hard"] = 0,
 },
-["server-week-1775573998"] = {
+["server-week-1774969198"] = {
 ["normal"] = 0,
 ["nightmare"] = 0,
 ["hard"] = 0,
 },
-["server-week-1777993201"] = {
+["server-week-1782831599"] = {
 ["normal"] = 0,
 ["nightmare"] = 0,
 ["hard"] = 0,
@@ -1117,7 +1117,7 @@ PreydatorDB = {
 ["nightmare"] = 0,
 ["hard"] = 0,
 },
-["server-week-1780412400"] = {
+["server-week-1778598001"] = {
 ["normal"] = 0,
 ["nightmare"] = 0,
 ["hard"] = 0,
@@ -1127,12 +1127,12 @@ PreydatorDB = {
 ["nightmare"] = 0,
 ["hard"] = 0,
 },
-["server-week-1786460400"] = {
+["server-week-1780412391"] = {
 ["normal"] = 0,
 ["nightmare"] = 0,
 ["hard"] = 0,
 },
-["server-week-1786460399"] = {
+["server-week-1776178799"] = {
 ["normal"] = 0,
 ["nightmare"] = 0,
 ["hard"] = 0,
@@ -1214,7 +1214,7 @@ PreydatorDB = {
 ["nightmare"] = 0,
 ["hard"] = 0,
 },
-["server-week-1781017199"] = {
+["server-week-1786460400"] = {
 ["normal"] = 0,
 ["nightmare"] = 0,
 ["hard"] = 0,
@@ -1234,7 +1234,7 @@ PreydatorDB = {
 ["nightmare"] = 0,
 ["hard"] = 0,
 },
-["server-week-1777993201"] = {
+["server-week-1777993200"] = {
 ["normal"] = 0,
 ["nightmare"] = 0,
 ["hard"] = 0,
@@ -1244,12 +1244,7 @@ PreydatorDB = {
 ["nightmare"] = 0,
 ["hard"] = 0,
 },
-["server-week-1780412400"] = {
-["normal"] = 0,
-["nightmare"] = 0,
-["hard"] = 0,
-},
-["server-week-1785855600"] = {
+["server-week-1782831599"] = {
 ["normal"] = 0,
 ["nightmare"] = 0,
 ["hard"] = 0,
@@ -1259,12 +1254,17 @@ PreydatorDB = {
 ["nightmare"] = 0,
 ["hard"] = 0,
 },
+["server-week-1775573998"] = {
+["normal"] = 0,
+["nightmare"] = 0,
+["hard"] = 0,
+},
 ["server-week-1778597999"] = {
 ["normal"] = 0,
 ["nightmare"] = 0,
 ["hard"] = 0,
 },
-["server-week-1775573998"] = {
+["server-week-1785855600"] = {
 ["normal"] = 0,
 ["nightmare"] = 0,
 ["hard"] = 0,
@@ -1274,7 +1274,7 @@ PreydatorDB = {
 ["nightmare"] = 0,
 ["hard"] = 0,
 },
-["server-week-1779807600"] = {
+["server-week-1776783598"] = {
 ["normal"] = 0,
 ["nightmare"] = 0,
 ["hard"] = 0,
@@ -1289,12 +1289,12 @@ PreydatorDB = {
 ["nightmare"] = 0,
 ["hard"] = 0,
 },
-["server-week-1778598001"] = {
+["server-week-1775574001"] = {
 ["normal"] = 0,
 ["nightmare"] = 0,
 ["hard"] = 0,
 },
-["server-week-1777388397"] = {
+["server-week-1778598001"] = {
 ["normal"] = 0,
 ["nightmare"] = 0,
 ["hard"] = 0,
@@ -1324,17 +1324,17 @@ PreydatorDB = {
 ["nightmare"] = 0,
 ["hard"] = 0,
 },
+["server-week-1781622000"] = {
+["normal"] = 0,
+["nightmare"] = 0,
+["hard"] = 0,
+},
 ["server-week-1785250799"] = {
 ["normal"] = 0,
 ["nightmare"] = 0,
 ["hard"] = 0,
 },
-["server-week-1781017194"] = {
-["normal"] = 0,
-["nightmare"] = 0,
-["hard"] = 0,
-},
-["server-week-1779807601"] = {
+["server-week-1786460399"] = {
 ["normal"] = 0,
 ["nightmare"] = 0,
 ["hard"] = 0,
@@ -1349,7 +1349,7 @@ PreydatorDB = {
 ["nightmare"] = 0,
 ["hard"] = 0,
 },
-["server-week-1777388398"] = {
+["server-week-1779807595"] = {
 ["normal"] = 0,
 ["nightmare"] = 0,
 ["hard"] = 0,
@@ -1359,7 +1359,7 @@ PreydatorDB = {
 ["nightmare"] = 0,
 ["hard"] = 0,
 },
-["server-week-1775573999"] = {
+["server-week-1777993198"] = {
 ["normal"] = 0,
 ["nightmare"] = 0,
 ["hard"] = 0,
@@ -1379,7 +1379,7 @@ PreydatorDB = {
 ["nightmare"] = 0,
 ["hard"] = 0,
 },
-["server-week-1777993198"] = {
+["server-week-1775573999"] = {
 ["normal"] = 0,
 ["nightmare"] = 0,
 ["hard"] = 0,
@@ -1389,27 +1389,27 @@ PreydatorDB = {
 ["nightmare"] = 0,
 ["hard"] = 0,
 },
-["server-week-1779807595"] = {
+["server-week-1777388398"] = {
 ["normal"] = 0,
 ["nightmare"] = 0,
 ["hard"] = 0,
 },
-["server-week-1786460399"] = {
+["server-week-1779807601"] = {
 ["normal"] = 0,
 ["nightmare"] = 0,
 ["hard"] = 0,
 },
-["server-week-1781622000"] = {
+["server-week-1781017194"] = {
 ["normal"] = 0,
 ["nightmare"] = 0,
 ["hard"] = 0,
 },
-["server-week-1775574001"] = {
+["server-week-1777388397"] = {
 ["normal"] = 0,
 ["nightmare"] = 0,
 ["hard"] = 0,
 },
-["server-week-1776783598"] = {
+["server-week-1779807600"] = {
 ["normal"] = 0,
 ["nightmare"] = 0,
 ["hard"] = 0,
@@ -1424,7 +1424,7 @@ PreydatorDB = {
 ["nightmare"] = 0,
 ["hard"] = 0,
 },
-["server-week-1782831599"] = {
+["server-week-1780412400"] = {
 ["normal"] = 0,
 ["nightmare"] = 0,
 ["hard"] = 0,
@@ -1434,12 +1434,12 @@ PreydatorDB = {
 ["nightmare"] = 0,
 ["hard"] = 0,
 },
-["server-week-1777993200"] = {
+["server-week-1777993201"] = {
 ["normal"] = 0,
 ["nightmare"] = 0,
 ["hard"] = 0,
 },
-["server-week-1786460400"] = {
+["server-week-1781017199"] = {
 ["normal"] = 0,
 ["nightmare"] = 0,
 ["hard"] = 0,
@@ -1541,7 +1541,7 @@ PreydatorDB = {
 ["nightmare"] = 0,
 ["hard"] = 0,
 },
-["server-week-1785855600"] = {
+["server-week-1786460400"] = {
 ["normal"] = 0,
 ["nightmare"] = 0,
 ["hard"] = 0,
@@ -1556,7 +1556,7 @@ PreydatorDB = {
 ["nightmare"] = 0,
 ["hard"] = 0,
 },
-["server-week-1781622000"] = {
+["server-week-1778598001"] = {
 ["normal"] = 0,
 ["nightmare"] = 0,
 ["hard"] = 0,
@@ -1591,17 +1591,17 @@ PreydatorDB = {
 ["nightmare"] = 0,
 ["hard"] = 0,
 },
-["server-week-1781017194"] = {
-["normal"] = 0,
-["nightmare"] = 0,
-["hard"] = 0,
-},
 ["server-week-1785250799"] = {
 ["normal"] = 0,
 ["nightmare"] = 0,
 ["hard"] = 0,
 },
-["server-week-1782226799"] = {
+["server-week-1781017194"] = {
+["normal"] = 0,
+["nightmare"] = 0,
+["hard"] = 0,
+},
+["server-week-1782831599"] = {
 ["normal"] = 0,
 ["nightmare"] = 0,
 ["hard"] = 0,
@@ -1631,7 +1631,7 @@ PreydatorDB = {
 ["nightmare"] = 0,
 ["hard"] = 0,
 },
-["server-week-1776783598"] = {
+["server-week-1777388398"] = {
 ["normal"] = 0,
 ["nightmare"] = 0,
 ["hard"] = 0,
@@ -1656,7 +1656,7 @@ PreydatorDB = {
 ["nightmare"] = 0,
 ["hard"] = 0,
 },
-["server-week-1780412391"] = {
+["server-week-1779807601"] = {
 ["normal"] = 0,
 ["nightmare"] = 0,
 ["hard"] = 0,
@@ -1671,12 +1671,12 @@ PreydatorDB = {
 ["nightmare"] = 0,
 ["hard"] = 0,
 },
-["server-week-1779807601"] = {
+["server-week-1780412391"] = {
 ["normal"] = 0,
 ["nightmare"] = 0,
 ["hard"] = 0,
 },
-["server-week-1777388398"] = {
+["server-week-1776783598"] = {
 ["normal"] = 0,
 ["nightmare"] = 0,
 ["hard"] = 0,
@@ -1691,7 +1691,7 @@ PreydatorDB = {
 ["nightmare"] = 0,
 ["hard"] = 0,
 },
-["server-week-1782831599"] = {
+["server-week-1782226799"] = {
 ["normal"] = 0,
 ["nightmare"] = 0,
 ["hard"] = 0,
@@ -1701,12 +1701,12 @@ PreydatorDB = {
 ["nightmare"] = 0,
 ["hard"] = 0,
 },
-["server-week-1778598001"] = {
+["server-week-1781622000"] = {
 ["normal"] = 0,
 ["nightmare"] = 0,
 ["hard"] = 0,
 },
-["server-week-1786460400"] = {
+["server-week-1785855600"] = {
 ["normal"] = 0,
 ["nightmare"] = 0,
 ["hard"] = 0,
@@ -1943,12 +1943,12 @@ PreydatorDB = {
 ["nightmare"] = 0,
 ["hard"] = 0,
 },
-["server-week-1785855600"] = {
+["server-week-1786460399"] = {
 ["normal"] = 0,
 ["nightmare"] = 0,
 ["hard"] = 0,
 },
-["server-week-1779202800"] = {
+["server-week-1782226801"] = {
 ["normal"] = 0,
 ["nightmare"] = 0,
 ["hard"] = 0,
@@ -1958,7 +1958,7 @@ PreydatorDB = {
 ["nightmare"] = 0,
 ["hard"] = 0,
 },
-["server-week-1776783601"] = {
+["server-week-1779807600"] = {
 ["normal"] = 0,
 ["nightmare"] = 0,
 ["hard"] = 0,
@@ -1983,7 +1983,7 @@ PreydatorDB = {
 ["nightmare"] = 0,
 ["hard"] = 0,
 },
-["server-week-1782831599"] = {
+["server-week-1777388399"] = {
 ["normal"] = 0,
 ["nightmare"] = 0,
 ["hard"] = 0,
@@ -1993,186 +1993,12 @@ PreydatorDB = {
 ["nightmare"] = 0,
 ["hard"] = 0,
 },
-["server-week-1777388397"] = {
-["normal"] = 0,
-["nightmare"] = 0,
-["hard"] = 0,
-},
 ["server-week-1776783598"] = {
 ["normal"] = 0,
 ["nightmare"] = 0,
 ["hard"] = 0,
 },
-["server-week-1777388399"] = {
-["normal"] = 0,
-["nightmare"] = 0,
-["hard"] = 0,
-},
-["server-week-1781622001"] = {
-["normal"] = 0,
-["nightmare"] = 0,
-["hard"] = 0,
-},
-["server-week-1785250800"] = {
-["normal"] = 0,
-["nightmare"] = 0,
-["hard"] = 0,
-},
-["server-week-1779807600"] = {
-["normal"] = 0,
-["nightmare"] = 0,
-["hard"] = 0,
-},
-["server-week-1779202799"] = {
-["normal"] = 0,
-["nightmare"] = 0,
-["hard"] = 0,
-},
-["server-week-1782226801"] = {
-["normal"] = 0,
-["nightmare"] = 0,
-["hard"] = 0,
-},
-["server-week-1786460399"] = {
-["normal"] = 0,
-["nightmare"] = 0,
-["hard"] = 0,
-},
-},
-["Christoff-Turalyon"] = {
-["server-week-1786460400"] = {
-["normal"] = 0,
-["nightmare"] = 0,
-["hard"] = 0,
-},
-["server-week-1784041199"] = {
-["normal"] = 0,
-["nightmare"] = 0,
-["hard"] = 0,
-},
-["server-week-1785250798"] = {
-["normal"] = 0,
-["nightmare"] = 0,
-["hard"] = 0,
-},
-["server-week-1785250800"] = {
-["normal"] = 0,
-["nightmare"] = 0,
-["hard"] = 0,
-},
-["server-week-1785855600"] = {
-["normal"] = 0,
-["nightmare"] = 0,
-["hard"] = 0,
-},
-["server-week-1785250799"] = {
-["normal"] = 0,
-["nightmare"] = 0,
-["hard"] = 0,
-},
-["server-week-1786460399"] = {
-["normal"] = 0,
-["nightmare"] = 0,
-["hard"] = 0,
-},
-["server-week-1785855598"] = {
-["normal"] = 0,
-["nightmare"] = 0,
-["hard"] = 0,
-},
-},
-["Adamn-Turalyon"] = {
-["server-week-1782226801"] = {
-["normal"] = 0,
-["nightmare"] = 0,
-["hard"] = 0,
-},
-["server-week-1780412400"] = {
-["normal"] = 0,
-["nightmare"] = 0,
-["hard"] = 0,
-},
-["server-week-1783436399"] = {
-["normal"] = 0,
-["nightmare"] = 0,
-["hard"] = 0,
-},
-["server-week-1784041200"] = {
-["normal"] = 0,
-["nightmare"] = 0,
-["hard"] = 0,
-},
-["server-week-1782226799"] = {
-["normal"] = 0,
-["nightmare"] = 0,
-["hard"] = 0,
-},
-["server-week-1780412399"] = {
-["normal"] = 0,
-["nightmare"] = 0,
-["hard"] = 0,
-},
-["server-week-1781017199"] = {
-["normal"] = 0,
-["nightmare"] = 0,
-["hard"] = 0,
-},
-["server-week-1781017200"] = {
-["normal"] = 0,
-["nightmare"] = 0,
-["hard"] = 0,
-},
-["server-week-1784041199"] = {
-["normal"] = 0,
-["nightmare"] = 0,
-["hard"] = 0,
-},
-["server-week-1785250798"] = {
-["normal"] = 0,
-["nightmare"] = 0,
-["hard"] = 0,
-},
-["server-week-1785855598"] = {
-["normal"] = 0,
-["nightmare"] = 0,
-["hard"] = 0,
-},
-["server-week-1782226798"] = {
-["normal"] = 0,
-["nightmare"] = 0,
-["hard"] = 0,
-},
-["server-week-1781622000"] = {
-["normal"] = 0,
-["nightmare"] = 0,
-["hard"] = 0,
-},
-["server-week-1786460399"] = {
-["normal"] = 0,
-["nightmare"] = 0,
-["hard"] = 0,
-},
-["server-week-1782226800"] = {
-["normal"] = 0,
-["nightmare"] = 0,
-["hard"] = 0,
-},
-["server-week-1781017194"] = {
-["normal"] = 0,
-["nightmare"] = 0,
-["hard"] = 0,
-},
-["server-week-1785855600"] = {
-["normal"] = 0,
-["nightmare"] = 0,
-["hard"] = 0,
-},
-["server-week-1781622001"] = {
-["normal"] = 0,
-["nightmare"] = 0,
-["hard"] = 0,
-},
-["server-week-1785250800"] = {
+["server-week-1777388397"] = {
 ["normal"] = 0,
 ["nightmare"] = 0,
 ["hard"] = 0,
@@ -2182,17 +2008,32 @@ PreydatorDB = {
 ["nightmare"] = 0,
 ["hard"] = 0,
 },
-["server-week-1785250799"] = {
+["server-week-1781622001"] = {
 ["normal"] = 0,
 ["nightmare"] = 0,
 ["hard"] = 0,
 },
-["server-week-1782831600"] = {
+["server-week-1785250800"] = {
 ["normal"] = 0,
 ["nightmare"] = 0,
 ["hard"] = 0,
 },
-["server-week-1786460400"] = {
+["server-week-1776783601"] = {
+["normal"] = 0,
+["nightmare"] = 0,
+["hard"] = 0,
+},
+["server-week-1779202799"] = {
+["normal"] = 0,
+["nightmare"] = 0,
+["hard"] = 0,
+},
+["server-week-1779202800"] = {
+["normal"] = 0,
+["nightmare"] = 0,
+["hard"] = 0,
+},
+["server-week-1785855600"] = {
 ["normal"] = 0,
 ["nightmare"] = 0,
 ["hard"] = 0,
@@ -2434,12 +2275,12 @@ PreydatorDB = {
 ["nightmare"] = 0,
 ["hard"] = 0,
 },
-["server-week-1782831599"] = {
+["server-week-1786460399"] = {
 ["normal"] = 0,
 ["nightmare"] = 0,
 ["hard"] = 0,
 },
-["server-week-1778598001"] = {
+["server-week-1786460400"] = {
 ["normal"] = 0,
 ["nightmare"] = 0,
 ["hard"] = 0,
@@ -2449,7 +2290,7 @@ PreydatorDB = {
 ["nightmare"] = 0,
 ["hard"] = 0,
 },
-["server-week-1785855600"] = {
+["server-week-1780412391"] = {
 ["normal"] = 0,
 ["nightmare"] = 0,
 ["hard"] = 0,
@@ -2464,9 +2305,9 @@ PreydatorDB = {
 ["nightmare"] = 0,
 ["hard"] = 0,
 },
-["server-week-1776783601"] = {
+["server-week-1777993201"] = {
 ["normal"] = 0,
-["nightmare"] = 0,
+["nightmare"] = 1,
 ["hard"] = 0,
 },
 ["server-week-1775573999"] = {
@@ -2479,7 +2320,7 @@ PreydatorDB = {
 ["nightmare"] = 0,
 ["hard"] = 0,
 },
-["server-week-1779202800"] = {
+["server-week-1779807600"] = {
 ["normal"] = 0,
 ["nightmare"] = 0,
 ["hard"] = 0,
@@ -2494,14 +2335,14 @@ PreydatorDB = {
 ["nightmare"] = 0,
 ["hard"] = 0,
 },
-["server-week-1779807600"] = {
+["server-week-1779202800"] = {
 ["normal"] = 0,
 ["nightmare"] = 0,
 ["hard"] = 0,
 },
-["server-week-1777993201"] = {
+["server-week-1776783601"] = {
 ["normal"] = 0,
-["nightmare"] = 1,
+["nightmare"] = 0,
 ["hard"] = 0,
 },
 ["server-week-1781622001"] = {
@@ -2514,12 +2355,84 @@ PreydatorDB = {
 ["nightmare"] = 0,
 ["hard"] = 0,
 },
-["server-week-1780412391"] = {
+["server-week-1785855600"] = {
 ["normal"] = 0,
 ["nightmare"] = 0,
 ["hard"] = 0,
 },
 ["server-week-1779202799"] = {
+["normal"] = 0,
+["nightmare"] = 0,
+["hard"] = 0,
+},
+["server-week-1778598001"] = {
+["normal"] = 0,
+["nightmare"] = 0,
+["hard"] = 0,
+},
+["server-week-1782831599"] = {
+["normal"] = 0,
+["nightmare"] = 0,
+["hard"] = 0,
+},
+},
+["Adamn-Turalyon"] = {
+["server-week-1782226801"] = {
+["normal"] = 0,
+["nightmare"] = 0,
+["hard"] = 0,
+},
+["server-week-1780412400"] = {
+["normal"] = 0,
+["nightmare"] = 0,
+["hard"] = 0,
+},
+["server-week-1783436399"] = {
+["normal"] = 0,
+["nightmare"] = 0,
+["hard"] = 0,
+},
+["server-week-1784041200"] = {
+["normal"] = 0,
+["nightmare"] = 0,
+["hard"] = 0,
+},
+["server-week-1782226799"] = {
+["normal"] = 0,
+["nightmare"] = 0,
+["hard"] = 0,
+},
+["server-week-1780412399"] = {
+["normal"] = 0,
+["nightmare"] = 0,
+["hard"] = 0,
+},
+["server-week-1781017199"] = {
+["normal"] = 0,
+["nightmare"] = 0,
+["hard"] = 0,
+},
+["server-week-1781017200"] = {
+["normal"] = 0,
+["nightmare"] = 0,
+["hard"] = 0,
+},
+["server-week-1784041199"] = {
+["normal"] = 0,
+["nightmare"] = 0,
+["hard"] = 0,
+},
+["server-week-1785250798"] = {
+["normal"] = 0,
+["nightmare"] = 0,
+["hard"] = 0,
+},
+["server-week-1785855598"] = {
+["normal"] = 0,
+["nightmare"] = 0,
+["hard"] = 0,
+},
+["server-week-1782226798"] = {
 ["normal"] = 0,
 ["nightmare"] = 0,
 ["hard"] = 0,
@@ -2534,9 +2447,350 @@ PreydatorDB = {
 ["nightmare"] = 0,
 ["hard"] = 0,
 },
+["server-week-1782831600"] = {
+["normal"] = 0,
+["nightmare"] = 0,
+["hard"] = 0,
+},
+["server-week-1785250799"] = {
+["normal"] = 0,
+["nightmare"] = 0,
+["hard"] = 0,
+},
+["server-week-1782831599"] = {
+["normal"] = 0,
+["nightmare"] = 0,
+["hard"] = 0,
+},
+["server-week-1781622001"] = {
+["normal"] = 0,
+["nightmare"] = 0,
+["hard"] = 0,
+},
+["server-week-1785250800"] = {
+["normal"] = 0,
+["nightmare"] = 0,
+["hard"] = 0,
+},
+["server-week-1785855600"] = {
+["normal"] = 0,
+["nightmare"] = 0,
+["hard"] = 0,
+},
+["server-week-1781017194"] = {
+["normal"] = 0,
+["nightmare"] = 0,
+["hard"] = 0,
+},
+["server-week-1782226800"] = {
+["normal"] = 0,
+["nightmare"] = 0,
+["hard"] = 0,
+},
+["server-week-1781622000"] = {
+["normal"] = 0,
+["nightmare"] = 0,
+["hard"] = 0,
 },
 },
-["weeklyProgressCanonicalized"] = true,
+["Christoff-Turalyon"] = {
+["server-week-1786460400"] = {
+["normal"] = 0,
+["nightmare"] = 0,
+["hard"] = 0,
+},
+["server-week-1784041199"] = {
+["normal"] = 0,
+["nightmare"] = 0,
+["hard"] = 0,
+},
+["server-week-1785250798"] = {
+["normal"] = 0,
+["nightmare"] = 0,
+["hard"] = 0,
+},
+["server-week-1785250800"] = {
+["normal"] = 0,
+["nightmare"] = 0,
+["hard"] = 0,
+},
+["server-week-1785855600"] = {
+["normal"] = 0,
+["nightmare"] = 0,
+["hard"] = 0,
+},
+["server-week-1785855598"] = {
+["normal"] = 0,
+["nightmare"] = 0,
+["hard"] = 0,
+},
+["server-week-1786460399"] = {
+["normal"] = 0,
+["nightmare"] = 0,
+["hard"] = 0,
+},
+["server-week-1785250799"] = {
+["normal"] = 0,
+["nightmare"] = 0,
+["hard"] = 0,
+},
+},
+},
+["preySnapshots"] = {
+["Adamian-Turalyon"] = {
+["activeQuestID"] = 0,
+["zoneName"] = "Silvermoon City",
+["weeklyKey"] = "server-week-1786460399",
+["classFile"] = "EVOKER",
+["stage"] = 1,
+["preyAvailableCounts"] = {
+["normal"] = 4,
+["nightmare"] = 4,
+["capturedAt"] = 421019.464,
+["hard"] = 4,
+},
+["weeklyCompleted"] = {
+["normal"] = 0,
+["nightmare"] = 0,
+["hard"] = 0,
+},
+["preyAvailabilityKnown"] = false,
+["preyAvailabilitySource"] = "derived_reset",
+["level"] = 90,
+["capturedAt"] = 1195321.148,
+["inPreyZone"] = false,
+},
+["Adamancy-Turalyon"] = {
+["activeQuestID"] = 0,
+["zoneName"] = "Voidstorm",
+["weeklyKey"] = "server-week-1786460399",
+["inPreyZone"] = false,
+["capturedAt"] = 192697.888,
+["preyAvailableCounts"] = {
+["normal"] = 4,
+["nightmare"] = 4,
+["capturedAt"] = 421019.464,
+["hard"] = 4,
+},
+["weeklyCompleted"] = {
+["normal"] = 0,
+["nightmare"] = 0,
+["hard"] = 0,
+},
+["preyAvailabilitySource"] = "derived_reset",
+["preyAvailabilityKnown"] = false,
+["level"] = 90,
+["stage"] = 1,
+["classFile"] = "MAGE",
+},
+["Kaydan-Turalyon"] = {
+["activeQuestID"] = 0,
+["zoneName"] = "Silvermoon City",
+["weeklyKey"] = "server-week-1786460399",
+["inPreyZone"] = false,
+["capturedAt"] = 602940.166,
+["preyAvailableCounts"] = {
+["normal"] = 4,
+["nightmare"] = 3,
+["capturedAt"] = 425426.792,
+["hard"] = 4,
+},
+["classFile"] = "DEMONHUNTER",
+["preyAvailabilitySource"] = "derived_default",
+["preyAvailabilityKnown"] = false,
+["level"] = 90,
+["stage"] = 1,
+["weeklyCompleted"] = {
+["normal"] = 0,
+["nightmare"] = 1,
+["hard"] = 0,
+},
+},
+["Jeryn-Bloodscalp"] = {
+["activeQuestID"] = 0,
+["zoneName"] = "",
+["weeklyKey"] = "server-week-1786460399",
+["classFile"] = "PRIEST",
+["stage"] = 1,
+["preyAvailableCounts"] = {
+["normal"] = 0,
+["nightmare"] = 0,
+["capturedAt"] = 421019.464,
+["hard"] = 0,
+},
+["weeklyCompleted"] = {
+["normal"] = 0,
+["nightmare"] = 0,
+["hard"] = 0,
+},
+["preyAvailabilityKnown"] = false,
+["preyAvailabilitySource"] = "derived_reset",
+["level"] = 15,
+["capturedAt"] = 2307.091,
+["inPreyZone"] = false,
+},
+["Dreg-Turalyon"] = {
+["activeQuestID"] = 0,
+["zoneName"] = "",
+["weeklyKey"] = "server-week-1786460399",
+["inPreyZone"] = false,
+["capturedAt"] = 2492242.102,
+["preyAvailableCounts"] = {
+["normal"] = 4,
+["nightmare"] = 4,
+["capturedAt"] = 421019.464,
+["hard"] = 4,
+},
+["weeklyCompleted"] = {
+["normal"] = 0,
+["nightmare"] = 0,
+["hard"] = 0,
+},
+["preyAvailabilitySource"] = "derived_reset",
+["preyAvailabilityKnown"] = false,
+["level"] = 90,
+["stage"] = 1,
+["classFile"] = "SHAMAN",
+},
+["Kayne-Turalyon"] = {
+["activeQuestID"] = 0,
+["zoneName"] = "Silvermoon City",
+["weeklyKey"] = "server-week-1786460399",
+["inPreyZone"] = false,
+["capturedAt"] = 820763.551,
+["preyAvailableCounts"] = {
+["normal"] = 4,
+["nightmare"] = 4,
+["capturedAt"] = 421019.464,
+["hard"] = 4,
+},
+["classFile"] = "DEATHKNIGHT",
+["preyAvailabilitySource"] = "derived_reset",
+["preyAvailabilityKnown"] = false,
+["level"] = 90,
+["stage"] = 1,
+["weeklyCompleted"] = {
+["normal"] = 0,
+["nightmare"] = 0,
+["hard"] = 0,
+},
+},
+["Badam-Turalyon"] = {
+["activeQuestID"] = 0,
+["zoneName"] = "Silvermoon City",
+["weeklyKey"] = "server-week-1786460399",
+["classFile"] = "WARRIOR",
+["stage"] = 1,
+["preyAvailableCounts"] = {
+["normal"] = 4,
+["nightmare"] = 4,
+["capturedAt"] = 421019.464,
+["hard"] = 4,
+},
+["weeklyCompleted"] = {
+["normal"] = 0,
+["nightmare"] = 0,
+["hard"] = 0,
+},
+["preyAvailabilityKnown"] = false,
+["preyAvailabilitySource"] = "derived_reset",
+["level"] = 90,
+["capturedAt"] = 2491432.682,
+["inPreyZone"] = false,
+},
+["Abel-Turalyon"] = {
+["activeQuestID"] = 0,
+["zoneName"] = "Silvermoon City",
+["weeklyKey"] = "server-week-1786460399",
+["inPreyZone"] = false,
+["capturedAt"] = 237242.153,
+["preyAvailableCounts"] = {
+["normal"] = 4,
+["nightmare"] = 0,
+["capturedAt"] = 421019.464,
+["hard"] = 0,
+},
+["classFile"] = "PRIEST",
+["preyAvailabilitySource"] = "derived_reset",
+["preyAvailabilityKnown"] = false,
+["level"] = 80,
+["stage"] = 1,
+["weeklyCompleted"] = {
+["normal"] = 0,
+["nightmare"] = 0,
+["hard"] = 0,
+},
+},
+["Amdam-Turalyon"] = {
+["activeQuestID"] = 0,
+["zoneName"] = "Silvermoon City",
+["weeklyKey"] = "server-week-1786460399",
+["inPreyZone"] = false,
+["capturedAt"] = 676.395,
+["preyAvailableCounts"] = {
+["normal"] = 4,
+["nightmare"] = 4,
+["capturedAt"] = 421019.464,
+["hard"] = 4,
+},
+["classFile"] = "PALADIN",
+["preyAvailabilitySource"] = "derived_reset",
+["preyAvailabilityKnown"] = false,
+["level"] = 90,
+["stage"] = 1,
+["weeklyCompleted"] = {
+["normal"] = 0,
+["nightmare"] = 0,
+["hard"] = 0,
+},
+},
+["Adamn-Turalyon"] = {
+["activeQuestID"] = 0,
+["zoneName"] = "The Underbog",
+["weeklyKey"] = "server-week-1786460399",
+["weeklyCompleted"] = {
+["normal"] = 0,
+["nightmare"] = 0,
+["hard"] = 0,
+},
+["stage"] = 1,
+["preyAvailableCounts"] = {
+["normal"] = 4,
+["nightmare"] = 0,
+["capturedAt"] = 421019.464,
+["hard"] = 0,
+},
+["classFile"] = "ROGUE",
+["preyAvailabilityKnown"] = false,
+["preyAvailabilitySource"] = "derived_reset",
+["level"] = 82,
+["capturedAt"] = 1283804.924,
+["inPreyZone"] = false,
+},
+["Christoff-Turalyon"] = {
+["activeQuestID"] = 0,
+["zoneName"] = "Silvermoon City",
+["weeklyKey"] = "server-week-1786460399",
+["inPreyZone"] = false,
+["capturedAt"] = 980081.277,
+["preyAvailableCounts"] = {
+["normal"] = 4,
+["nightmare"] = 4,
+["capturedAt"] = 421019.464,
+["hard"] = 4,
+},
+["weeklyCompleted"] = {
+["normal"] = 0,
+["nightmare"] = 0,
+["hard"] = 0,
+},
+["preyAvailabilitySource"] = "derived_reset",
+["preyAvailabilityKnown"] = false,
+["level"] = 90,
+["stage"] = 1,
+["classFile"] = "DRUID",
+},
+},
 ["snapshots"] = {
 ["Adamian-Turalyon"] = {
 [3266] = {
@@ -2549,8 +2803,8 @@ PreydatorDB = {
 ["classFile"] = "EVOKER",
 ["lastSeen"] = 1195321.148,
 },
-[3259] = {
-["quantity"] = 210,
+[3352] = {
+["quantity"] = 0,
 ["classFile"] = "EVOKER",
 ["lastSeen"] = 1195321.148,
 },
@@ -2564,7 +2818,7 @@ PreydatorDB = {
 ["classFile"] = "EVOKER",
 ["lastSeen"] = 1195321.148,
 },
-[3385] = {
+[3261] = {
 ["quantity"] = 0,
 ["classFile"] = "EVOKER",
 ["lastSeen"] = 1195321.148,
@@ -2574,8 +2828,8 @@ PreydatorDB = {
 ["classFile"] = "EVOKER",
 ["lastSeen"] = 1195321.148,
 },
-[3263] = {
-["quantity"] = 0,
+[3356] = {
+["quantity"] = 50,
 ["classFile"] = "EVOKER",
 ["lastSeen"] = 1195321.148,
 },
@@ -2594,18 +2848,18 @@ PreydatorDB = {
 ["classFile"] = "EVOKER",
 ["lastSeen"] = 1195321.148,
 },
-[3383] = {
-["quantity"] = 21,
+[3259] = {
+["quantity"] = 210,
 ["classFile"] = "EVOKER",
 ["lastSeen"] = 1195321.148,
 },
-[3261] = {
+[3385] = {
 ["quantity"] = 0,
 ["classFile"] = "EVOKER",
 ["lastSeen"] = 1195321.148,
 },
-[3356] = {
-["quantity"] = 50,
+[3263] = {
+["quantity"] = 0,
 ["classFile"] = "EVOKER",
 ["lastSeen"] = 1195321.148,
 },
@@ -2624,33 +2878,13 @@ PreydatorDB = {
 ["classFile"] = "EVOKER",
 ["lastSeen"] = 1195321.148,
 },
-[3378] = {
-["quantity"] = 3,
-["classFile"] = "EVOKER",
-["lastSeen"] = 1195321.148,
-},
 [3347] = {
 ["quantity"] = 16,
 ["classFile"] = "EVOKER",
 ["lastSeen"] = 1195321.148,
 },
-[3345] = {
-["quantity"] = 5,
-["classFile"] = "EVOKER",
-["lastSeen"] = 1195321.148,
-},
-[3341] = {
-["quantity"] = 0,
-["classFile"] = "EVOKER",
-["lastSeen"] = 1195321.148,
-},
-[3310] = {
-["quantity"] = 1,
-["classFile"] = "EVOKER",
-["lastSeen"] = 1195321.148,
-},
-[3343] = {
-["quantity"] = 0,
+[3316] = {
+["quantity"] = 2492,
 ["classFile"] = "EVOKER",
 ["lastSeen"] = 1195321.148,
 },
@@ -2659,8 +2893,28 @@ PreydatorDB = {
 ["classFile"] = "EVOKER",
 ["lastSeen"] = 1195321.148,
 },
-[3316] = {
-["quantity"] = 2492,
+[3310] = {
+["quantity"] = 1,
+["classFile"] = "EVOKER",
+["lastSeen"] = 1195321.148,
+},
+[3341] = {
+["quantity"] = 0,
+["classFile"] = "EVOKER",
+["lastSeen"] = 1195321.148,
+},
+[3343] = {
+["quantity"] = 0,
+["classFile"] = "EVOKER",
+["lastSeen"] = 1195321.148,
+},
+[3345] = {
+["quantity"] = 5,
+["classFile"] = "EVOKER",
+["lastSeen"] = 1195321.148,
+},
+[3378] = {
+["quantity"] = 3,
 ["classFile"] = "EVOKER",
 ["lastSeen"] = 1195321.148,
 },
@@ -2689,8 +2943,8 @@ PreydatorDB = {
 ["classFile"] = "EVOKER",
 ["lastSeen"] = 1195321.148,
 },
-[3352] = {
-["quantity"] = 0,
+[3383] = {
+["quantity"] = 21,
 ["classFile"] = "EVOKER",
 ["lastSeen"] = 1195321.148,
 },
@@ -2706,7 +2960,7 @@ PreydatorDB = {
 ["classFile"] = "MAGE",
 ["lastSeen"] = 192683.148,
 },
-[3259] = {
+[3352] = {
 ["quantity"] = 0,
 ["classFile"] = "MAGE",
 ["lastSeen"] = 192683.148,
@@ -2721,8 +2975,8 @@ PreydatorDB = {
 ["classFile"] = "MAGE",
 ["lastSeen"] = 192683.148,
 },
-[3261] = {
-["quantity"] = 0,
+[3385] = {
+["quantity"] = 26,
 ["classFile"] = "MAGE",
 ["lastSeen"] = 192683.148,
 },
@@ -2731,8 +2985,8 @@ PreydatorDB = {
 ["classFile"] = "MAGE",
 ["lastSeen"] = 192683.148,
 },
-[3356] = {
-["quantity"] = 360,
+[3263] = {
+["quantity"] = 0,
 ["classFile"] = "MAGE",
 ["lastSeen"] = 192683.148,
 },
@@ -2751,18 +3005,18 @@ PreydatorDB = {
 ["classFile"] = "MAGE",
 ["lastSeen"] = 192683.148,
 },
-[3383] = {
-["quantity"] = 25,
-["classFile"] = "MAGE",
-["lastSeen"] = 192683.148,
-},
-[3385] = {
-["quantity"] = 26,
-["classFile"] = "MAGE",
-["lastSeen"] = 192683.148,
-},
-[3263] = {
+[3259] = {
 ["quantity"] = 0,
+["classFile"] = "MAGE",
+["lastSeen"] = 192683.148,
+},
+[3261] = {
+["quantity"] = 0,
+["classFile"] = "MAGE",
+["lastSeen"] = 192683.148,
+},
+[3356] = {
+["quantity"] = 360,
 ["classFile"] = "MAGE",
 ["lastSeen"] = 192683.148,
 },
@@ -2781,33 +3035,13 @@ PreydatorDB = {
 ["classFile"] = "MAGE",
 ["lastSeen"] = 192683.148,
 },
-[3378] = {
-["quantity"] = 8,
-["classFile"] = "MAGE",
-["lastSeen"] = 192683.148,
-},
 [3347] = {
 ["quantity"] = 76,
 ["classFile"] = "MAGE",
 ["lastSeen"] = 192683.148,
 },
-[3376] = {
-["quantity"] = 8,
-["classFile"] = "MAGE",
-["lastSeen"] = 192683.148,
-},
-[3310] = {
-["quantity"] = 246,
-["classFile"] = "MAGE",
-["lastSeen"] = 192683.148,
-},
-[3341] = {
-["quantity"] = 0,
-["classFile"] = "MAGE",
-["lastSeen"] = 192683.148,
-},
-[3343] = {
-["quantity"] = 20,
+[3316] = {
+["quantity"] = 25228,
 ["classFile"] = "MAGE",
 ["lastSeen"] = 192683.148,
 },
@@ -2816,8 +3050,28 @@ PreydatorDB = {
 ["classFile"] = "MAGE",
 ["lastSeen"] = 192683.148,
 },
-[3316] = {
-["quantity"] = 25228,
+[3341] = {
+["quantity"] = 0,
+["classFile"] = "MAGE",
+["lastSeen"] = 192683.148,
+},
+[3310] = {
+["quantity"] = 246,
+["classFile"] = "MAGE",
+["lastSeen"] = 192683.148,
+},
+[3343] = {
+["quantity"] = 20,
+["classFile"] = "MAGE",
+["lastSeen"] = 192683.148,
+},
+[3376] = {
+["quantity"] = 8,
+["classFile"] = "MAGE",
+["lastSeen"] = 192683.148,
+},
+[3378] = {
+["quantity"] = 8,
 ["classFile"] = "MAGE",
 ["lastSeen"] = 192683.148,
 },
@@ -2846,8 +3100,8 @@ PreydatorDB = {
 ["classFile"] = "MAGE",
 ["lastSeen"] = 192683.148,
 },
-[3352] = {
-["quantity"] = 0,
+[3383] = {
+["quantity"] = 25,
 ["classFile"] = "MAGE",
 ["lastSeen"] = 192683.148,
 },
@@ -2863,8 +3117,8 @@ PreydatorDB = {
 ["classFile"] = "DEMONHUNTER",
 ["lastSeen"] = 602940.166,
 },
-[3352] = {
-["quantity"] = 0,
+[3383] = {
+["quantity"] = 31,
 ["classFile"] = "DEMONHUNTER",
 ["lastSeen"] = 602940.166,
 },
@@ -2878,7 +3132,7 @@ PreydatorDB = {
 ["classFile"] = "DEMONHUNTER",
 ["lastSeen"] = 602940.166,
 },
-[3261] = {
+[3385] = {
 ["quantity"] = 0,
 ["classFile"] = "DEMONHUNTER",
 ["lastSeen"] = 602940.166,
@@ -2888,8 +3142,8 @@ PreydatorDB = {
 ["classFile"] = "DEMONHUNTER",
 ["lastSeen"] = 602940.166,
 },
-[3356] = {
-["quantity"] = 135,
+[3263] = {
+["quantity"] = 0,
 ["classFile"] = "DEMONHUNTER",
 ["lastSeen"] = 602940.166,
 },
@@ -2908,18 +3162,18 @@ PreydatorDB = {
 ["classFile"] = "DEMONHUNTER",
 ["lastSeen"] = 602940.166,
 },
-[3259] = {
+[3352] = {
 ["quantity"] = 0,
 ["classFile"] = "DEMONHUNTER",
 ["lastSeen"] = 602940.166,
 },
-[3385] = {
+[3261] = {
 ["quantity"] = 0,
 ["classFile"] = "DEMONHUNTER",
 ["lastSeen"] = 602940.166,
 },
-[3263] = {
-["quantity"] = 0,
+[3356] = {
+["quantity"] = 135,
 ["classFile"] = "DEMONHUNTER",
 ["lastSeen"] = 602940.166,
 },
@@ -2938,33 +3192,13 @@ PreydatorDB = {
 ["classFile"] = "DEMONHUNTER",
 ["lastSeen"] = 602940.166,
 },
-[3347] = {
-["quantity"] = 15,
-["classFile"] = "DEMONHUNTER",
-["lastSeen"] = 602940.166,
-},
 [3316] = {
 ["quantity"] = 4122,
 ["classFile"] = "DEMONHUNTER",
 ["lastSeen"] = 602940.166,
 },
-[3376] = {
-["quantity"] = 0,
-["classFile"] = "DEMONHUNTER",
-["lastSeen"] = 602940.166,
-},
-[3310] = {
-["quantity"] = 131,
-["classFile"] = "DEMONHUNTER",
-["lastSeen"] = 602940.166,
-},
-[3341] = {
-["quantity"] = 20,
-["classFile"] = "DEMONHUNTER",
-["lastSeen"] = 602940.166,
-},
-[3343] = {
-["quantity"] = 5,
+[3378] = {
+["quantity"] = 4,
 ["classFile"] = "DEMONHUNTER",
 ["lastSeen"] = 602940.166,
 },
@@ -2973,8 +3207,28 @@ PreydatorDB = {
 ["classFile"] = "DEMONHUNTER",
 ["lastSeen"] = 602940.166,
 },
-[3378] = {
-["quantity"] = 4,
+[3341] = {
+["quantity"] = 20,
+["classFile"] = "DEMONHUNTER",
+["lastSeen"] = 602940.166,
+},
+[3310] = {
+["quantity"] = 131,
+["classFile"] = "DEMONHUNTER",
+["lastSeen"] = 602940.166,
+},
+[3343] = {
+["quantity"] = 5,
+["classFile"] = "DEMONHUNTER",
+["lastSeen"] = 602940.166,
+},
+[3376] = {
+["quantity"] = 0,
+["classFile"] = "DEMONHUNTER",
+["lastSeen"] = 602940.166,
+},
+[3347] = {
+["quantity"] = 15,
 ["classFile"] = "DEMONHUNTER",
 ["lastSeen"] = 602940.166,
 },
@@ -3003,8 +3257,8 @@ PreydatorDB = {
 ["classFile"] = "DEMONHUNTER",
 ["lastSeen"] = 602940.166,
 },
-[3383] = {
-["quantity"] = 31,
+[3259] = {
+["quantity"] = 0,
 ["classFile"] = "DEMONHUNTER",
 ["lastSeen"] = 602940.166,
 },
@@ -3020,7 +3274,7 @@ PreydatorDB = {
 ["classFile"] = "PRIEST",
 ["lastSeen"] = 2307.091,
 },
-[3383] = {
+[3259] = {
 ["quantity"] = 0,
 ["classFile"] = "PRIEST",
 ["lastSeen"] = 2307.091,
@@ -3035,7 +3289,7 @@ PreydatorDB = {
 ["classFile"] = "PRIEST",
 ["lastSeen"] = 2307.091,
 },
-[3261] = {
+[3385] = {
 ["quantity"] = 0,
 ["classFile"] = "PRIEST",
 ["lastSeen"] = 2307.091,
@@ -3045,7 +3299,7 @@ PreydatorDB = {
 ["classFile"] = "PRIEST",
 ["lastSeen"] = 2307.091,
 },
-[3356] = {
+[3263] = {
 ["quantity"] = 0,
 ["classFile"] = "PRIEST",
 ["lastSeen"] = 2307.091,
@@ -3065,17 +3319,17 @@ PreydatorDB = {
 ["classFile"] = "PRIEST",
 ["lastSeen"] = 2307.091,
 },
-[3352] = {
+[3383] = {
 ["quantity"] = 0,
 ["classFile"] = "PRIEST",
 ["lastSeen"] = 2307.091,
 },
-[3385] = {
+[3261] = {
 ["quantity"] = 0,
 ["classFile"] = "PRIEST",
 ["lastSeen"] = 2307.091,
 },
-[3263] = {
+[3356] = {
 ["quantity"] = 0,
 ["classFile"] = "PRIEST",
 ["lastSeen"] = 2307.091,
@@ -3095,32 +3349,12 @@ PreydatorDB = {
 ["classFile"] = "PRIEST",
 ["lastSeen"] = 2307.091,
 },
-[3316] = {
-["quantity"] = 0,
-["classFile"] = "PRIEST",
-["lastSeen"] = 2307.091,
-},
 [3378] = {
 ["quantity"] = 0,
 ["classFile"] = "PRIEST",
 ["lastSeen"] = 2307.091,
 },
-[3376] = {
-["quantity"] = 0,
-["classFile"] = "PRIEST",
-["lastSeen"] = 2307.091,
-},
-[3310] = {
-["quantity"] = 0,
-["classFile"] = "PRIEST",
-["lastSeen"] = 2307.091,
-},
-[3341] = {
-["quantity"] = 0,
-["classFile"] = "PRIEST",
-["lastSeen"] = 2307.091,
-},
-[3343] = {
+[3347] = {
 ["quantity"] = 0,
 ["classFile"] = "PRIEST",
 ["lastSeen"] = 2307.091,
@@ -3130,7 +3364,27 @@ PreydatorDB = {
 ["classFile"] = "PRIEST",
 ["lastSeen"] = 2307.091,
 },
-[3347] = {
+[3341] = {
+["quantity"] = 0,
+["classFile"] = "PRIEST",
+["lastSeen"] = 2307.091,
+},
+[3310] = {
+["quantity"] = 0,
+["classFile"] = "PRIEST",
+["lastSeen"] = 2307.091,
+},
+[3343] = {
+["quantity"] = 0,
+["classFile"] = "PRIEST",
+["lastSeen"] = 2307.091,
+},
+[3376] = {
+["quantity"] = 0,
+["classFile"] = "PRIEST",
+["lastSeen"] = 2307.091,
+},
+[3316] = {
 ["quantity"] = 0,
 ["classFile"] = "PRIEST",
 ["lastSeen"] = 2307.091,
@@ -3160,7 +3414,7 @@ PreydatorDB = {
 ["classFile"] = "PRIEST",
 ["lastSeen"] = 2307.091,
 },
-[3259] = {
+[3352] = {
 ["quantity"] = 0,
 ["classFile"] = "PRIEST",
 ["lastSeen"] = 2307.091,
@@ -3177,8 +3431,8 @@ PreydatorDB = {
 ["classFile"] = "SHAMAN",
 ["lastSeen"] = 2492242.102,
 },
-[3352] = {
-["quantity"] = 0,
+[3383] = {
+["quantity"] = 27,
 ["classFile"] = "SHAMAN",
 ["lastSeen"] = 2492242.102,
 },
@@ -3192,7 +3446,7 @@ PreydatorDB = {
 ["classFile"] = "SHAMAN",
 ["lastSeen"] = 2492242.102,
 },
-[3385] = {
+[3261] = {
 ["quantity"] = 0,
 ["classFile"] = "SHAMAN",
 ["lastSeen"] = 2492242.102,
@@ -3202,8 +3456,8 @@ PreydatorDB = {
 ["classFile"] = "SHAMAN",
 ["lastSeen"] = 2492242.102,
 },
-[3263] = {
-["quantity"] = 0,
+[3356] = {
+["quantity"] = 180,
 ["classFile"] = "SHAMAN",
 ["lastSeen"] = 2492242.102,
 },
@@ -3222,18 +3476,18 @@ PreydatorDB = {
 ["classFile"] = "SHAMAN",
 ["lastSeen"] = 2492242.102,
 },
-[3259] = {
+[3352] = {
 ["quantity"] = 0,
 ["classFile"] = "SHAMAN",
 ["lastSeen"] = 2492242.102,
 },
-[3261] = {
+[3385] = {
 ["quantity"] = 0,
 ["classFile"] = "SHAMAN",
 ["lastSeen"] = 2492242.102,
 },
-[3356] = {
-["quantity"] = 180,
+[3263] = {
+["quantity"] = 0,
 ["classFile"] = "SHAMAN",
 ["lastSeen"] = 2492242.102,
 },
@@ -3252,33 +3506,13 @@ PreydatorDB = {
 ["classFile"] = "SHAMAN",
 ["lastSeen"] = 2492242.102,
 },
-[3347] = {
-["quantity"] = 80,
-["classFile"] = "SHAMAN",
-["lastSeen"] = 2492242.102,
-},
 [3316] = {
 ["quantity"] = 6945,
 ["classFile"] = "SHAMAN",
 ["lastSeen"] = 2492242.102,
 },
-[3345] = {
-["quantity"] = 36,
-["classFile"] = "SHAMAN",
-["lastSeen"] = 2492242.102,
-},
-[3341] = {
-["quantity"] = 40,
-["classFile"] = "SHAMAN",
-["lastSeen"] = 2492242.102,
-},
-[3310] = {
-["quantity"] = 0,
-["classFile"] = "SHAMAN",
-["lastSeen"] = 2492242.102,
-},
-[3343] = {
-["quantity"] = 1,
+[3378] = {
+["quantity"] = 3,
 ["classFile"] = "SHAMAN",
 ["lastSeen"] = 2492242.102,
 },
@@ -3287,8 +3521,28 @@ PreydatorDB = {
 ["classFile"] = "SHAMAN",
 ["lastSeen"] = 2492242.102,
 },
-[3378] = {
-["quantity"] = 3,
+[3310] = {
+["quantity"] = 0,
+["classFile"] = "SHAMAN",
+["lastSeen"] = 2492242.102,
+},
+[3341] = {
+["quantity"] = 40,
+["classFile"] = "SHAMAN",
+["lastSeen"] = 2492242.102,
+},
+[3343] = {
+["quantity"] = 1,
+["classFile"] = "SHAMAN",
+["lastSeen"] = 2492242.102,
+},
+[3345] = {
+["quantity"] = 36,
+["classFile"] = "SHAMAN",
+["lastSeen"] = 2492242.102,
+},
+[3347] = {
+["quantity"] = 80,
 ["classFile"] = "SHAMAN",
 ["lastSeen"] = 2492242.102,
 },
@@ -3317,8 +3571,8 @@ PreydatorDB = {
 ["classFile"] = "SHAMAN",
 ["lastSeen"] = 2492242.102,
 },
-[3383] = {
-["quantity"] = 27,
+[3259] = {
+["quantity"] = 0,
 ["classFile"] = "SHAMAN",
 ["lastSeen"] = 2492242.102,
 },
@@ -3334,8 +3588,8 @@ PreydatorDB = {
 ["classFile"] = "DEATHKNIGHT",
 ["lastSeen"] = 820763.551,
 },
-[3352] = {
-["quantity"] = 0,
+[3383] = {
+["quantity"] = 34,
 ["classFile"] = "DEATHKNIGHT",
 ["lastSeen"] = 820763.551,
 },
@@ -3349,7 +3603,7 @@ PreydatorDB = {
 ["classFile"] = "DEATHKNIGHT",
 ["lastSeen"] = 820763.551,
 },
-[3385] = {
+[3261] = {
 ["quantity"] = 0,
 ["classFile"] = "DEATHKNIGHT",
 ["lastSeen"] = 820763.551,
@@ -3359,8 +3613,8 @@ PreydatorDB = {
 ["classFile"] = "DEATHKNIGHT",
 ["lastSeen"] = 820763.551,
 },
-[3263] = {
-["quantity"] = 0,
+[3356] = {
+["quantity"] = 405,
 ["classFile"] = "DEATHKNIGHT",
 ["lastSeen"] = 820763.551,
 },
@@ -3379,18 +3633,18 @@ PreydatorDB = {
 ["classFile"] = "DEATHKNIGHT",
 ["lastSeen"] = 820763.551,
 },
-[3259] = {
+[3352] = {
 ["quantity"] = 0,
 ["classFile"] = "DEATHKNIGHT",
 ["lastSeen"] = 820763.551,
 },
-[3261] = {
+[3385] = {
 ["quantity"] = 0,
 ["classFile"] = "DEATHKNIGHT",
 ["lastSeen"] = 820763.551,
 },
-[3356] = {
-["quantity"] = 405,
+[3263] = {
+["quantity"] = 0,
 ["classFile"] = "DEATHKNIGHT",
 ["lastSeen"] = 820763.551,
 },
@@ -3409,33 +3663,13 @@ PreydatorDB = {
 ["classFile"] = "DEATHKNIGHT",
 ["lastSeen"] = 820763.551,
 },
-[3347] = {
-["quantity"] = 39,
-["classFile"] = "DEATHKNIGHT",
-["lastSeen"] = 820763.551,
-},
 [3316] = {
 ["quantity"] = 13634,
 ["classFile"] = "DEATHKNIGHT",
 ["lastSeen"] = 820763.551,
 },
-[3345] = {
-["quantity"] = 30,
-["classFile"] = "DEATHKNIGHT",
-["lastSeen"] = 820763.551,
-},
-[3341] = {
-["quantity"] = 20,
-["classFile"] = "DEATHKNIGHT",
-["lastSeen"] = 820763.551,
-},
-[3310] = {
-["quantity"] = 90,
-["classFile"] = "DEATHKNIGHT",
-["lastSeen"] = 820763.551,
-},
-[3343] = {
-["quantity"] = 2,
+[3378] = {
+["quantity"] = 6,
 ["classFile"] = "DEATHKNIGHT",
 ["lastSeen"] = 820763.551,
 },
@@ -3444,8 +3678,28 @@ PreydatorDB = {
 ["classFile"] = "DEATHKNIGHT",
 ["lastSeen"] = 820763.551,
 },
-[3378] = {
-["quantity"] = 6,
+[3310] = {
+["quantity"] = 90,
+["classFile"] = "DEATHKNIGHT",
+["lastSeen"] = 820763.551,
+},
+[3341] = {
+["quantity"] = 20,
+["classFile"] = "DEATHKNIGHT",
+["lastSeen"] = 820763.551,
+},
+[3343] = {
+["quantity"] = 2,
+["classFile"] = "DEATHKNIGHT",
+["lastSeen"] = 820763.551,
+},
+[3345] = {
+["quantity"] = 30,
+["classFile"] = "DEATHKNIGHT",
+["lastSeen"] = 820763.551,
+},
+[3347] = {
+["quantity"] = 39,
 ["classFile"] = "DEATHKNIGHT",
 ["lastSeen"] = 820763.551,
 },
@@ -3474,8 +3728,8 @@ PreydatorDB = {
 ["classFile"] = "DEATHKNIGHT",
 ["lastSeen"] = 820763.551,
 },
-[3383] = {
-["quantity"] = 34,
+[3259] = {
+["quantity"] = 0,
 ["classFile"] = "DEATHKNIGHT",
 ["lastSeen"] = 820763.551,
 },
@@ -3491,7 +3745,7 @@ PreydatorDB = {
 ["classFile"] = "WARRIOR",
 ["lastSeen"] = 2491432.682,
 },
-[3259] = {
+[3352] = {
 ["quantity"] = 0,
 ["classFile"] = "WARRIOR",
 ["lastSeen"] = 2491432.682,
@@ -3506,7 +3760,7 @@ PreydatorDB = {
 ["classFile"] = "WARRIOR",
 ["lastSeen"] = 2491432.682,
 },
-[3261] = {
+[3385] = {
 ["quantity"] = 0,
 ["classFile"] = "WARRIOR",
 ["lastSeen"] = 2491432.682,
@@ -3516,7 +3770,7 @@ PreydatorDB = {
 ["classFile"] = "WARRIOR",
 ["lastSeen"] = 2491432.682,
 },
-[3356] = {
+[3263] = {
 ["quantity"] = 0,
 ["classFile"] = "WARRIOR",
 ["lastSeen"] = 2491432.682,
@@ -3536,17 +3790,17 @@ PreydatorDB = {
 ["classFile"] = "WARRIOR",
 ["lastSeen"] = 2491432.682,
 },
-[3383] = {
+[3259] = {
 ["quantity"] = 0,
 ["classFile"] = "WARRIOR",
 ["lastSeen"] = 2491432.682,
 },
-[3385] = {
+[3261] = {
 ["quantity"] = 0,
 ["classFile"] = "WARRIOR",
 ["lastSeen"] = 2491432.682,
 },
-[3263] = {
+[3356] = {
 ["quantity"] = 0,
 ["classFile"] = "WARRIOR",
 ["lastSeen"] = 2491432.682,
@@ -3566,12 +3820,32 @@ PreydatorDB = {
 ["classFile"] = "WARRIOR",
 ["lastSeen"] = 2491432.682,
 },
-[3378] = {
-["quantity"] = 8,
+[3347] = {
+["quantity"] = 0,
 ["classFile"] = "WARRIOR",
 ["lastSeen"] = 2491432.682,
 },
-[3347] = {
+[3316] = {
+["quantity"] = 660,
+["classFile"] = "WARRIOR",
+["lastSeen"] = 2491432.682,
+},
+[3345] = {
+["quantity"] = 0,
+["classFile"] = "WARRIOR",
+["lastSeen"] = 2491432.682,
+},
+[3341] = {
+["quantity"] = 0,
+["classFile"] = "WARRIOR",
+["lastSeen"] = 2491432.682,
+},
+[3310] = {
+["quantity"] = 124,
+["classFile"] = "WARRIOR",
+["lastSeen"] = 2491432.682,
+},
+[3343] = {
 ["quantity"] = 0,
 ["classFile"] = "WARRIOR",
 ["lastSeen"] = 2491432.682,
@@ -3581,28 +3855,8 @@ PreydatorDB = {
 ["classFile"] = "WARRIOR",
 ["lastSeen"] = 2491432.682,
 },
-[3310] = {
-["quantity"] = 124,
-["classFile"] = "WARRIOR",
-["lastSeen"] = 2491432.682,
-},
-[3341] = {
-["quantity"] = 0,
-["classFile"] = "WARRIOR",
-["lastSeen"] = 2491432.682,
-},
-[3343] = {
-["quantity"] = 0,
-["classFile"] = "WARRIOR",
-["lastSeen"] = 2491432.682,
-},
-[3345] = {
-["quantity"] = 0,
-["classFile"] = "WARRIOR",
-["lastSeen"] = 2491432.682,
-},
-[3316] = {
-["quantity"] = 660,
+[3378] = {
+["quantity"] = 8,
 ["classFile"] = "WARRIOR",
 ["lastSeen"] = 2491432.682,
 },
@@ -3631,7 +3885,7 @@ PreydatorDB = {
 ["classFile"] = "WARRIOR",
 ["lastSeen"] = 2491432.682,
 },
-[3352] = {
+[3383] = {
 ["quantity"] = 0,
 ["classFile"] = "WARRIOR",
 ["lastSeen"] = 2491432.682,
@@ -3648,7 +3902,7 @@ PreydatorDB = {
 ["classFile"] = "PRIEST",
 ["lastSeen"] = 237242.153,
 },
-[3352] = {
+[3383] = {
 ["quantity"] = 0,
 ["classFile"] = "PRIEST",
 ["lastSeen"] = 237242.153,
@@ -3659,6 +3913,41 @@ PreydatorDB = {
 ["lastSeen"] = 237242.153,
 },
 [3400] = {
+["quantity"] = 0,
+["classFile"] = "PRIEST",
+["lastSeen"] = 237242.153,
+},
+[3385] = {
+["quantity"] = 0,
+["classFile"] = "PRIEST",
+["lastSeen"] = 237242.153,
+},
+[3373] = {
+["quantity"] = 0,
+["classFile"] = "PRIEST",
+["lastSeen"] = 237242.153,
+},
+[3263] = {
+["quantity"] = 0,
+["classFile"] = "PRIEST",
+["lastSeen"] = 237242.153,
+},
+[3377] = {
+["quantity"] = 0,
+["classFile"] = "PRIEST",
+["lastSeen"] = 237242.153,
+},
+[3379] = {
+["quantity"] = 0,
+["classFile"] = "PRIEST",
+["lastSeen"] = 237242.153,
+},
+[3257] = {
+["quantity"] = 0,
+["classFile"] = "PRIEST",
+["lastSeen"] = 237242.153,
+},
+[3352] = {
 ["quantity"] = 0,
 ["classFile"] = "PRIEST",
 ["lastSeen"] = 237242.153,
@@ -3668,42 +3957,7 @@ PreydatorDB = {
 ["classFile"] = "PRIEST",
 ["lastSeen"] = 237242.153,
 },
-[3373] = {
-["quantity"] = 0,
-["classFile"] = "PRIEST",
-["lastSeen"] = 237242.153,
-},
 [3356] = {
-["quantity"] = 0,
-["classFile"] = "PRIEST",
-["lastSeen"] = 237242.153,
-},
-[3377] = {
-["quantity"] = 0,
-["classFile"] = "PRIEST",
-["lastSeen"] = 237242.153,
-},
-[3379] = {
-["quantity"] = 0,
-["classFile"] = "PRIEST",
-["lastSeen"] = 237242.153,
-},
-[3257] = {
-["quantity"] = 0,
-["classFile"] = "PRIEST",
-["lastSeen"] = 237242.153,
-},
-[3259] = {
-["quantity"] = 0,
-["classFile"] = "PRIEST",
-["lastSeen"] = 237242.153,
-},
-[3385] = {
-["quantity"] = 0,
-["classFile"] = "PRIEST",
-["lastSeen"] = 237242.153,
-},
-[3263] = {
 ["quantity"] = 0,
 ["classFile"] = "PRIEST",
 ["lastSeen"] = 237242.153,
@@ -3723,37 +3977,7 @@ PreydatorDB = {
 ["classFile"] = "PRIEST",
 ["lastSeen"] = 237242.153,
 },
-[3347] = {
-["quantity"] = 0,
-["classFile"] = "PRIEST",
-["lastSeen"] = 237242.153,
-},
 [3316] = {
-["quantity"] = 0,
-["classFile"] = "PRIEST",
-["lastSeen"] = 237242.153,
-},
-[3376] = {
-["quantity"] = 0,
-["classFile"] = "PRIEST",
-["lastSeen"] = 237242.153,
-},
-[3310] = {
-["quantity"] = 0,
-["classFile"] = "PRIEST",
-["lastSeen"] = 237242.153,
-},
-[3341] = {
-["quantity"] = 0,
-["classFile"] = "PRIEST",
-["lastSeen"] = 237242.153,
-},
-[3343] = {
-["quantity"] = 0,
-["classFile"] = "PRIEST",
-["lastSeen"] = 237242.153,
-},
-[3345] = {
 ["quantity"] = 0,
 ["classFile"] = "PRIEST",
 ["lastSeen"] = 237242.153,
@@ -3763,349 +3987,65 @@ PreydatorDB = {
 ["classFile"] = "PRIEST",
 ["lastSeen"] = 237242.153,
 },
-[3256] = {
+[3345] = {
 ["quantity"] = 0,
 ["classFile"] = "PRIEST",
 ["lastSeen"] = 237242.153,
-},
-[3258] = {
-["quantity"] = 0,
-["classFile"] = "PRIEST",
-["lastSeen"] = 237242.153,
-},
-[3260] = {
-["quantity"] = 0,
-["classFile"] = "PRIEST",
-["lastSeen"] = 237242.153,
-},
-[3262] = {
-["quantity"] = 0,
-["classFile"] = "PRIEST",
-["lastSeen"] = 237242.153,
-},
-[3264] = {
-["quantity"] = 0,
-["classFile"] = "PRIEST",
-["lastSeen"] = 237242.153,
-},
-[3383] = {
-["quantity"] = 0,
-["classFile"] = "PRIEST",
-["lastSeen"] = 237242.153,
-},
-},
-["Christoff-Turalyon"] = {
-[3266] = {
-["quantity"] = 0,
-["classFile"] = "DRUID",
-["lastSeen"] = 980081.277,
-},
-[3392] = {
-["quantity"] = 0,
-["classFile"] = "DRUID",
-["lastSeen"] = 980081.277,
-},
-[3352] = {
-["quantity"] = 0,
-["classFile"] = "DRUID",
-["lastSeen"] = 980081.277,
-},
-[3212] = {
-["quantity"] = 3,
-["classFile"] = "DRUID",
-["lastSeen"] = 980081.277,
-},
-[3400] = {
-["quantity"] = 0,
-["classFile"] = "DRUID",
-["lastSeen"] = 980081.277,
-},
-[3261] = {
-["quantity"] = 0,
-["classFile"] = "DRUID",
-["lastSeen"] = 980081.277,
-},
-[3373] = {
-["quantity"] = 0,
-["classFile"] = "DRUID",
-["lastSeen"] = 980081.277,
-},
-[3356] = {
-["quantity"] = 0,
-["classFile"] = "DRUID",
-["lastSeen"] = 980081.277,
-},
-[3377] = {
-["quantity"] = 0,
-["classFile"] = "DRUID",
-["lastSeen"] = 980081.277,
-},
-[3379] = {
-["quantity"] = 0,
-["classFile"] = "DRUID",
-["lastSeen"] = 980081.277,
-},
-[3257] = {
-["quantity"] = 0,
-["classFile"] = "DRUID",
-["lastSeen"] = 980081.277,
-},
-[3259] = {
-["quantity"] = 0,
-["classFile"] = "DRUID",
-["lastSeen"] = 980081.277,
-},
-[3385] = {
-["quantity"] = 0,
-["classFile"] = "DRUID",
-["lastSeen"] = 980081.277,
-},
-[3263] = {
-["quantity"] = 0,
-["classFile"] = "DRUID",
-["lastSeen"] = 980081.277,
-},
-[3265] = {
-["quantity"] = 0,
-["classFile"] = "DRUID",
-["lastSeen"] = 980081.277,
-},
-[2803] = {
-["quantity"] = 1500,
-["classFile"] = "DRUID",
-["lastSeen"] = 980081.277,
-},
-[3028] = {
-["quantity"] = 0,
-["classFile"] = "DRUID",
-["lastSeen"] = 980081.277,
-},
-[3347] = {
-["quantity"] = 0,
-["classFile"] = "DRUID",
-["lastSeen"] = 980081.277,
-},
-[3316] = {
-["quantity"] = 1289,
-["classFile"] = "DRUID",
-["lastSeen"] = 980081.277,
-},
-[3376] = {
-["quantity"] = 0,
-["classFile"] = "DRUID",
-["lastSeen"] = 980081.277,
-},
-[3310] = {
-["quantity"] = 0,
-["classFile"] = "DRUID",
-["lastSeen"] = 980081.277,
 },
 [3341] = {
 ["quantity"] = 0,
-["classFile"] = "DRUID",
-["lastSeen"] = 980081.277,
-},
-[3343] = {
-["quantity"] = 0,
-["classFile"] = "DRUID",
-["lastSeen"] = 980081.277,
-},
-[3345] = {
-["quantity"] = 0,
-["classFile"] = "DRUID",
-["lastSeen"] = 980081.277,
-},
-[3378] = {
-["quantity"] = 8,
-["classFile"] = "DRUID",
-["lastSeen"] = 980081.277,
-},
-[3256] = {
-["quantity"] = 40,
-["classFile"] = "DRUID",
-["lastSeen"] = 980081.277,
-},
-[3258] = {
-["quantity"] = 0,
-["classFile"] = "DRUID",
-["lastSeen"] = 980081.277,
-},
-[3260] = {
-["quantity"] = 0,
-["classFile"] = "DRUID",
-["lastSeen"] = 980081.277,
-},
-[3262] = {
-["quantity"] = 0,
-["classFile"] = "DRUID",
-["lastSeen"] = 980081.277,
-},
-[3264] = {
-["quantity"] = 0,
-["classFile"] = "DRUID",
-["lastSeen"] = 980081.277,
-},
-[3383] = {
-["quantity"] = 0,
-["classFile"] = "DRUID",
-["lastSeen"] = 980081.277,
-},
-},
-["Adamn-Turalyon"] = {
-[3266] = {
-["quantity"] = 0,
-["classFile"] = "ROGUE",
-["lastSeen"] = 1283786.962,
-},
-[3392] = {
-["quantity"] = 0,
-["classFile"] = "ROGUE",
-["lastSeen"] = 1283786.962,
-},
-[3383] = {
-["quantity"] = 0,
-["classFile"] = "ROGUE",
-["lastSeen"] = 1283786.962,
-},
-[3212] = {
-["quantity"] = 0,
-["classFile"] = "ROGUE",
-["lastSeen"] = 1283786.962,
-},
-[3400] = {
-["quantity"] = 0,
-["classFile"] = "ROGUE",
-["lastSeen"] = 1283786.962,
-},
-[3261] = {
-["quantity"] = 0,
-["classFile"] = "ROGUE",
-["lastSeen"] = 1283786.962,
-},
-[3373] = {
-["quantity"] = 0,
-["classFile"] = "ROGUE",
-["lastSeen"] = 1283786.962,
-},
-[3356] = {
-["quantity"] = 0,
-["classFile"] = "ROGUE",
-["lastSeen"] = 1283786.962,
-},
-[3377] = {
-["quantity"] = 0,
-["classFile"] = "ROGUE",
-["lastSeen"] = 1283786.962,
-},
-[3379] = {
-["quantity"] = 0,
-["classFile"] = "ROGUE",
-["lastSeen"] = 1283786.962,
-},
-[3257] = {
-["quantity"] = 0,
-["classFile"] = "ROGUE",
-["lastSeen"] = 1283786.962,
-},
-[3352] = {
-["quantity"] = 0,
-["classFile"] = "ROGUE",
-["lastSeen"] = 1283786.962,
-},
-[3385] = {
-["quantity"] = 0,
-["classFile"] = "ROGUE",
-["lastSeen"] = 1283786.962,
-},
-[3263] = {
-["quantity"] = 0,
-["classFile"] = "ROGUE",
-["lastSeen"] = 1283786.962,
-},
-[3265] = {
-["quantity"] = 0,
-["classFile"] = "ROGUE",
-["lastSeen"] = 1283786.962,
-},
-[2803] = {
-["quantity"] = 0,
-["classFile"] = "ROGUE",
-["lastSeen"] = 1283786.962,
-},
-[3028] = {
-["quantity"] = 0,
-["classFile"] = "ROGUE",
-["lastSeen"] = 1283786.962,
-},
-[3316] = {
-["quantity"] = 0,
-["classFile"] = "ROGUE",
-["lastSeen"] = 1283786.962,
-},
-[3378] = {
-["quantity"] = 8,
-["classFile"] = "ROGUE",
-["lastSeen"] = 1283786.962,
-},
-[3376] = {
-["quantity"] = 0,
-["classFile"] = "ROGUE",
-["lastSeen"] = 1283786.962,
+["classFile"] = "PRIEST",
+["lastSeen"] = 237242.153,
 },
 [3310] = {
 ["quantity"] = 0,
-["classFile"] = "ROGUE",
-["lastSeen"] = 1283786.962,
-},
-[3341] = {
-["quantity"] = 0,
-["classFile"] = "ROGUE",
-["lastSeen"] = 1283786.962,
+["classFile"] = "PRIEST",
+["lastSeen"] = 237242.153,
 },
 [3343] = {
 ["quantity"] = 0,
-["classFile"] = "ROGUE",
-["lastSeen"] = 1283786.962,
+["classFile"] = "PRIEST",
+["lastSeen"] = 237242.153,
 },
-[3345] = {
+[3376] = {
 ["quantity"] = 0,
-["classFile"] = "ROGUE",
-["lastSeen"] = 1283786.962,
+["classFile"] = "PRIEST",
+["lastSeen"] = 237242.153,
 },
 [3347] = {
 ["quantity"] = 0,
-["classFile"] = "ROGUE",
-["lastSeen"] = 1283786.962,
+["classFile"] = "PRIEST",
+["lastSeen"] = 237242.153,
 },
 [3256] = {
 ["quantity"] = 0,
-["classFile"] = "ROGUE",
-["lastSeen"] = 1283786.962,
+["classFile"] = "PRIEST",
+["lastSeen"] = 237242.153,
 },
 [3258] = {
 ["quantity"] = 0,
-["classFile"] = "ROGUE",
-["lastSeen"] = 1283786.962,
+["classFile"] = "PRIEST",
+["lastSeen"] = 237242.153,
 },
 [3260] = {
 ["quantity"] = 0,
-["classFile"] = "ROGUE",
-["lastSeen"] = 1283786.962,
+["classFile"] = "PRIEST",
+["lastSeen"] = 237242.153,
 },
 [3262] = {
 ["quantity"] = 0,
-["classFile"] = "ROGUE",
-["lastSeen"] = 1283786.962,
+["classFile"] = "PRIEST",
+["lastSeen"] = 237242.153,
 },
 [3264] = {
 ["quantity"] = 0,
-["classFile"] = "ROGUE",
-["lastSeen"] = 1283786.962,
+["classFile"] = "PRIEST",
+["lastSeen"] = 237242.153,
 },
 [3259] = {
 ["quantity"] = 0,
-["classFile"] = "ROGUE",
-["lastSeen"] = 1283786.962,
+["classFile"] = "PRIEST",
+["lastSeen"] = 237242.153,
 },
 },
 ["Amdam-Turalyon"] = {
@@ -4119,7 +4059,7 @@ PreydatorDB = {
 ["classFile"] = "PALADIN",
 ["lastSeen"] = 676.395,
 },
-[3259] = {
+[3352] = {
 ["quantity"] = 0,
 ["classFile"] = "PALADIN",
 ["lastSeen"] = 676.395,
@@ -4134,7 +4074,7 @@ PreydatorDB = {
 ["classFile"] = "PALADIN",
 ["lastSeen"] = 676.395,
 },
-[3385] = {
+[3261] = {
 ["quantity"] = 0,
 ["classFile"] = "PALADIN",
 ["lastSeen"] = 676.395,
@@ -4144,8 +4084,8 @@ PreydatorDB = {
 ["classFile"] = "PALADIN",
 ["lastSeen"] = 676.395,
 },
-[3263] = {
-["quantity"] = 0,
+[3356] = {
+["quantity"] = 610,
 ["classFile"] = "PALADIN",
 ["lastSeen"] = 676.395,
 },
@@ -4164,18 +4104,18 @@ PreydatorDB = {
 ["classFile"] = "PALADIN",
 ["lastSeen"] = 676.395,
 },
-[3383] = {
-["quantity"] = 18,
-["classFile"] = "PALADIN",
-["lastSeen"] = 676.395,
-},
-[3261] = {
+[3259] = {
 ["quantity"] = 0,
 ["classFile"] = "PALADIN",
 ["lastSeen"] = 676.395,
 },
-[3356] = {
-["quantity"] = 610,
+[3385] = {
+["quantity"] = 0,
+["classFile"] = "PALADIN",
+["lastSeen"] = 676.395,
+},
+[3263] = {
+["quantity"] = 0,
 ["classFile"] = "PALADIN",
 ["lastSeen"] = 676.395,
 },
@@ -4194,33 +4134,13 @@ PreydatorDB = {
 ["classFile"] = "PALADIN",
 ["lastSeen"] = 676.395,
 },
-[3378] = {
-["quantity"] = 6,
-["classFile"] = "PALADIN",
-["lastSeen"] = 676.395,
-},
 [3347] = {
 ["quantity"] = 62,
 ["classFile"] = "PALADIN",
 ["lastSeen"] = 676.395,
 },
-[3345] = {
-["quantity"] = 147,
-["classFile"] = "PALADIN",
-["lastSeen"] = 676.395,
-},
-[3341] = {
-["quantity"] = 30,
-["classFile"] = "PALADIN",
-["lastSeen"] = 676.395,
-},
-[3310] = {
-["quantity"] = 132,
-["classFile"] = "PALADIN",
-["lastSeen"] = 676.395,
-},
-[3343] = {
-["quantity"] = 32,
+[3316] = {
+["quantity"] = 29855,
 ["classFile"] = "PALADIN",
 ["lastSeen"] = 676.395,
 },
@@ -4229,8 +4149,28 @@ PreydatorDB = {
 ["classFile"] = "PALADIN",
 ["lastSeen"] = 676.395,
 },
-[3316] = {
-["quantity"] = 29855,
+[3310] = {
+["quantity"] = 132,
+["classFile"] = "PALADIN",
+["lastSeen"] = 676.395,
+},
+[3341] = {
+["quantity"] = 30,
+["classFile"] = "PALADIN",
+["lastSeen"] = 676.395,
+},
+[3343] = {
+["quantity"] = 32,
+["classFile"] = "PALADIN",
+["lastSeen"] = 676.395,
+},
+[3345] = {
+["quantity"] = 147,
+["classFile"] = "PALADIN",
+["lastSeen"] = 676.395,
+},
+[3378] = {
+["quantity"] = 6,
 ["classFile"] = "PALADIN",
 ["lastSeen"] = 676.395,
 },
@@ -4259,315 +4199,470 @@ PreydatorDB = {
 ["classFile"] = "PALADIN",
 ["lastSeen"] = 676.395,
 },
-[3352] = {
-["quantity"] = 0,
+[3383] = {
+["quantity"] = 18,
 ["classFile"] = "PALADIN",
 ["lastSeen"] = 676.395,
+},
+},
+["Adamn-Turalyon"] = {
+[3266] = {
+["quantity"] = 0,
+["classFile"] = "ROGUE",
+["lastSeen"] = 1283786.962,
+},
+[3392] = {
+["quantity"] = 0,
+["classFile"] = "ROGUE",
+["lastSeen"] = 1283786.962,
+},
+[3259] = {
+["quantity"] = 0,
+["classFile"] = "ROGUE",
+["lastSeen"] = 1283786.962,
+},
+[3212] = {
+["quantity"] = 0,
+["classFile"] = "ROGUE",
+["lastSeen"] = 1283786.962,
+},
+[3400] = {
+["quantity"] = 0,
+["classFile"] = "ROGUE",
+["lastSeen"] = 1283786.962,
+},
+[3385] = {
+["quantity"] = 0,
+["classFile"] = "ROGUE",
+["lastSeen"] = 1283786.962,
+},
+[3373] = {
+["quantity"] = 0,
+["classFile"] = "ROGUE",
+["lastSeen"] = 1283786.962,
+},
+[3263] = {
+["quantity"] = 0,
+["classFile"] = "ROGUE",
+["lastSeen"] = 1283786.962,
+},
+[3377] = {
+["quantity"] = 0,
+["classFile"] = "ROGUE",
+["lastSeen"] = 1283786.962,
+},
+[3379] = {
+["quantity"] = 0,
+["classFile"] = "ROGUE",
+["lastSeen"] = 1283786.962,
+},
+[3257] = {
+["quantity"] = 0,
+["classFile"] = "ROGUE",
+["lastSeen"] = 1283786.962,
+},
+[3383] = {
+["quantity"] = 0,
+["classFile"] = "ROGUE",
+["lastSeen"] = 1283786.962,
+},
+[3261] = {
+["quantity"] = 0,
+["classFile"] = "ROGUE",
+["lastSeen"] = 1283786.962,
+},
+[3356] = {
+["quantity"] = 0,
+["classFile"] = "ROGUE",
+["lastSeen"] = 1283786.962,
+},
+[3265] = {
+["quantity"] = 0,
+["classFile"] = "ROGUE",
+["lastSeen"] = 1283786.962,
+},
+[2803] = {
+["quantity"] = 0,
+["classFile"] = "ROGUE",
+["lastSeen"] = 1283786.962,
+},
+[3028] = {
+["quantity"] = 0,
+["classFile"] = "ROGUE",
+["lastSeen"] = 1283786.962,
+},
+[3378] = {
+["quantity"] = 8,
+["classFile"] = "ROGUE",
+["lastSeen"] = 1283786.962,
+},
+[3347] = {
+["quantity"] = 0,
+["classFile"] = "ROGUE",
+["lastSeen"] = 1283786.962,
+},
+[3345] = {
+["quantity"] = 0,
+["classFile"] = "ROGUE",
+["lastSeen"] = 1283786.962,
+},
+[3341] = {
+["quantity"] = 0,
+["classFile"] = "ROGUE",
+["lastSeen"] = 1283786.962,
+},
+[3310] = {
+["quantity"] = 0,
+["classFile"] = "ROGUE",
+["lastSeen"] = 1283786.962,
+},
+[3343] = {
+["quantity"] = 0,
+["classFile"] = "ROGUE",
+["lastSeen"] = 1283786.962,
+},
+[3376] = {
+["quantity"] = 0,
+["classFile"] = "ROGUE",
+["lastSeen"] = 1283786.962,
+},
+[3316] = {
+["quantity"] = 0,
+["classFile"] = "ROGUE",
+["lastSeen"] = 1283786.962,
+},
+[3256] = {
+["quantity"] = 0,
+["classFile"] = "ROGUE",
+["lastSeen"] = 1283786.962,
+},
+[3258] = {
+["quantity"] = 0,
+["classFile"] = "ROGUE",
+["lastSeen"] = 1283786.962,
+},
+[3260] = {
+["quantity"] = 0,
+["classFile"] = "ROGUE",
+["lastSeen"] = 1283786.962,
+},
+[3262] = {
+["quantity"] = 0,
+["classFile"] = "ROGUE",
+["lastSeen"] = 1283786.962,
+},
+[3264] = {
+["quantity"] = 0,
+["classFile"] = "ROGUE",
+["lastSeen"] = 1283786.962,
+},
+[3352] = {
+["quantity"] = 0,
+["classFile"] = "ROGUE",
+["lastSeen"] = 1283786.962,
+},
+},
+["Christoff-Turalyon"] = {
+[3266] = {
+["quantity"] = 0,
+["classFile"] = "DRUID",
+["lastSeen"] = 980081.277,
+},
+[3392] = {
+["quantity"] = 0,
+["classFile"] = "DRUID",
+["lastSeen"] = 980081.277,
+},
+[3383] = {
+["quantity"] = 0,
+["classFile"] = "DRUID",
+["lastSeen"] = 980081.277,
+},
+[3212] = {
+["quantity"] = 3,
+["classFile"] = "DRUID",
+["lastSeen"] = 980081.277,
+},
+[3400] = {
+["quantity"] = 0,
+["classFile"] = "DRUID",
+["lastSeen"] = 980081.277,
+},
+[3385] = {
+["quantity"] = 0,
+["classFile"] = "DRUID",
+["lastSeen"] = 980081.277,
+},
+[3373] = {
+["quantity"] = 0,
+["classFile"] = "DRUID",
+["lastSeen"] = 980081.277,
+},
+[3263] = {
+["quantity"] = 0,
+["classFile"] = "DRUID",
+["lastSeen"] = 980081.277,
+},
+[3377] = {
+["quantity"] = 0,
+["classFile"] = "DRUID",
+["lastSeen"] = 980081.277,
+},
+[3379] = {
+["quantity"] = 0,
+["classFile"] = "DRUID",
+["lastSeen"] = 980081.277,
+},
+[3257] = {
+["quantity"] = 0,
+["classFile"] = "DRUID",
+["lastSeen"] = 980081.277,
+},
+[3352] = {
+["quantity"] = 0,
+["classFile"] = "DRUID",
+["lastSeen"] = 980081.277,
+},
+[3261] = {
+["quantity"] = 0,
+["classFile"] = "DRUID",
+["lastSeen"] = 980081.277,
+},
+[3356] = {
+["quantity"] = 0,
+["classFile"] = "DRUID",
+["lastSeen"] = 980081.277,
+},
+[3265] = {
+["quantity"] = 0,
+["classFile"] = "DRUID",
+["lastSeen"] = 980081.277,
+},
+[2803] = {
+["quantity"] = 1500,
+["classFile"] = "DRUID",
+["lastSeen"] = 980081.277,
+},
+[3028] = {
+["quantity"] = 0,
+["classFile"] = "DRUID",
+["lastSeen"] = 980081.277,
+},
+[3316] = {
+["quantity"] = 1289,
+["classFile"] = "DRUID",
+["lastSeen"] = 980081.277,
+},
+[3378] = {
+["quantity"] = 8,
+["classFile"] = "DRUID",
+["lastSeen"] = 980081.277,
+},
+[3345] = {
+["quantity"] = 0,
+["classFile"] = "DRUID",
+["lastSeen"] = 980081.277,
+},
+[3341] = {
+["quantity"] = 0,
+["classFile"] = "DRUID",
+["lastSeen"] = 980081.277,
+},
+[3310] = {
+["quantity"] = 0,
+["classFile"] = "DRUID",
+["lastSeen"] = 980081.277,
+},
+[3343] = {
+["quantity"] = 0,
+["classFile"] = "DRUID",
+["lastSeen"] = 980081.277,
+},
+[3376] = {
+["quantity"] = 0,
+["classFile"] = "DRUID",
+["lastSeen"] = 980081.277,
+},
+[3347] = {
+["quantity"] = 0,
+["classFile"] = "DRUID",
+["lastSeen"] = 980081.277,
+},
+[3256] = {
+["quantity"] = 40,
+["classFile"] = "DRUID",
+["lastSeen"] = 980081.277,
+},
+[3258] = {
+["quantity"] = 0,
+["classFile"] = "DRUID",
+["lastSeen"] = 980081.277,
+},
+[3260] = {
+["quantity"] = 0,
+["classFile"] = "DRUID",
+["lastSeen"] = 980081.277,
+},
+[3262] = {
+["quantity"] = 0,
+["classFile"] = "DRUID",
+["lastSeen"] = 980081.277,
+},
+[3264] = {
+["quantity"] = 0,
+["classFile"] = "DRUID",
+["lastSeen"] = 980081.277,
+},
+[3259] = {
+["quantity"] = 0,
+["classFile"] = "DRUID",
+["lastSeen"] = 980081.277,
 },
 },
 },
 ["warbandTotal"] = {
 [3266] = 500,
 [3392] = 13006,
-[3352] = 0,
+[3259] = 210,
 [3212] = 83,
 [3400] = 0,
-[3385] = 26,
+[3261] = 225,
 [3373] = 0,
-[3356] = 1605,
+[3263] = 0,
 [3377] = 7200,
 [3379] = 5746,
 [3257] = 1245,
-[3383] = 148,
-[3261] = 225,
-[3263] = 0,
+[3352] = 0,
+[3385] = 26,
+[3356] = 1605,
 [3265] = 0,
 [2803] = 59643,
 [3028] = 53,
-[3347] = 273,
 [3316] = 81881,
-[3376] = 30,
-[3310] = 811,
-[3341] = 90,
-[3343] = 80,
-[3345] = 238,
 [3378] = 60,
+[3345] = 238,
+[3341] = 90,
+[3310] = 811,
+[3343] = 80,
+[3376] = 30,
+[3347] = 273,
 [3256] = 40,
 [3258] = 940,
 [3260] = 0,
 [3262] = 605,
 [3264] = 725,
-[3259] = 210,
+[3383] = 148,
 },
 ["lastWeeklyResetKey"] = "server-week-1786460399",
 ["preyAccountState"] = {
 ["nightmareUnlocked"] = true,
 },
-["preySnapshots"] = {
-["Adamian-Turalyon"] = {
-["activeQuestID"] = 0,
-["zoneName"] = "Silvermoon City",
-["weeklyKey"] = "server-week-1786460399",
-["inPreyZone"] = false,
-["capturedAt"] = 1195321.148,
-["preyAvailableCounts"] = {
-["normal"] = 4,
-["nightmare"] = 4,
-["capturedAt"] = 421019.464,
-["hard"] = 4,
-},
-["weeklyCompleted"] = {
-["normal"] = 0,
-["nightmare"] = 0,
-["hard"] = 0,
-},
-["preyAvailabilitySource"] = "derived_reset",
-["preyAvailabilityKnown"] = false,
-["level"] = 90,
-["stage"] = 1,
-["classFile"] = "EVOKER",
-},
-["Adamancy-Turalyon"] = {
-["activeQuestID"] = 0,
-["zoneName"] = "Voidstorm",
-["weeklyKey"] = "server-week-1786460399",
-["weeklyCompleted"] = {
-["normal"] = 0,
-["nightmare"] = 0,
-["hard"] = 0,
-},
-["stage"] = 1,
-["preyAvailableCounts"] = {
-["normal"] = 4,
-["nightmare"] = 4,
-["capturedAt"] = 421019.464,
-["hard"] = 4,
-},
-["classFile"] = "MAGE",
-["preyAvailabilityKnown"] = false,
-["preyAvailabilitySource"] = "derived_reset",
-["level"] = 90,
-["capturedAt"] = 192697.888,
-["inPreyZone"] = false,
-},
-["Kaydan-Turalyon"] = {
-["activeQuestID"] = 0,
-["zoneName"] = "Silvermoon City",
-["weeklyKey"] = "server-week-1786460399",
-["classFile"] = "DEMONHUNTER",
-["stage"] = 1,
-["preyAvailableCounts"] = {
-["normal"] = 4,
-["nightmare"] = 3,
-["capturedAt"] = 425426.792,
-["hard"] = 4,
-},
-["weeklyCompleted"] = {
-["normal"] = 0,
-["nightmare"] = 1,
-["hard"] = 0,
-},
-["preyAvailabilityKnown"] = false,
-["preyAvailabilitySource"] = "derived_default",
-["level"] = 90,
-["capturedAt"] = 602940.166,
-["inPreyZone"] = false,
-},
-["Jeryn-Bloodscalp"] = {
-["activeQuestID"] = 0,
-["zoneName"] = "",
-["weeklyKey"] = "server-week-1786460399",
-["inPreyZone"] = false,
-["capturedAt"] = 2307.091,
-["preyAvailableCounts"] = {
-["normal"] = 0,
-["nightmare"] = 0,
-["capturedAt"] = 421019.464,
-["hard"] = 0,
-},
-["weeklyCompleted"] = {
-["normal"] = 0,
-["nightmare"] = 0,
-["hard"] = 0,
-},
-["preyAvailabilitySource"] = "derived_reset",
-["preyAvailabilityKnown"] = false,
-["level"] = 15,
-["stage"] = 1,
-["classFile"] = "PRIEST",
-},
-["Dreg-Turalyon"] = {
-["activeQuestID"] = 0,
-["zoneName"] = "",
-["weeklyKey"] = "server-week-1786460399",
-["weeklyCompleted"] = {
-["normal"] = 0,
-["nightmare"] = 0,
-["hard"] = 0,
-},
-["stage"] = 1,
-["preyAvailableCounts"] = {
-["normal"] = 4,
-["nightmare"] = 4,
-["capturedAt"] = 421019.464,
-["hard"] = 4,
-},
-["classFile"] = "SHAMAN",
-["preyAvailabilityKnown"] = false,
-["preyAvailabilitySource"] = "derived_reset",
-["level"] = 90,
-["capturedAt"] = 2492242.102,
-["inPreyZone"] = false,
-},
-["Kayne-Turalyon"] = {
-["activeQuestID"] = 0,
-["zoneName"] = "Silvermoon City",
-["weeklyKey"] = "server-week-1786460399",
-["classFile"] = "DEATHKNIGHT",
-["stage"] = 1,
-["preyAvailableCounts"] = {
-["normal"] = 4,
-["nightmare"] = 4,
-["capturedAt"] = 421019.464,
-["hard"] = 4,
-},
-["weeklyCompleted"] = {
-["normal"] = 0,
-["nightmare"] = 0,
-["hard"] = 0,
-},
-["preyAvailabilityKnown"] = false,
-["preyAvailabilitySource"] = "derived_reset",
-["level"] = 90,
-["capturedAt"] = 820763.551,
-["inPreyZone"] = false,
-},
-["Badam-Turalyon"] = {
-["activeQuestID"] = 0,
-["zoneName"] = "Silvermoon City",
-["weeklyKey"] = "server-week-1786460399",
-["inPreyZone"] = false,
-["capturedAt"] = 2491432.682,
-["preyAvailableCounts"] = {
-["normal"] = 4,
-["nightmare"] = 4,
-["capturedAt"] = 421019.464,
-["hard"] = 4,
-},
-["weeklyCompleted"] = {
-["normal"] = 0,
-["nightmare"] = 0,
-["hard"] = 0,
-},
-["preyAvailabilitySource"] = "derived_reset",
-["preyAvailabilityKnown"] = false,
-["level"] = 90,
-["stage"] = 1,
-["classFile"] = "WARRIOR",
-},
-["Abel-Turalyon"] = {
-["activeQuestID"] = 0,
-["zoneName"] = "Silvermoon City",
-["weeklyKey"] = "server-week-1786460399",
-["classFile"] = "PRIEST",
-["stage"] = 1,
-["preyAvailableCounts"] = {
-["normal"] = 4,
-["nightmare"] = 0,
-["capturedAt"] = 421019.464,
-["hard"] = 0,
-},
-["weeklyCompleted"] = {
-["normal"] = 0,
-["nightmare"] = 0,
-["hard"] = 0,
-},
-["preyAvailabilityKnown"] = false,
-["preyAvailabilitySource"] = "derived_reset",
-["level"] = 80,
-["capturedAt"] = 237242.153,
-["inPreyZone"] = false,
-},
-["Christoff-Turalyon"] = {
-["activeQuestID"] = 0,
-["zoneName"] = "Silvermoon City",
-["weeklyKey"] = "server-week-1786460399",
-["weeklyCompleted"] = {
-["normal"] = 0,
-["nightmare"] = 0,
-["hard"] = 0,
-},
-["stage"] = 1,
-["preyAvailableCounts"] = {
-["normal"] = 4,
-["nightmare"] = 4,
-["capturedAt"] = 421019.464,
-["hard"] = 4,
-},
-["classFile"] = "DRUID",
-["preyAvailabilityKnown"] = false,
-["preyAvailabilitySource"] = "derived_reset",
-["level"] = 90,
-["capturedAt"] = 980081.277,
-["inPreyZone"] = false,
-},
-["Adamn-Turalyon"] = {
-["activeQuestID"] = 0,
-["zoneName"] = "The Underbog",
-["weeklyKey"] = "server-week-1786460399",
-["inPreyZone"] = false,
-["capturedAt"] = 1283804.924,
-["preyAvailableCounts"] = {
-["normal"] = 4,
-["nightmare"] = 0,
-["capturedAt"] = 421019.464,
-["hard"] = 0,
-},
-["classFile"] = "ROGUE",
-["preyAvailabilitySource"] = "derived_reset",
-["preyAvailabilityKnown"] = false,
-["level"] = 82,
-["stage"] = 1,
-["weeklyCompleted"] = {
-["normal"] = 0,
-["nightmare"] = 0,
-["hard"] = 0,
-},
-},
-["Amdam-Turalyon"] = {
-["activeQuestID"] = 0,
-["zoneName"] = "Silvermoon City",
-["weeklyKey"] = "server-week-1786460399",
-["classFile"] = "PALADIN",
-["stage"] = 1,
-["preyAvailableCounts"] = {
-["normal"] = 4,
-["nightmare"] = 4,
-["capturedAt"] = 421019.464,
-["hard"] = 4,
-},
-["weeklyCompleted"] = {
-["normal"] = 0,
-["nightmare"] = 0,
-["hard"] = 0,
-},
-["preyAvailabilityKnown"] = false,
-["preyAvailabilitySource"] = "derived_reset",
-["level"] = 90,
-["capturedAt"] = 676.395,
-["inPreyZone"] = false,
-},
-},
+["weeklyProgressCanonicalized"] = true,
 },
 ["huntScanner"] = {
-["availabilityTouchedByScope"] = {
-["Amdam-Turalyon@90"] = true,
-["Adamancy-Turalyon@90"] = true,
-["Kayne-Turalyon@90"] = true,
-["Kaydan-Turalyon@90"] = false,
+["difficultyRewardCache"] = {
 },
 ["lastRewardScope"] = "Amdam-Turalyon@90",
 ["lastRewardDay"] = "2026-09-06",
+["completedAchievements"] = {
+["42330"] = true,
+["16789"] = true,
+["62883"] = true,
+["62238"] = true,
+["62168"] = true,
+["61913"] = true,
+["61679"] = true,
+["62182"] = true,
+["61900"] = true,
+["62138"] = true,
+["61257"] = true,
+["62180"] = true,
+["61491"] = true,
+["62173"] = true,
+["62175"] = true,
+["62262"] = true,
+["62412"] = true,
+["61391"] = true,
+["61729"] = true,
+["42769"] = true,
+["61863"] = true,
+["61809"] = true,
+["62233"] = true,
+["62158"] = true,
+["61268"] = true,
+["62143"] = true,
+["61386"] = true,
+["61387"] = true,
+["62157"] = true,
+["62174"] = true,
+["62177"] = true,
+["61613"] = true,
+["63457"] = true,
+["62179"] = true,
+["63415"] = true,
+["63416"] = true,
+["63452"] = true,
+["42770"] = true,
+["61922"] = true,
+["61392"] = true,
+["61366"] = true,
+["61606"] = true,
+["62181"] = true,
+["62374"] = true,
+["61678"] = true,
+["62167"] = true,
+["62871"] = true,
+["62232"] = true,
+["63164"] = true,
+["62184"] = true,
+["9425"] = true,
+["61267"] = true,
+["61271"] = true,
+["62183"] = true,
+["42768"] = true,
+["61272"] = true,
+["62155"] = true,
+["61388"] = true,
+["62169"] = true,
+["61254"] = true,
+["61635"] = true,
+["61389"] = true,
+["61637"] = true,
+["62161"] = true,
+["61488"] = true,
+["63451"] = true,
+["62176"] = true,
+["62178"] = true,
+["62156"] = true,
+["62137"] = true,
+["62163"] = true,
+["42117"] = true,
+["18864"] = true,
+["62240"] = true,
+["62606"] = true,
+["61519"] = true,
+["62139"] = true,
+["61858"] = true,
+["62165"] = true,
+["63640"] = true,
+["62410"] = true,
+["61487"] = true,
+["61270"] = true,
+["16643"] = true,
+["42767"] = true,
+["61262"] = true,
+["61636"] = true,
+["62142"] = true,
+["62164"] = true,
+["62154"] = true,
+["63453"] = true,
+},
+["availabilityTouchedByScope"] = {
+["Amdam-Turalyon@90"] = true,
+["Adamancy-Turalyon@90"] = true,
+["Kaydan-Turalyon@90"] = false,
+["Kayne-Turalyon@90"] = true,
+},
 ["questDifficultyByID"] = {
 ["91249"] = "hard",
 ["91247"] = "hard",
@@ -4611,41 +4706,43 @@ PreydatorDB = {
 ["91227"] = "nightmare",
 ["91267"] = "nightmare",
 ["91260"] = "nightmare",
-["91252"] = "hard",
+["91225"] = "nightmare",
 ["91124"] = "normal",
-["91109"] = "normal",
+["91114"] = "normal",
 ["91120"] = "normal",
 ["91121"] = "normal",
 ["91118"] = "normal",
 ["91233"] = "nightmare",
-["91112"] = "normal",
+["91218"] = "hard",
 ["91229"] = "nightmare",
-["91239"] = "nightmare",
-["91250"] = "hard",
 ["91231"] = "nightmare",
-["91110"] = "normal",
+["91250"] = "hard",
+["91239"] = "nightmare",
+["91102"] = "normal",
 ["91221"] = "nightmare",
-["91122"] = "normal",
 ["91234"] = "hard",
+["91122"] = "normal",
 ["91238"] = "hard",
+["91248"] = "hard",
 ["91237"] = "nightmare",
-["91244"] = "hard",
 ["91246"] = "hard",
 ["91230"] = "hard",
-["91228"] = "hard",
-["91096"] = "normal",
 ["91098"] = "normal",
+["91096"] = "normal",
+["91228"] = "hard",
 ["91259"] = "nightmare",
 ["91266"] = "nightmare",
-["91248"] = "hard",
+["91244"] = "hard",
 ["91104"] = "normal",
-["91102"] = "normal",
+["91110"] = "normal",
 ["91103"] = "normal",
-["91218"] = "hard",
+["91112"] = "normal",
 ["91099"] = "normal",
 ["91262"] = "nightmare",
-["91114"] = "normal",
-["91225"] = "nightmare",
+["91109"] = "normal",
+["91252"] = "hard",
+},
+["rewardCache"] = {
 },
 ["availabilityCacheByScope"] = {
 ["Amdam-Turalyon@90"] = {
@@ -4660,119 +4757,33 @@ PreydatorDB = {
 ["capturedAt"] = 506469.352,
 ["hard"] = 6,
 },
-["Kayne-Turalyon@90"] = {
-["normal"] = 4,
-["nightmare"] = 2,
-["capturedAt"] = 589297.164,
-["hard"] = 6,
-},
 ["Kaydan-Turalyon@90"] = {
 ["normal"] = 0,
 ["nightmare"] = 0,
 ["capturedAt"] = 0,
 ["hard"] = 0,
 },
+["Kayne-Turalyon@90"] = {
+["normal"] = 4,
+["nightmare"] = 2,
+["capturedAt"] = 589297.164,
+["hard"] = 6,
 },
-["completedAchievements"] = {
-["42330"] = true,
-["16789"] = true,
-["62883"] = true,
-["62238"] = true,
-["62168"] = true,
-["61913"] = true,
-["61679"] = true,
-["62182"] = true,
-["61900"] = true,
-["62138"] = true,
-["61257"] = true,
-["62180"] = true,
-["61491"] = true,
-["62173"] = true,
-["62175"] = true,
-["62262"] = true,
-["62412"] = true,
-["61391"] = true,
-["61729"] = true,
-["42769"] = true,
-["61863"] = true,
-["61809"] = true,
-["62233"] = true,
-["62158"] = true,
-["61268"] = true,
-["62143"] = true,
-["61386"] = true,
-["61387"] = true,
-["62157"] = true,
-["62174"] = true,
-["62177"] = true,
-["61613"] = true,
-["63457"] = true,
-["62179"] = true,
-["63453"] = true,
-["62154"] = true,
-["63452"] = true,
-["62164"] = true,
-["61922"] = true,
-["61392"] = true,
-["61636"] = true,
-["61606"] = true,
-["62181"] = true,
-["62374"] = true,
-["16643"] = true,
-["62167"] = true,
-["61270"] = true,
-["62184"] = true,
-["62410"] = true,
-["62232"] = true,
-["63640"] = true,
-["61267"] = true,
-["62165"] = true,
-["62183"] = true,
-["42768"] = true,
-["61272"] = true,
-["61519"] = true,
-["61388"] = true,
-["62169"] = true,
-["61635"] = true,
-["61254"] = true,
-["61389"] = true,
-["61637"] = true,
-["62161"] = true,
-["61488"] = true,
-["63451"] = true,
-["62176"] = true,
-["62178"] = true,
-["62156"] = true,
-["18864"] = true,
-["42117"] = true,
-["62163"] = true,
-["62137"] = true,
-["62240"] = true,
-["62606"] = true,
-["62155"] = true,
-["62139"] = true,
-["61858"] = true,
-["61271"] = true,
-["9425"] = true,
-["63164"] = true,
-["61487"] = true,
-["62871"] = true,
-["61678"] = true,
-["42767"] = true,
-["61262"] = true,
-["61366"] = true,
-["62142"] = true,
-["42770"] = true,
-["63416"] = true,
-["63415"] = true,
-},
-["rewardCache"] = {
-},
-["difficultyRewardCache"] = {
 },
 },
 ["profiles"] = {
 ["Default"] = {
+["debug"] = {
+["enable_tracing"] = false,
+["pack_ambush_verbose"] = false,
+},
+["theme"] = {
+["use_class_colors"] = true,
+["custom_themes"] = {
+},
+["global_key"] = "brown",
+["enabled"] = false,
+},
 ["general"] = {
 ["lock_bar"] = false,
 ["debug_logging_enabled"] = false,
@@ -4782,9 +4793,56 @@ PreydatorDB = {
 ["only_show_in_prey_zone"] = true,
 ["disable_default_prey_icon"] = false,
 ["splash_seen_version"] = "4.0.0",
-["hunt_enabled"] = true,
-["minimap_hidden"] = false,
 ["minimap_angle"] = 225,
+["minimap_hidden"] = false,
+["hunt_enabled"] = true,
+},
+["hunt"] = {
+["enabled"] = true,
+["sort_by"] = "zone",
+["theme"] = "brown",
+["preview_enabled"] = false,
+["scale"] = 1,
+["group_by"] = "difficulty",
+["collapsed_groups"] = {
+},
+["width"] = 336,
+["font_size"] = 12,
+["achievement_signals_enabled"] = true,
+["difficulty_icon_set"] = "default",
+["sort_direction"] = "asc",
+["height"] = 460,
+["panel_side"] = "right",
+["reward_display_style"] = "icon_inline",
+["achievement_signal_style"] = "icon_count",
+},
+["progress"] = {
+["fallback_mode"] = "stage",
+},
+["text"] = {
+["stage_suffix"] = {
+"Scent in the Wind",
+"Blood in the Shadows",
+"Echoes of the Kill",
+"Feast of the Fang",
+},
+["font_size"] = 12,
+["pack_ambush_suffix_template"] = "",
+["title_font_key"] = "frizqt",
+["ambush_prefix"] = "AMBUSH: ",
+["stage_label_mode"] = "center",
+["label_row_position"] = "above",
+["stage_prefix"] = {
+"",
+"",
+"",
+"",
+},
+["pack_ambush_prefix"] = "",
+["ambush_suffix_template"] = "{preyTargetName}",
+["out_of_zone_prefix"] = "",
+["out_of_zone_suffix"] = "No Sign in These Fields",
+["percent_font_key"] = "frizqt",
 },
 ["sound"] = {
 ["pack_ambush_enabled"] = true,
@@ -4800,6 +4858,9 @@ PreydatorDB = {
 ["exploding_corpse_snakes_path"] = "Interface\\AddOns\\Preydator\\sounds\\echo-of-predation.ogg",
 ["ambush_path"] = "Interface\\AddOns\\Preydator\\sounds\\well-we-ve-prepared-a-trap-for-this-predator.ogg",
 ["channel"] = "SFX",
+["amplify_enabled"] = false,
+["pack_ambush_path"] = "Interface\\AddOns\\Preydator\\sounds\\predator-kills-its-prey-to-survive.ogg",
+["alert_cooldown_seconds"] = 60,
 ["custom_file_names"] = {
 "predator-alert.ogg",
 "predator-ambush.ogg",
@@ -4809,67 +4870,6 @@ PreydatorDB = {
 "well-we-ve-prepared-a-trap-for-this-predator.ogg",
 "predator-kills-its-prey-to-survive.ogg",
 "echo-of-predation.ogg",
-},
-["pack_ambush_path"] = "Interface\\AddOns\\Preydator\\sounds\\predator-kills-its-prey-to-survive.ogg",
-["alert_cooldown_seconds"] = 60,
-["amplify_enabled"] = false,
-},
-["debug"] = {
-["enable_tracing"] = false,
-["pack_ambush_verbose"] = false,
-},
-["hunt"] = {
-["enabled"] = true,
-["sort_by"] = "zone",
-["reward_display_style"] = "icon_inline",
-["preview_enabled"] = false,
-["scale"] = 1,
-["group_by"] = "difficulty",
-["collapsed_groups"] = {
-},
-["width"] = 336,
-["font_size"] = 12,
-["difficulty_icon_set"] = "default",
-["panel_side"] = "right",
-["height"] = 460,
-["sort_direction"] = "asc",
-["achievement_signals_enabled"] = true,
-["theme"] = "brown",
-["achievement_signal_style"] = "icon_count",
-},
-["progress"] = {
-["fallback_mode"] = "stage",
-},
-["text"] = {
-["pack_ambush_suffix_template"] = "",
-["stage_label_mode"] = "center",
-["stage_suffix"] = {
-"Scent in the Wind",
-"Blood in the Shadows",
-"Echoes of the Kill",
-"Feast of the Fang",
-},
-["title_font_key"] = "frizqt",
-["ambush_prefix"] = "AMBUSH: ",
-["out_of_zone_suffix"] = "No Sign in These Fields",
-["label_row_position"] = "above",
-["stage_prefix"] = {
-"",
-"",
-"",
-"",
-},
-["out_of_zone_prefix"] = "",
-["ambush_suffix_template"] = "{preyTargetName}",
-["pack_ambush_prefix"] = "",
-["font_size"] = 12,
-["percent_font_key"] = "frizqt",
-},
-["theme"] = {
-["use_class_colors"] = true,
-["enabled"] = false,
-["global_key"] = "brown",
-["custom_themes"] = {
 },
 },
 ["bar"] = {
@@ -4882,12 +4882,7 @@ PreydatorDB = {
 ["show_ticks"] = true,
 ["vertical_text_side"] = "right",
 ["height_horizontal"] = 30,
-["fill_color"] = {
-0.85,
-0.2,
-0.2,
-0.95,
-},
+["position_x"] = 113.0789794921875,
 ["title_color"] = {
 1,
 0.82,
@@ -4895,21 +4890,26 @@ PreydatorDB = {
 1,
 },
 ["percent_display"] = "inside",
+["texture_key"] = "default",
+["border_color_linked"] = true,
+["width_vertical"] = 40,
+["fill_color"] = {
+0.85,
+0.2,
+0.2,
+0.95,
+},
+["accessibility_theme"] = "default",
+["show_in_edit_mode"] = true,
 ["border_color"] = {
 0.8,
 0.2,
 0.2,
 0.85,
 },
-["border_color_linked"] = true,
-["width_vertical"] = 40,
-["show_spark_line"] = false,
-["accessibility_theme"] = "default",
-["height_vertical"] = 160,
-["scale_vertical"] = 0.9,
 ["scale_horizontal"] = 0.9,
 ["progress_segments"] = "thirds",
-["vertical_fill_direction"] = "up",
+["position_y"] = 400.995361328125,
 ["tick_color"] = {
 1,
 1,
@@ -4923,11 +4923,11 @@ PreydatorDB = {
 0.6,
 },
 ["width_horizontal"] = 160,
-["position_y"] = 400.995361328125,
+["vertical_fill_direction"] = "up",
 ["orientation"] = "horizontal",
-["show_in_edit_mode"] = true,
-["texture_key"] = "default",
-["position_x"] = 113.0789794921875,
+["height_vertical"] = 160,
+["scale_vertical"] = 0.9,
+["show_spark_line"] = false,
 },
 },
 },

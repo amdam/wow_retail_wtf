@@ -53,6 +53,10 @@ VER 3 000000000000001B " tri" "INV_MISC_QUESTIONMARK"
 /click CompactRaidFrameManagerDisplayFrameLeaderOptionsRaidWorldMarkerButton
 /click DropDownList1Button2
 END
+VER 3 0000000000000070 "dundun" "7853755"
+/target dundun
+/ping [@target] assist
+END
 VER 3 0000000000000017 "elemente" "SPELL_NATURE_SWIFTNESS"
 pull timer's up, it's on now
 pop all your cds and watch the meters like 'wow'
@@ -60,14 +64,15 @@ you zap and you blast, tunnel night and day,
 SHIT that's a raid wipe, god damnit ELEMENTE
 END
 VER 3 000000000000006C "EnhanceQoLBuffFoodMacro" "INV_Misc_QuestionMark"
-#showtooltip
+#showtooltip item:242747
+/use item:242747
 END
 VER 3 000000000000006B "EnhanceQoLFlaskMacro" "INV_Misc_QuestionMark"
 #showtooltip
 END
 VER 3 000000000000006A "EnhanceQoLHealthMacro" "INV_Misc_QuestionMark"
 #showtooltip
-/castsequence reset=combat item:5512, item:271883
+/castsequence reset=combat item:271883
 END
 VER 3 000000000000006D "focus mark" "132212"
 /tm 4

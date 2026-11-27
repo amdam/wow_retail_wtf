@@ -12,8 +12,8 @@ RaiderIO_Config = {
 ["minimapIcon"] = {
 ["minimapPos"] = 214.8021910920419,
 ["showInCompartment"] = true,
-["hide"] = true,
 ["lock"] = false,
+["hide"] = true,
 },
 ["showMainsScore"] = true,
 ["alwaysExtendTooltip"] = false,
@@ -24,48 +24,42 @@ RaiderIO_Config = {
 ["disableScoreColors"] = false,
 ["showMainBestScore"] = true,
 ["allowClientToControlCombatLog"] = true,
-["replayBackground"] = {
-["a"] = 0.5,
-["r"] = 0,
-["g"] = 0,
-["b"] = 0,
+["beaconDiagnosticsPending"] = {
+["active"] = false,
+["requested"] = false,
 },
-["showRaiderIOProfile"] = true,
-["showSimpleScoreColors"] = false,
+["mplusHeadlineMode"] = 0,
+["showScoreInCombat"] = true,
 ["showWarbandScore"] = true,
-["replaySelection"] = "user_best_replay",
-["enableWhoTooltips"] = true,
-["showScoreModifier"] = false,
+["inverseProfileModifier"] = false,
+["enableClientEnhancements"] = true,
+["showRaiderIOProfile"] = true,
+["enableProfileModifier"] = true,
 ["enableGuildTooltips"] = true,
-["enableLFGTooltips"] = true,
+["enableUnitTooltips"] = true,
 ["enableCombatLogTracking"] = false,
-["enableFriendsTooltips"] = true,
+["hidePersonalRaiderIOProfile"] = false,
 ["enableLFGExportButton"] = true,
 ["showRoleIcons"] = true,
+["enableFriendsTooltips"] = true,
 ["positionProfileAuto"] = true,
-["hidePersonalRaiderIOProfile"] = false,
 ["showDropDownCopyURL"] = true,
-["enableUnitTooltips"] = true,
-["enableProfileModifier"] = true,
-["enableClientEnhancements"] = true,
-["inverseProfileModifier"] = false,
+["enableWhoTooltips"] = true,
+["enableLFGTooltips"] = true,
+["showScoreModifier"] = false,
+["replaySelection"] = "user_best_replay",
 ["lockProfile"] = false,
-["showScoreInCombat"] = true,
-["mplusHeadlineMode"] = 0,
+["showSimpleScoreColors"] = false,
+["replayBackground"] = {
+["a"] = 0.5,
+["b"] = 0,
+["g"] = 0,
+["r"] = 0,
+},
 ["showClientGuildBest"] = true,
 }
-RaiderIO_LastCharacter = "us-Badam-turalyon"
+RaiderIO_LastCharacter = "us-Adamancy-turalyon"
 RaiderIO_MissingCharacters = {
-["us-Badam-turalyon"] = true,
-["us-Salo-bloodhoof"] = true,
-["us-Cbreez-bloodhoof"] = true,
-["us-Vera-duskwood"] = true,
-["us-Raggaemon-area-52"] = true,
-["us-Jelael-duskwood"] = true,
-["us-Vranath-quelthalas"] = true,
-["us-Sweetweed-tichondrius"] = true,
-["us-Dævil-proudmoore"] = true,
-["us-Razdornbirt-tichondrius"] = true,
 }
 RaiderIO_MissingServers = {
 }
@@ -74,3 +68,26 @@ RaiderIO_RWF = {
 }
 RaiderIO_CompletedReplays = {
 }
+RaiderIO_GameData = nil
+RaiderIO_ActivityCharacterContext = nil
+RaiderIO_BeaconDebug = nil
+RaiderIO_BeaconSummary = {
+["evicted"] = 0,
+["loads"] = {
+{
+["lastAt"] = 1794371652,
+["startedAt"] = 1794371598,
+["logoutAt"] = 1794371649,
+},
+{
+["lastAt"] = 1794371770,
+["startedAt"] = 1794371665,
+["logoutAt"] = 1794371770,
+},
+},
+["version"] = 1,
+["savedAt"] = 1794371770,
+}
+RaiderIO_BeaconSummaryExport = "{\"evicted\":0,\"loads\":[{\"lastAt\":1794371652,\"logoutAt\":1794371649,\"startedAt\":1794371598},{\"lastAt\":1794371770,\"logoutAt\":1794371770,\"startedAt\":1794371665}],\"savedAt\":1794371770,\"version\":1}"
+RaiderIO_SafetyLog = nil
+RaiderIO_JourneyEvidenceProbe = nil

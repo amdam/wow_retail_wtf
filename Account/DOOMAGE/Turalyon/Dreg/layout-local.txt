@@ -34,10 +34,3 @@ X: -56
 Y: 9
 W: 784
 H: 260
-Frame: EllesmereUIFrame
-FrameLevel: 100
-Anchor: TOP
-X: -33
-Y: -41
-W: 1500
-H: 1154
