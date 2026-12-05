@@ -21,6 +21,7 @@ PallyPowerDB = {
 ["auraDurations"] = {
 ["Seal of the Crusader"] = 30,
 ["Seal of Righteousness"] = 30,
+["Oath of Light"] = 300,
 ["Seal of Justice"] = 1800,
 ["Seal of Command"] = 30,
 ["Seal of Fury"] = 30,
@@ -30,14 +31,14 @@ PallyPowerDB = {
 },
 ["Other"] = {
 ["ShowPets"] = false,
+["ForeverSealRestored"] = true,
 ["seal"] = 11,
-["ForeverSalvSplit"] = true,
 ["ForeverShamanColumn"] = true,
 ["display"] = {
 ["HideCountText"] = true,
 },
 ["enable"] = true,
-["ForeverSealRestored"] = true,
+["ForeverSalvSplit"] = true,
 ["ForeverCountDefault"] = true,
 },
 },
@@ -46,13 +47,13 @@ PallyPower_Assignments = {
 ["Christos Hardcastle"] = {
 3,
 2,
+3,
+3,
 1,
 3,
-2,
+3,
+3,
 1,
-3,
-3,
-3,
 },
 }
 PallyPower_NormalAssignments = {

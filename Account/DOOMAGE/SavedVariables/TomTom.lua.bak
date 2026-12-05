@@ -1,0 +1,45 @@
+
+TomTomDB = {
+["profileKeys"] = {
+["Christos Hardcastle"] = "Default",
+},
+["profiles"] = {
+["Default"] = {
+["arrow"] = {
+["position"] = {
+"TOP",
+nil,
+"TOP",
+-0.5549032092094421,
+-212.2222747802734,
+},
+},
+["paste"] = {
+["button"] = {
+["showInCompartment"] = true,
+},
+},
+["block"] = {
+["position"] = {
+"TOPRIGHT",
+nil,
+"TOPRIGHT",
+-52.22115325927734,
+-205.555419921875,
+},
+},
+},
+},
+}
+TomTomWaypointsM = {
+["global"] = {
+["pinFlagsLive"] = true,
+},
+["profileKeys"] = {
+["Christos Hardcastle"] = "Christos Hardcastle",
+},
+["profiles"] = {
+["Christos Hardcastle"] = {
+},
+},
+}

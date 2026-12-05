@@ -1324,7 +1324,7 @@ SpokenContributionsDB = {
 },
 {
 ["key"] = "g:20735:63",
-["envelope"] = "!SPOKEN1 quests\naddon=SpokenQuests/3.13.1\nbuild=1.60.1/71139\nlocale=enUS\npack=enUS\npackVersion=2.7.3\nnpc=20735 Archmage Lan'dalock\nkind=creature\nmodel=1100087\ndisplays=19744\nsex=2\ncreature=Humanoid\nshown=1\nreader=Christos\nreaderClass=Paladin\nreaderClassID=2\nreaderRace=Human\nreaderSex=2\ntext<<\n \n>>\nsum=1522143402\n",
+["envelope"] = "!SPOKEN1 quests\naddon=SpokenQuests/3.13.2\nbuild=1.60.1/71139\nlocale=enUS\npack=enUS\npackVersion=2.7.3\nnpc=20735 Archmage Lan'dalock\nkind=creature\nmodel=1100087\ndisplays=19744\nsex=2\ncreature=Humanoid\nshown=1\nreader=Christos\nreaderClass=Paladin\nreaderClassID=2\nreaderRace=Human\nreaderSex=2\ntext<<\n \n>>\nsum=1720606123\n",
 },
 {
 ["key"] = "g:739:256997079",
@@ -1336,11 +1336,11 @@ SpokenContributionsDB = {
 },
 {
 ["key"] = "g:258317:337375540",
-["envelope"] = "!SPOKEN1 quests\naddon=SpokenQuests/3.13.1\nbuild=1.60.1/71139\nlocale=enUS\npack=enUS\npackVersion=2.7.3\nnpc=258317 Benjy Wheeler\nkind=creature\nmodel=1011653\ndisplays=140701\nsex=2\ncreature=Humanoid\nshown=1\nreader=Christos\nreaderClass=Paladin\nreaderClassID=2\nreaderRace=Human\nreaderSex=2\ntext<<\nHowdy, paladin!\n>>\nsum=1407765366\n",
+["envelope"] = "!SPOKEN1 quests\naddon=SpokenQuests/3.13.2\nbuild=1.60.1/71139\nlocale=enUS\npack=enUS\npackVersion=2.7.3\nnpc=258317 Benjy Wheeler\nkind=creature\nmodel=1011653\ndisplays=140701\nsex=2\ncreature=Humanoid\nshown=1\nreader=Christos\nreaderClass=Paladin\nreaderClassID=2\nreaderRace=Human\nreaderSex=2\ntext<<\nHowdy, paladin!\n>>\nsum=1148000155\n",
 },
 {
 ["key"] = "g:259352:176819026",
-["envelope"] = "!SPOKEN1 quests\naddon=SpokenQuests/3.13.1\nbuild=1.60.1/71139\nlocale=enUS\npack=enUS\npackVersion=2.7.3\nnpc=259352 Watcher Cornelius\nkind=creature\nmodel=1011653\ndisplays=141460\nsex=2\ncreature=Humanoid\nshown=1\nreader=Christos\nreaderClass=Paladin\nreaderClassID=2\nreaderRace=Human\nreaderSex=2\ntext<<\nWhatever you want, spit it out already. I've got a long shift ahead of me.\n>>\nsum=485768165\n",
+["envelope"] = "!SPOKEN1 quests\naddon=SpokenQuests/3.13.2\nbuild=1.60.1/71139\nlocale=enUS\npack=enUS\npackVersion=2.7.3\nnpc=259352 Watcher Cornelius\nkind=creature\nmodel=1011653\ndisplays=141460\nsex=2\ncreature=Humanoid\nshown=1\nreader=Christos\nreaderClass=Paladin\nreaderClassID=2\nreaderRace=Human\nreaderSex=2\ntext<<\nWhatever you want, spit it out already. I've got a long shift ahead of me.\n>>\nsum=974455729\n",
 },
 {
 ["key"] = "q:95983:accept:263316",
@@ -1356,7 +1356,51 @@ SpokenContributionsDB = {
 },
 {
 ["key"] = "g:259961:1379720885",
-["envelope"] = "!SPOKEN1 quests\naddon=SpokenQuests/3.13.1\nbuild=1.60.1/71139\nlocale=enUS\npack=enUS\npackVersion=2.7.3\nnpc=259961 Wharfmaster Whizzbuzz\nkind=creature\nmodel=119376\ndisplays=142110\nsex=2\ncreature=Humanoid\nshown=1\nreader=Christos\nreaderClass=Paladin\nreaderClassID=2\nreaderRace=Human\nreaderSex=2\ntext<<\nLemme tell ya, kid. It ain't easy bein' a wharfmaster. If you heard all the logistics involved in gettin' something as simple as a crate of apples shipped across the sea, it'd make your head spin.\n>>\nsum=924162778\n",
+["envelope"] = "!SPOKEN1 quests\naddon=SpokenQuests/3.13.2\nbuild=1.60.1/71139\nlocale=enUS\npack=enUS\npackVersion=2.7.3\nnpc=259961 Wharfmaster Whizzbuzz\nkind=creature\nmodel=119376\ndisplays=142110\nsex=2\ncreature=Humanoid\nshown=1\nreader=Christos\nreaderClass=Paladin\nreaderClassID=2\nreaderRace=Human\nreaderSex=2\ntext<<\nLemme tell ya, kid. It ain't easy bein' a wharfmaster. If you heard all the logistics involved in gettin' something as simple as a crate of apples shipped across the sea, it'd make your head spin.\n>>\nsum=157997937\n",
+},
+{
+["key"] = "q:17:accept:1470",
+["envelope"] = "!SPOKEN1 quests\naddon=SpokenQuests/3.13.1\nbuild=1.60.1/71139\nlocale=enUS\npack=enUS\npackVersion=2.7.3\nquest=17\nevent=accept\nnpc=1470 Ghak Healtouch\nkind=creature\nmodel=878772\nsex=2\ncreature=Humanoid\ntitle=Uldaman Reagent Run\nshown=1\nreader=Christos\nreaderClass=Paladin\nreaderClassID=2\nreaderRace=Human\nreaderSex=2\ntext<<\nI've heard about a newly discovered plant called the magenta fungus caps.  They grow in clusters, deep in the Uldaman dig site; they may be elsewhere, but for now that's the only place I know they're at.  I want to study their potential use in alchemy, and that's where you come in.\n\nFind the magenta cap clusters and bring me a dozen caps.  Be warned, the clusters may spew out poison spores if jostled.\n\nDo this for me, and I'll whip up a batch of my famous greater mender's potion for you!\n>>\nsum=810884809\n",
+},
+{
+["key"] = "q:2200:complete:",
+["envelope"] = "!SPOKEN1 quests\naddon=SpokenQuests/3.13.2\nbuild=1.60.1/71139\nlocale=enUS\npack=enUS\npackVersion=2.7.3\nquest=2200\nevent=complete\nnpc=\ntitle=Back to Uldaman\nshown=1\nreader=Christos\nreaderClass=Paladin\nreaderClassID=2\nreaderRace=Human\nreaderSex=2\ntext<<\nReading the journal reveals that after much effort, the paladin had identified the location of all three missing gems:\n\nThe Shadowforge dwarves hid the ruby in their barricaded area as they battled the Troggs for control of Uldaman.\n\nThe troggs stashed the topaz in an urn located near some unusual inhabitants of Uldaman - Alliance dwarves!\n\nFinally, the trogg elder himself took the sapphire as his own.\n>>\nsum=2055493673\n",
+},
+{
+["key"] = "g:262399:1714734548:f",
+["envelope"] = "!SPOKEN1 quests\naddon=SpokenQuests/3.13.2\nbuild=1.60.1/71139\nlocale=enUS\npack=enUS\npackVersion=2.7.3\nnpc=262399 Gelinda Coppergleam\nkind=creature\nmodel=119369\ndisplays=143169\nsex=3\ncreature=Humanoid\nshown=1\nreader=Christos\nreaderClass=Paladin\nreaderClassID=2\nreaderRace=Human\nreaderSex=2\ntext<<\nThere's money to be made in these hills. Just you wait and see!\n>>\nsum=368310364\n",
+},
+{
+["key"] = "g:259353:1525970358",
+["envelope"] = "!SPOKEN1 quests\naddon=SpokenQuests/3.13.2\nbuild=1.60.1/71139\nlocale=enUS\npack=enUS\npackVersion=2.7.3\nnpc=259353 Cedric Dalton\nkind=creature\nmodel=1011653\ndisplays=141461\nsex=2\ncreature=Humanoid\nshown=1\nreader=Christos\nreaderClass=Paladin\nreaderClassID=2\nreaderRace=Human\nreaderSex=2\ntext<<\nOur defenses must never falter.\n>>\nsum=1896727892\n",
+},
+{
+["key"] = "q:95293:progress:260390",
+["envelope"] = "!SPOKEN1 quests\naddon=SpokenQuests/3.13.2\nbuild=1.60.1/71139\nlocale=enUS\npack=enUS\npackVersion=2.7.3\nquest=95293\nevent=progress\nnpc=260390 Captain Bentcoin\nkind=creature\nmodel=124516\ndisplays=127\nsex=2\ncreature=Humanoid\ntitle=Smuggler's Special\nshown=1\nreader=Christos\nreaderClass=Paladin\nreaderClassID=2\nreaderRace=Human\nreaderSex=2\ntext<<\nYer lucky I don't split ye stem to stern fer steppin' on me ship, landlubber! Give me one reason I shouldn't keelhaul yer right now!\n>>\nsum=1477587432\n",
+},
+{
+["key"] = "q:95293:complete:260390",
+["envelope"] = "!SPOKEN1 quests\naddon=SpokenQuests/3.13.2\nbuild=1.60.1/71139\nlocale=enUS\npack=enUS\npackVersion=2.7.3\nquest=95293\nevent=complete\nnpc=260390 Captain Bentcoin\nkind=creature\nmodel=124516\ndisplays=127\nsex=2\ncreature=Humanoid\ntitle=Smuggler's Special\nshown=1\nreader=Christos\nreaderClass=Paladin\nreaderClassID=2\nreaderRace=Human\nreaderSex=2\ntext<<\nA gift from Friz? She must know when she's beat, harharhar!\n\nWhat is that ticking sound...?\n>>\nsum=610612536\n",
+},
+{
+["key"] = "q:81766:progress:5492",
+["envelope"] = "!SPOKEN1 quests\naddon=SpokenQuests/3.13.2\nbuild=1.60.1/71139\nlocale=enUS\npack=enUS\npackVersion=2.7.3\nquest=81766\nevent=progress\nnpc=5492 Katherine the Pure\nkind=creature\nmodel=1000764\ndisplays=3289\nsex=3\ncreature=Humanoid\ntitle=The Bloody Missive\nshown=1\nreader=Christos\nreaderClass=Paladin\nreaderClassID=2\nreaderRace=Human\nreaderSex=2\ntext<<\nSo it was a trap... this is most troubling.\n>>\nsum=1554238277\n",
+},
+{
+["key"] = "q:81766:complete:5492",
+["envelope"] = "!SPOKEN1 quests\naddon=SpokenQuests/3.13.2\nbuild=1.60.1/71139\nlocale=enUS\npack=enUS\npackVersion=2.7.3\nquest=81766\nevent=complete\nnpc=5492 Katherine the Pure\nkind=creature\nmodel=1000764\ndisplays=3289\nsex=3\ncreature=Humanoid\ntitle=The Bloody Missive\nshown=1\nreader=Christos\nreaderClass=Paladin\nreaderClassID=2\nreaderRace=Human\nreaderSex=2\ntext<<\nIt's a blessing that you are safe, Christos.  I am hoping that wherever Aeonas went, he does not fall into similar danger. He is resourceful so I have to trust that he will be okay.\n>>\nsum=1259610053\n",
+},
+{
+["key"] = "q:96476:accept:5492",
+["envelope"] = "!SPOKEN1 quests\naddon=SpokenQuests/3.13.2\nbuild=1.60.1/71139\nlocale=enUS\npack=enUS\npackVersion=2.7.3\nquest=96476\nevent=accept\nnpc=5492 Katherine the Pure\nkind=creature\nmodel=1000764\ndisplays=3289\nsex=3\ncreature=Humanoid\ntitle=In Search of Aeonas\nshown=1\nreader=Christos\nreaderClass=Paladin\nreaderClassID=2\nreaderRace=Human\nreaderSex=2\ntext<<\nAeonas mentioned something about Felwood, so it's possible that's where he is. There's a small settlement in the southern portion of the woods there known as the Emerald Sanctuary. I'd suggest asking around there to see if anyone has seen him.\n>>\nsum=1869672871\n",
+},
+{
+["key"] = "q:95325:complete:630887",
+["envelope"] = "!SPOKEN1 quests\naddon=SpokenQuests/3.13.2\nbuild=1.60.1/71139\nlocale=enUS\npack=enUS\npackVersion=3.0.0\nquest=95325\nevent=complete\nnpc=630887 Venture Co. Ledger\nkind=gameobject\ntitle=We've Been Robbed!\nshown=1\nreader=Christos\nreaderClass=Paladin\nreaderClassID=2\nreaderRace=Human\nreaderSex=2\ntext<<\n<A grease covered tome filled with notes of business deals between the Venture Co. and its associates.>\n>>\nsum=405604154\n",
+},
+{
+["key"] = "g:8612:683841228",
+["envelope"] = "!SPOKEN1 quests\naddon=SpokenQuests/3.13.2\nbuild=1.60.1/71139\nlocale=enUS\npack=enUS\npackVersion=3.0.0\nnpc=8612 Screecher Spirit\nkind=creature\nmodel=126452\ndisplays=7906\nsex=1\ncreature=Beast\nshown=1\nreader=Christos\nreaderClass=Paladin\nreaderClassID=2\nreaderRace=Human\nreaderSex=2\ntext<<\nThis spirit hovers over its fallen body.  Its ghostly eyes pierce through you as it gazes beyond...\n>>\nsum=1358266270\n",
 },
 },
 ["Seen"] = {
@@ -1364,713 +1408,1305 @@ SpokenContributionsDB = {
 ["zones"] = {
 1453,
 },
-["envelope"] = "!SPOKEN1 seen\naddon=SpokenQuests/3.12.1\nbuild=1.60.1/71037\nlocale=enUS\nnpc=creature:1289\nzones=1453\nname=Gunther Weller\nsum=317685625\n",
 ["key"] = "creature:1289",
 ["name"] = "Gunther Weller",
+["envelope"] = "!SPOKEN1 seen\naddon=SpokenQuests/3.12.1\nbuild=1.60.1/71037\nlocale=enUS\nnpc=creature:1289\nzones=1453\nname=Gunther Weller\nsum=317685625\n",
 },
 {
 ["zones"] = {
 1453,
 },
-["envelope"] = "!SPOKEN1 seen\naddon=SpokenQuests/3.12.1\nbuild=1.60.1/71037\nlocale=enUS\nnpc=creature:2457\nzones=1453\nname=John Burnside\nsum=1960001226\n",
 ["key"] = "creature:2457",
 ["name"] = "John Burnside",
+["envelope"] = "!SPOKEN1 seen\naddon=SpokenQuests/3.12.1\nbuild=1.60.1/71037\nlocale=enUS\nnpc=creature:2457\nzones=1453\nname=John Burnside\nsum=1960001226\n",
 },
 {
 ["zones"] = {
 1453,
 },
-["envelope"] = "!SPOKEN1 seen\naddon=SpokenQuests/3.12.1\nbuild=1.60.1/71037\nlocale=enUS\nnpc=creature:218160\nzones=1453\nname=Aeonas the Vindicated\nsum=498432993\n",
 ["key"] = "creature:218160",
 ["name"] = "Aeonas the Vindicated",
+["envelope"] = "!SPOKEN1 seen\naddon=SpokenQuests/3.12.1\nbuild=1.60.1/71037\nlocale=enUS\nnpc=creature:218160\nzones=1453\nname=Aeonas the Vindicated\nsum=498432993\n",
 },
 {
 ["zones"] = {
 1453,
 },
-["envelope"] = "!SPOKEN1 seen\naddon=SpokenQuests/3.12.1\nbuild=1.60.1/71037\nlocale=enUS\nnpc=creature:6740\nzones=1453\nname=Innkeeper Allison\nsum=1589039091\n",
 ["key"] = "creature:6740",
 ["name"] = "Innkeeper Allison",
+["envelope"] = "!SPOKEN1 seen\naddon=SpokenQuests/3.12.1\nbuild=1.60.1/71037\nlocale=enUS\nnpc=creature:6740\nzones=1453\nname=Innkeeper Allison\nsum=1589039091\n",
 },
 {
 ["zones"] = {
 1453,
 },
-["envelope"] = "!SPOKEN1 seen\naddon=SpokenQuests/3.12.1\nbuild=1.60.1/71037\nlocale=enUS\nnpc=creature:352\nzones=1453\nname=Dungar Longdrink\nsum=918193130\n",
 ["key"] = "creature:352",
 ["name"] = "Dungar Longdrink",
+["envelope"] = "!SPOKEN1 seen\naddon=SpokenQuests/3.12.1\nbuild=1.60.1/71037\nlocale=enUS\nnpc=creature:352\nzones=1453\nname=Dungar Longdrink\nsum=918193130\n",
 },
 {
 ["zones"] = {
 1455,
 },
-["envelope"] = "!SPOKEN1 seen\naddon=SpokenQuests/3.12.1\nbuild=1.60.1/71037\nlocale=enUS\nnpc=creature:3979\nzones=1455\nname=Librarian Mae Paledust\nsum=2080730558\n",
 ["key"] = "creature:3979",
 ["name"] = "Librarian Mae Paledust",
+["envelope"] = "!SPOKEN1 seen\naddon=SpokenQuests/3.12.1\nbuild=1.60.1/71037\nlocale=enUS\nnpc=creature:3979\nzones=1455\nname=Librarian Mae Paledust\nsum=2080730558\n",
 },
 {
 ["zones"] = {
 1455,
 },
-["envelope"] = "!SPOKEN1 seen\naddon=SpokenQuests/3.12.1\nbuild=1.60.1/71037\nlocale=enUS\nnpc=creature:1573\nzones=1455\nname=Gryth Thurden\nsum=291859791\n",
 ["key"] = "creature:1573",
 ["name"] = "Gryth Thurden",
+["envelope"] = "!SPOKEN1 seen\naddon=SpokenQuests/3.12.1\nbuild=1.60.1/71037\nlocale=enUS\nnpc=creature:1573\nzones=1455\nname=Gryth Thurden\nsum=291859791\n",
 },
 {
 ["zones"] = {
 1424,
 },
-["envelope"] = "!SPOKEN1 seen\naddon=SpokenQuests/3.12.1\nbuild=1.60.1/71037\nlocale=enUS\nnpc=creature:3980\nzones=1424\nname=Raleigh the Devout\nsum=1626087485\n",
 ["key"] = "creature:3980",
 ["name"] = "Raleigh the Devout",
+["envelope"] = "!SPOKEN1 seen\naddon=SpokenQuests/3.12.1\nbuild=1.60.1/71037\nlocale=enUS\nnpc=creature:3980\nzones=1424\nname=Raleigh the Devout\nsum=1626087485\n",
 },
 {
 ["zones"] = {
 1416,
 },
-["envelope"] = "!SPOKEN1 seen\naddon=SpokenQuests/3.12.1\nbuild=1.60.1/71037\nlocale=enUS\nnpc=creature:31439\nzones=1416\nname=Archmage Timear\nsum=695135445\n",
 ["key"] = "creature:31439",
 ["name"] = "Archmage Timear",
+["envelope"] = "!SPOKEN1 seen\naddon=SpokenQuests/3.12.1\nbuild=1.60.1/71037\nlocale=enUS\nnpc=creature:31439\nzones=1416\nname=Archmage Timear\nsum=695135445\n",
 },
 {
 ["zones"] = {
 1416,
 },
-["envelope"] = "!SPOKEN1 seen\naddon=SpokenQuests/3.12.1\nbuild=1.60.1/71037\nlocale=enUS\nnpc=creature:20735\nzones=1416\nname=Archmage Lan'dalock\nsum=524358909\n",
 ["key"] = "creature:20735",
 ["name"] = "Archmage Lan'dalock",
+["envelope"] = "!SPOKEN1 seen\naddon=SpokenQuests/3.12.1\nbuild=1.60.1/71037\nlocale=enUS\nnpc=creature:20735\nzones=1416\nname=Archmage Lan'dalock\nsum=524358909\n",
 },
 {
 ["zones"] = {
 1416,
 },
-["envelope"] = "!SPOKEN1 seen\naddon=SpokenQuests/3.12.1\nbuild=1.60.1/71037\nlocale=enUS\nnpc=creature:264265\nzones=1416\nname=Magus Olvek\nsum=851425870\n",
 ["key"] = "creature:264265",
 ["name"] = "Magus Olvek",
+["envelope"] = "!SPOKEN1 seen\naddon=SpokenQuests/3.12.1\nbuild=1.60.1/71037\nlocale=enUS\nnpc=creature:264265\nzones=1416\nname=Magus Olvek\nsum=851425870\n",
 },
 {
 ["zones"] = {
 1424,
 },
-["envelope"] = "!SPOKEN1 seen\naddon=SpokenQuests/3.12.1\nbuild=1.60.1/71037\nlocale=enUS\nnpc=creature:2432\nzones=1424\nname=Darla Harris\nsum=1627562844\n",
 ["key"] = "creature:2432",
 ["name"] = "Darla Harris",
+["envelope"] = "!SPOKEN1 seen\naddon=SpokenQuests/3.12.1\nbuild=1.60.1/71037\nlocale=enUS\nnpc=creature:2432\nzones=1424\nname=Darla Harris\nsum=1627562844\n",
 },
 {
 ["zones"] = {
 1434,
 },
-["envelope"] = "!SPOKEN1 seen\naddon=SpokenQuests/3.12.1\nbuild=1.60.1/71037\nlocale=enUS\nnpc=creature:2542\nzones=1434\nname=Catelyn the Blade\nsum=2136678831\n",
 ["key"] = "creature:2542",
 ["name"] = "Catelyn the Blade",
+["envelope"] = "!SPOKEN1 seen\naddon=SpokenQuests/3.12.1\nbuild=1.60.1/71037\nlocale=enUS\nnpc=creature:2542\nzones=1434\nname=Catelyn the Blade\nsum=2136678831\n",
 },
 {
 ["zones"] = {
 1434,
 },
-["envelope"] = "!SPOKEN1 seen\naddon=SpokenQuests/3.12.1\nbuild=1.60.1/71037\nlocale=enUS\nnpc=creature:2859\nzones=1434\nname=Gyll\nsum=965578194\n",
 ["key"] = "creature:2859",
 ["name"] = "Gyll",
+["envelope"] = "!SPOKEN1 seen\naddon=SpokenQuests/3.12.1\nbuild=1.60.1/71037\nlocale=enUS\nnpc=creature:2859\nzones=1434\nname=Gyll\nsum=965578194\n",
 },
 {
 ["zones"] = {
 1453,
 },
-["envelope"] = "!SPOKEN1 seen\naddon=SpokenQuests/3.12.1\nbuild=1.60.1/71037\nlocale=enUS\nnpc=creature:6171\nzones=1453\nname=Duthorian Rall\nsum=1624155903\n",
 ["key"] = "creature:6171",
 ["name"] = "Duthorian Rall",
+["envelope"] = "!SPOKEN1 seen\naddon=SpokenQuests/3.12.1\nbuild=1.60.1/71037\nlocale=enUS\nnpc=creature:6171\nzones=1453\nname=Duthorian Rall\nsum=1624155903\n",
 },
 {
 ["zones"] = {
 1453,
 },
-["envelope"] = "!SPOKEN1 seen\naddon=SpokenQuests/3.12.1\nbuild=1.60.1/71037\nlocale=enUS\nnpc=creature:1284\nzones=1453\nname=Archbishop Benedictus\nsum=1065123719\n",
 ["key"] = "creature:1284",
 ["name"] = "Archbishop Benedictus",
+["envelope"] = "!SPOKEN1 seen\naddon=SpokenQuests/3.12.1\nbuild=1.60.1/71037\nlocale=enUS\nnpc=creature:1284\nzones=1453\nname=Archbishop Benedictus\nsum=1065123719\n",
 },
 {
 ["zones"] = {
 1453,
 },
-["envelope"] = "!SPOKEN1 seen\naddon=SpokenQuests/3.12.1\nbuild=1.60.1/71037\nlocale=enUS\nnpc=creature:5491\nzones=1453\nname=Arthur the Faithful\nsum=1436838355\n",
 ["key"] = "creature:5491",
 ["name"] = "Arthur the Faithful",
+["envelope"] = "!SPOKEN1 seen\naddon=SpokenQuests/3.12.1\nbuild=1.60.1/71037\nlocale=enUS\nnpc=creature:5491\nzones=1453\nname=Arthur the Faithful\nsum=1436838355\n",
 },
 {
 ["zones"] = {
 1426,
 },
-["key"] = "creature:5612",
-["name"] = "Gimrizz Shadowcog",
 ["envelope"] = "!SPOKEN1 seen\naddon=SpokenQuests/3.12.1\nbuild=1.60.1/71037\nlocale=enUS\nnpc=creature:5612\nzones=1426\nname=Gimrizz Shadowcog\nsum=1097728536\n",
+["name"] = "Gimrizz Shadowcog",
+["key"] = "creature:5612",
 },
 {
 ["zones"] = {
 1426,
 },
-["key"] = "creature:6328",
-["name"] = "Dannie Fizzwizzle",
 ["envelope"] = "!SPOKEN1 seen\naddon=SpokenQuests/3.12.1\nbuild=1.60.1/71037\nlocale=enUS\nnpc=creature:6328\nzones=1426\nname=Dannie Fizzwizzle\nsum=383752460\n",
+["name"] = "Dannie Fizzwizzle",
+["key"] = "creature:6328",
 },
 {
 ["zones"] = {
 1434,
 },
-["envelope"] = "!SPOKEN1 seen\naddon=SpokenQuests/3.12.1\nbuild=1.60.1/71037\nlocale=enUS\nnpc=creature:2490\nzones=1434\nname=First Mate Crazz\nsum=171420946\n",
 ["name"] = "First Mate Crazz",
 ["key"] = "creature:2490",
+["envelope"] = "!SPOKEN1 seen\naddon=SpokenQuests/3.12.1\nbuild=1.60.1/71037\nlocale=enUS\nnpc=creature:2490\nzones=1434\nname=First Mate Crazz\nsum=171420946\n",
 },
 {
 ["zones"] = {
 1413,
 },
-["envelope"] = "!SPOKEN1 seen\naddon=SpokenQuests/3.12.1\nbuild=1.60.1/71037\nlocale=enUS\nnpc=creature:16227\nzones=1413\nname=Bragok\nsum=901173353\n",
 ["name"] = "Bragok",
 ["key"] = "creature:16227",
+["envelope"] = "!SPOKEN1 seen\naddon=SpokenQuests/3.12.1\nbuild=1.60.1/71037\nlocale=enUS\nnpc=creature:16227\nzones=1413\nname=Bragok\nsum=901173353\n",
 },
 {
 ["zones"] = {
 1443,
 },
-["envelope"] = "!SPOKEN1 seen\naddon=SpokenQuests/3.12.1\nbuild=1.60.1/71037\nlocale=enUS\nnpc=creature:5396\nzones=1443\nname=Captain Pentigast\nsum=1812065629\n",
 ["name"] = "Captain Pentigast",
 ["key"] = "creature:5396",
+["envelope"] = "!SPOKEN1 seen\naddon=SpokenQuests/3.12.1\nbuild=1.60.1/71037\nlocale=enUS\nnpc=creature:5396\nzones=1443\nname=Captain Pentigast\nsum=1812065629\n",
 },
 {
 ["zones"] = {
 1443,
 },
-["name"] = "Warug",
-["key"] = "creature:5398",
 ["envelope"] = "!SPOKEN1 seen\naddon=SpokenQuests/3.12.1\nbuild=1.60.1/71037\nlocale=enUS\nnpc=creature:5398\nzones=1443\nname=Warug\nsum=781392162\n",
+["key"] = "creature:5398",
+["name"] = "Warug",
 },
 {
 ["zones"] = {
 1429,
 },
-["envelope"] = "!SPOKEN1 seen\naddon=SpokenQuests/3.12.1\nbuild=1.60.1/71037\nlocale=enUS\nnpc=creature:823\nzones=1429\nname=Deputy Willem\nsum=1420110067\n",
 ["key"] = "creature:823",
 ["name"] = "Deputy Willem",
+["envelope"] = "!SPOKEN1 seen\naddon=SpokenQuests/3.12.1\nbuild=1.60.1/71037\nlocale=enUS\nnpc=creature:823\nzones=1429\nname=Deputy Willem\nsum=1420110067\n",
 },
 {
 ["zones"] = {
 1429,
 },
-["envelope"] = "!SPOKEN1 seen\naddon=SpokenQuests/3.12.1\nbuild=1.60.1/71037\nlocale=enUS\nnpc=creature:197\nzones=1429\nname=Marshal McBride\nsum=1074628617\n",
 ["key"] = "creature:197",
 ["name"] = "Marshal McBride",
+["envelope"] = "!SPOKEN1 seen\naddon=SpokenQuests/3.12.1\nbuild=1.60.1/71037\nlocale=enUS\nnpc=creature:197\nzones=1429\nname=Marshal McBride\nsum=1074628617\n",
 },
 {
 ["zones"] = {
 1429,
 },
-["envelope"] = "!SPOKEN1 seen\naddon=SpokenQuests/3.12.1\nbuild=1.60.1/71037\nlocale=enUS\nnpc=creature:196\nzones=1429\nname=Eagan Peltskinner\nsum=1250308623\n",
 ["key"] = "creature:196",
 ["name"] = "Eagan Peltskinner",
+["envelope"] = "!SPOKEN1 seen\naddon=SpokenQuests/3.12.1\nbuild=1.60.1/71037\nlocale=enUS\nnpc=creature:196\nzones=1429\nname=Eagan Peltskinner\nsum=1250308623\n",
 },
 {
 ["zones"] = {
 1443,
 },
-["key"] = "creature:6706",
-["name"] = "Baritanas Skyriver",
 ["envelope"] = "!SPOKEN1 seen\naddon=SpokenQuests/3.12.1\nbuild=1.60.1/71037\nlocale=enUS\nnpc=creature:6706\nzones=1443\nname=Baritanas Skyriver\nsum=2057032922\n",
+["name"] = "Baritanas Skyriver",
+["key"] = "creature:6706",
 },
 {
 ["zones"] = {
 1418,
 },
-["key"] = "creature:2785",
-["name"] = "Theldurin the Lost",
 ["envelope"] = "!SPOKEN1 seen\naddon=SpokenQuests/3.12.1\nbuild=1.60.1/71037\nlocale=enUS\nnpc=creature:2785\nzones=1418\nname=Theldurin the Lost\nsum=151692811\n",
+["name"] = "Theldurin the Lost",
+["key"] = "creature:2785",
 },
 {
 ["zones"] = {
 1418,
 },
-["key"] = "creature:2910",
-["name"] = "Prospector Ryedol",
 ["envelope"] = "!SPOKEN1 seen\naddon=SpokenQuests/3.12.1\nbuild=1.60.1/71037\nlocale=enUS\nnpc=creature:2910\nzones=1418\nname=Prospector Ryedol\nsum=1863531721\n",
+["name"] = "Prospector Ryedol",
+["key"] = "creature:2910",
 },
 {
 ["zones"] = {
 1418,
 },
-["key"] = "creature:2860",
-["name"] = "Sigrun Ironhew",
 ["envelope"] = "!SPOKEN1 seen\naddon=SpokenQuests/3.12.1\nbuild=1.60.1/71037\nlocale=enUS\nnpc=creature:2860\nzones=1418\nname=Sigrun Ironhew\nsum=1239893933\n",
+["name"] = "Sigrun Ironhew",
+["key"] = "creature:2860",
 },
 {
 ["zones"] = {
 1418,
 },
-["key"] = "gameobject:2868",
-["name"] = "Crumpled Map",
 ["envelope"] = "!SPOKEN1 seen\naddon=SpokenQuests/3.12.1\nbuild=1.60.1/71037\nlocale=enUS\nnpc=gameobject:2868\nzones=1418\nname=Crumpled Map\nsum=2062337193\n",
+["name"] = "Crumpled Map",
+["key"] = "gameobject:2868",
 },
 {
 ["zones"] = {
 1432,
 },
-["key"] = "creature:1572",
-["name"] = "Thorgrum Borrelson",
 ["envelope"] = "!SPOKEN1 seen\naddon=SpokenQuests/3.12.1\nbuild=1.60.1/71037\nlocale=enUS\nnpc=creature:1572\nzones=1432\nname=Thorgrum Borrelson\nsum=100223227\n",
+["name"] = "Thorgrum Borrelson",
+["key"] = "creature:1572",
 },
 {
 ["zones"] = {
 1445,
 },
-["key"] = "creature:4321",
-["name"] = "Baldruc",
 ["envelope"] = "!SPOKEN1 seen\naddon=SpokenQuests/3.12.1\nbuild=1.60.1/71037\nlocale=enUS\nnpc=creature:4321\nzones=1445\nname=Baldruc\nsum=1062413103\n",
+["name"] = "Baldruc",
+["key"] = "creature:4321",
 },
 {
 ["zones"] = {
 1443,
 },
-["key"] = "creature:253139",
-["name"] = "Gorhak",
 ["envelope"] = "!SPOKEN1 seen\naddon=SpokenQuests/3.12.1\nbuild=1.60.1/71037\nlocale=enUS\nnpc=creature:253139\nzones=1443\nname=Gorhak\nsum=650302291\n",
+["name"] = "Gorhak",
+["key"] = "creature:253139",
 },
 {
 ["zones"] = {
 2652,
 },
-["key"] = "creature:253136",
-["name"] = "Orgrul",
 ["envelope"] = "!SPOKEN1 seen\naddon=SpokenQuests/3.12.1\nbuild=1.60.1/71037\nlocale=enUS\nnpc=creature:253136\nzones=2652\nname=Orgrul\nsum=530417960\n",
+["name"] = "Orgrul",
+["key"] = "creature:253136",
 },
 {
 ["zones"] = {
 2652,
 },
-["key"] = "gameobject:577959",
-["name"] = "Shen'dralar Pylon",
 ["envelope"] = "!SPOKEN1 seen\naddon=SpokenQuests/3.12.1\nbuild=1.60.1/71037\nlocale=enUS\nnpc=gameobject:577959\nzones=2652\nname=Shen'dralar Pylon\nsum=548810448\n",
+["name"] = "Shen'dralar Pylon",
+["key"] = "gameobject:577959",
 },
 {
 ["zones"] = {
 2652,
 },
-["key"] = "creature:253471",
-["name"] = "Mordent Evenshade",
 ["envelope"] = "!SPOKEN1 seen\naddon=SpokenQuests/3.12.1\nbuild=1.60.1/71037\nlocale=enUS\nnpc=creature:253471\nzones=2652\nname=Mordent Evenshade\nsum=1027012028\n",
+["name"] = "Mordent Evenshade",
+["key"] = "creature:253471",
 },
 {
 ["zones"] = {
 2652,
 },
-["key"] = "creature:253851",
-["name"] = "Hagiak",
 ["envelope"] = "!SPOKEN1 seen\naddon=SpokenQuests/3.12.1\nbuild=1.60.1/71037\nlocale=enUS\nnpc=creature:253851\nzones=2652\nname=Hagiak\nsum=560139424\n",
+["name"] = "Hagiak",
+["key"] = "creature:253851",
 },
 {
 ["zones"] = {
 1443,
 },
-["key"] = "creature:254357",
-["name"] = "Khan Jehn",
 ["envelope"] = "!SPOKEN1 seen\naddon=SpokenQuests/3.12.1\nbuild=1.60.1/71037\nlocale=enUS\nnpc=creature:254357\nzones=1443\nname=Khan Jehn\nsum=1602066541\n",
+["name"] = "Khan Jehn",
+["key"] = "creature:254357",
 },
 {
 ["zones"] = {
 1453,
 },
-["key"] = "creature:1347",
-["name"] = "Alexandra Bolero",
 ["envelope"] = "!SPOKEN1 seen\naddon=SpokenQuests/3.12.1\nbuild=1.60.1/71037\nlocale=enUS\nnpc=creature:1347\nzones=1453\nname=Alexandra Bolero\nsum=12914813\n",
+["name"] = "Alexandra Bolero",
+["key"] = "creature:1347",
 },
 {
 ["zones"] = {
 1453,
 },
-["key"] = "creature:2708",
-["name"] = "Archmage Malin",
 ["envelope"] = "!SPOKEN1 seen\naddon=SpokenQuests/3.12.1\nbuild=1.60.1/71037\nlocale=enUS\nnpc=creature:2708\nzones=1453\nname=Archmage Malin\nsum=778528138\n",
+["name"] = "Archmage Malin",
+["key"] = "creature:2708",
 },
 {
 ["zones"] = {
 1453,
 },
-["key"] = "creature:5694",
-["name"] = "High Sorcerer Andromath",
 ["envelope"] = "!SPOKEN1 seen\naddon=SpokenQuests/3.12.1\nbuild=1.60.1/71037\nlocale=enUS\nnpc=creature:5694\nzones=1453\nname=High Sorcerer Andromath\nsum=758612907\n",
+["name"] = "High Sorcerer Andromath",
+["key"] = "creature:5694",
 },
 {
 ["zones"] = {
 1453,
 },
-["key"] = "creature:211033",
-["name"] = "Garion Wendell",
 ["envelope"] = "!SPOKEN1 seen\naddon=SpokenQuests/3.12.1\nbuild=1.60.1/71037\nlocale=enUS\nnpc=creature:211033\nzones=1453\nname=Garion Wendell\nsum=2036575625\n",
+["name"] = "Garion Wendell",
+["key"] = "creature:211033",
 },
 {
 ["zones"] = {
 1453,
 },
-["key"] = "creature:1287",
-["name"] = "Marda Weller",
 ["envelope"] = "!SPOKEN1 seen\naddon=SpokenQuests/3.12.1\nbuild=1.60.1/71037\nlocale=enUS\nnpc=creature:1287\nzones=1453\nname=Marda Weller\nsum=2062738954\n",
+["name"] = "Marda Weller",
+["key"] = "creature:1287",
 },
 {
 ["zones"] = {
 1455,
 },
-["key"] = "creature:4258",
-["name"] = "Bengus Deepforge",
 ["envelope"] = "!SPOKEN1 seen\naddon=SpokenQuests/3.12.1\nbuild=1.60.1/71037\nlocale=enUS\nnpc=creature:4258\nzones=1455\nname=Bengus Deepforge\nsum=375590560\n",
+["name"] = "Bengus Deepforge",
+["key"] = "creature:4258",
 },
 {
 ["zones"] = {
 1455,
 },
-["key"] = "creature:5164",
-["name"] = "Grumnus Steelshaper",
 ["envelope"] = "!SPOKEN1 seen\naddon=SpokenQuests/3.12.1\nbuild=1.60.1/71037\nlocale=enUS\nnpc=creature:5164\nzones=1455\nname=Grumnus Steelshaper\nsum=1495317783\n",
+["name"] = "Grumnus Steelshaper",
+["key"] = "creature:5164",
 },
 {
 ["zones"] = {
 1455,
 },
-["key"] = "creature:11146",
-["name"] = "Ironus Coldsteel",
 ["envelope"] = "!SPOKEN1 seen\naddon=SpokenQuests/3.12.1\nbuild=1.60.1/71037\nlocale=enUS\nnpc=creature:11146\nzones=1455\nname=Ironus Coldsteel\nsum=757380120\n",
+["name"] = "Ironus Coldsteel",
+["key"] = "creature:11146",
 },
 {
 ["zones"] = {
 1434,
 },
-["name"] = "Brother Nimetz",
-["key"] = "creature:739",
 ["envelope"] = "!SPOKEN1 seen\naddon=SpokenQuests/3.13.1\nbuild=1.60.1/71139\nlocale=enUS\nnpc=creature:739\nzones=1434\nname=Brother Nimetz\nsum=727428897\n",
+["key"] = "creature:739",
+["name"] = "Brother Nimetz",
 },
 {
 ["zones"] = {
 1434,
 },
-["name"] = "Hemet Nesingwary",
-["key"] = "creature:715",
 ["envelope"] = "!SPOKEN1 seen\naddon=SpokenQuests/3.13.1\nbuild=1.60.1/71139\nlocale=enUS\nnpc=creature:715\nzones=1434\nname=Hemet Nesingwary\nsum=1708466184\n",
+["key"] = "creature:715",
+["name"] = "Hemet Nesingwary",
 },
 {
 ["zones"] = {
 1434,
 },
-["name"] = "\"Shaky\" Phillipe",
-["key"] = "creature:2502",
 ["envelope"] = "!SPOKEN1 seen\naddon=SpokenQuests/3.13.1\nbuild=1.60.1/71139\nlocale=enUS\nnpc=creature:2502\nzones=1434\nname=\"Shaky\" Phillipe\nsum=1245160437\n",
+["key"] = "creature:2502",
+["name"] = "\"Shaky\" Phillipe",
 },
 {
 ["zones"] = {
 1434,
 },
-["name"] = "\"Sea Wolf\" MacKinley",
-["key"] = "creature:2501",
 ["envelope"] = "!SPOKEN1 seen\naddon=SpokenQuests/3.13.1\nbuild=1.60.1/71139\nlocale=enUS\nnpc=creature:2501\nzones=1434\nname=\"Sea Wolf\" MacKinley\nsum=114781095\n",
+["key"] = "creature:2501",
+["name"] = "\"Sea Wolf\" MacKinley",
 },
 {
 ["zones"] = {
 1434,
 },
-["name"] = "Dudd Fizzlescroll",
-["key"] = "creature:260873",
 ["envelope"] = "!SPOKEN1 seen\naddon=SpokenQuests/3.13.1\nbuild=1.60.1/71139\nlocale=enUS\nnpc=creature:260873\nzones=1434\nname=Dudd Fizzlescroll\nsum=1331221317\n",
+["key"] = "creature:260873",
+["name"] = "Dudd Fizzlescroll",
 },
 {
 ["zones"] = {
 1434,
 },
-["name"] = "Drizzlik",
-["key"] = "creature:2495",
 ["envelope"] = "!SPOKEN1 seen\naddon=SpokenQuests/3.13.1\nbuild=1.60.1/71139\nlocale=enUS\nnpc=creature:2495\nzones=1434\nname=Drizzlik\nsum=2114924422\n",
+["key"] = "creature:2495",
+["name"] = "Drizzlik",
 },
 {
 ["zones"] = {
 1434,
 },
-["name"] = "Kebok",
-["key"] = "creature:737",
 ["envelope"] = "!SPOKEN1 seen\naddon=SpokenQuests/3.13.1\nbuild=1.60.1/71139\nlocale=enUS\nnpc=creature:737\nzones=1434\nname=Kebok\nsum=1606087721\n",
+["key"] = "creature:737",
+["name"] = "Kebok",
 },
 {
 ["zones"] = {
 1434,
 },
-["name"] = "Crank Fizzlebub",
-["key"] = "creature:2498",
 ["envelope"] = "!SPOKEN1 seen\naddon=SpokenQuests/3.13.1\nbuild=1.60.1/71139\nlocale=enUS\nnpc=creature:2498\nzones=1434\nname=Crank Fizzlebub\nsum=780311753\n",
+["key"] = "creature:2498",
+["name"] = "Crank Fizzlebub",
 },
 {
 ["zones"] = {
 1434,
 },
-["name"] = "Nixxrax Fillamug",
-["key"] = "creature:2832",
 ["envelope"] = "!SPOKEN1 seen\naddon=SpokenQuests/3.13.1\nbuild=1.60.1/71139\nlocale=enUS\nnpc=creature:2832\nzones=1434\nname=Nixxrax Fillamug\nsum=2074450048\n",
+["key"] = "creature:2832",
+["name"] = "Nixxrax Fillamug",
 },
 {
 ["zones"] = {
 1424,
 },
-["name"] = "Loremaster Dibbs",
-["key"] = "creature:2277",
 ["envelope"] = "!SPOKEN1 seen\naddon=SpokenQuests/3.13.1\nbuild=1.60.1/71139\nlocale=enUS\nnpc=creature:2277\nzones=1424\nname=Loremaster Dibbs\nsum=1631473579\n",
+["key"] = "creature:2277",
+["name"] = "Loremaster Dibbs",
 },
 {
 ["zones"] = {
 1434,
 },
-["name"] = "Spirit Healer",
-["key"] = "creature:6491",
 ["envelope"] = "!SPOKEN1 seen\naddon=SpokenQuests/3.13.1\nbuild=1.60.1/71139\nlocale=enUS\nnpc=creature:6491\nzones=1434\nname=Spirit Healer\nsum=301436041\n",
+["key"] = "creature:6491",
+["name"] = "Spirit Healer",
 },
 {
 ["zones"] = {
 1453,
 },
-["envelope"] = "!SPOKEN1 seen\naddon=SpokenQuests/3.13.1\nbuild=1.60.1/71139\nlocale=enUS\nnpc=creature:5494\nzones=1453\nname=Catherine Leland\nsum=60230906\n",
 ["key"] = "creature:5494",
 ["name"] = "Catherine Leland",
+["envelope"] = "!SPOKEN1 seen\naddon=SpokenQuests/3.13.1\nbuild=1.60.1/71139\nlocale=enUS\nnpc=creature:5494\nzones=1453\nname=Catherine Leland\nsum=60230906\n",
 },
 {
 ["zones"] = {
 1453,
 },
-["key"] = "creature:5492",
-["name"] = "Katherine the Pure",
 ["envelope"] = "!SPOKEN1 seen\naddon=SpokenQuests/3.13.1\nbuild=1.60.1/71139\nlocale=enUS\nnpc=creature:5492\nzones=1453\nname=Katherine the Pure\nsum=440198125\n",
+["name"] = "Katherine the Pure",
+["key"] = "creature:5492",
 },
 {
 ["zones"] = {
 2548,
 },
-["key"] = "creature:260070",
-["name"] = "Bertrand Ironbrow",
 ["envelope"] = "!SPOKEN1 seen\naddon=SpokenQuests/3.13.1\nbuild=1.60.1/71139\nlocale=enUS\nnpc=creature:260070\nzones=2548\nname=Bertrand Ironbrow\nsum=1435407875\n",
+["name"] = "Bertrand Ironbrow",
+["key"] = "creature:260070",
 },
 {
 ["zones"] = {
 2548,
 },
-["key"] = "creature:259863",
-["name"] = "Cassandra Wheeler",
 ["envelope"] = "!SPOKEN1 seen\naddon=SpokenQuests/3.13.1\nbuild=1.60.1/71139\nlocale=enUS\nnpc=creature:259863\nzones=2548\nname=Cassandra Wheeler\nsum=979684679\n",
+["name"] = "Cassandra Wheeler",
+["key"] = "creature:259863",
 },
 {
 ["zones"] = {
 2548,
 },
-["key"] = "creature:262031",
-["name"] = "Sister Rowland",
 ["envelope"] = "!SPOKEN1 seen\naddon=SpokenQuests/3.13.1\nbuild=1.60.1/71139\nlocale=enUS\nnpc=creature:262031\nzones=2548\nname=Sister Rowland\nsum=1534667636\n",
+["name"] = "Sister Rowland",
+["key"] = "creature:262031",
 },
 {
 ["zones"] = {
 2548,
 },
-["key"] = "creature:272437",
-["name"] = "Marla Bell",
 ["envelope"] = "!SPOKEN1 seen\naddon=SpokenQuests/3.13.1\nbuild=1.60.1/71139\nlocale=enUS\nnpc=creature:272437\nzones=2548\nname=Marla Bell\nsum=1372909462\n",
+["name"] = "Marla Bell",
+["key"] = "creature:272437",
 },
 {
 ["zones"] = {
 2548,
 },
-["key"] = "gameobject:645166",
-["name"] = "WANTED!",
 ["envelope"] = "!SPOKEN1 seen\naddon=SpokenQuests/3.13.1\nbuild=1.60.1/71139\nlocale=enUS\nnpc=gameobject:645166\nzones=2548\nname=WANTED!\nsum=2011777738\n",
-},
-{
-["zones"] = {
-2548,
-},
-["key"] = "gameobject:707245",
-["name"] = "Wanted",
-["envelope"] = "!SPOKEN1 seen\naddon=SpokenQuests/3.13.1\nbuild=1.60.1/71139\nlocale=enUS\nnpc=gameobject:707245\nzones=2548\nname=Wanted\nsum=1010464411\n",
-},
-{
-["zones"] = {
-2548,
-},
-["key"] = "creature:257558",
-["name"] = "Demar Brant",
-["envelope"] = "!SPOKEN1 seen\naddon=SpokenQuests/3.13.1\nbuild=1.60.1/71139\nlocale=enUS\nnpc=creature:257558\nzones=2548\nname=Demar Brant\nsum=586904110\n",
-},
-{
-["zones"] = {
-2548,
-},
-["key"] = "creature:257591",
-["name"] = "Ashe Amberhall",
-["envelope"] = "!SPOKEN1 seen\naddon=SpokenQuests/3.13.1\nbuild=1.60.1/71139\nlocale=enUS\nnpc=creature:257591\nzones=2548\nname=Ashe Amberhall\nsum=775462503\n",
-},
-{
-["zones"] = {
-2548,
-},
-["key"] = "creature:260080",
-["name"] = "Ember Bladewhisper",
-["envelope"] = "!SPOKEN1 seen\naddon=SpokenQuests/3.13.1\nbuild=1.60.1/71139\nlocale=enUS\nnpc=creature:260080\nzones=2548\nname=Ember Bladewhisper\nsum=245395798\n",
-},
-{
-["zones"] = {
-2548,
-},
-["key"] = "creature:258317",
-["name"] = "Benjy Wheeler",
-["envelope"] = "!SPOKEN1 seen\naddon=SpokenQuests/3.13.1\nbuild=1.60.1/71139\nlocale=enUS\nnpc=creature:258317\nzones=2548\nname=Benjy Wheeler\nsum=2047658383\n",
-},
-{
-["zones"] = {
-2548,
-},
-["key"] = "creature:259352",
-["name"] = "Watcher Cornelius",
-["envelope"] = "!SPOKEN1 seen\naddon=SpokenQuests/3.13.1\nbuild=1.60.1/71139\nlocale=enUS\nnpc=creature:259352\nzones=2548\nname=Watcher Cornelius\nsum=79870317\n",
-},
-{
-["zones"] = {
-2548,
-},
-["key"] = "creature:263316",
-["name"] = "Picked Carcass",
-["envelope"] = "!SPOKEN1 seen\naddon=SpokenQuests/3.13.1\nbuild=1.60.1/71139\nlocale=enUS\nnpc=creature:263316\nzones=2548\nname=Picked Carcass\nsum=972151865\n",
-},
-{
-["zones"] = {
-2548,
-},
-["key"] = "creature:263367",
-["name"] = "Sleebo Fizzlespout",
-["envelope"] = "!SPOKEN1 seen\naddon=SpokenQuests/3.13.1\nbuild=1.60.1/71139\nlocale=enUS\nnpc=creature:263367\nzones=2548\nname=Sleebo Fizzlespout\nsum=1784422511\n",
-},
-{
-["zones"] = {
-2548,
-},
-["key"] = "creature:255897",
-["name"] = "Friz Frazzlespark",
-["envelope"] = "!SPOKEN1 seen\naddon=SpokenQuests/3.13.1\nbuild=1.60.1/71139\nlocale=enUS\nnpc=creature:255897\nzones=2548\nname=Friz Frazzlespark\nsum=1737671764\n",
-},
-{
-["zones"] = {
-2548,
-},
-["key"] = "gameobject:628948",
 ["name"] = "WANTED!",
+["key"] = "gameobject:645166",
+},
+{
+["zones"] = {
+2548,
+},
+["envelope"] = "!SPOKEN1 seen\naddon=SpokenQuests/3.13.1\nbuild=1.60.1/71139\nlocale=enUS\nnpc=gameobject:707245\nzones=2548\nname=Wanted\nsum=1010464411\n",
+["name"] = "Wanted",
+["key"] = "gameobject:707245",
+},
+{
+["zones"] = {
+2548,
+},
+["envelope"] = "!SPOKEN1 seen\naddon=SpokenQuests/3.13.1\nbuild=1.60.1/71139\nlocale=enUS\nnpc=creature:257558\nzones=2548\nname=Demar Brant\nsum=586904110\n",
+["name"] = "Demar Brant",
+["key"] = "creature:257558",
+},
+{
+["zones"] = {
+2548,
+},
+["envelope"] = "!SPOKEN1 seen\naddon=SpokenQuests/3.13.1\nbuild=1.60.1/71139\nlocale=enUS\nnpc=creature:257591\nzones=2548\nname=Ashe Amberhall\nsum=775462503\n",
+["name"] = "Ashe Amberhall",
+["key"] = "creature:257591",
+},
+{
+["zones"] = {
+2548,
+},
+["envelope"] = "!SPOKEN1 seen\naddon=SpokenQuests/3.13.1\nbuild=1.60.1/71139\nlocale=enUS\nnpc=creature:260080\nzones=2548\nname=Ember Bladewhisper\nsum=245395798\n",
+["name"] = "Ember Bladewhisper",
+["key"] = "creature:260080",
+},
+{
+["zones"] = {
+2548,
+},
+["envelope"] = "!SPOKEN1 seen\naddon=SpokenQuests/3.13.1\nbuild=1.60.1/71139\nlocale=enUS\nnpc=creature:258317\nzones=2548\nname=Benjy Wheeler\nsum=2047658383\n",
+["name"] = "Benjy Wheeler",
+["key"] = "creature:258317",
+},
+{
+["zones"] = {
+2548,
+},
+["envelope"] = "!SPOKEN1 seen\naddon=SpokenQuests/3.13.1\nbuild=1.60.1/71139\nlocale=enUS\nnpc=creature:259352\nzones=2548\nname=Watcher Cornelius\nsum=79870317\n",
+["name"] = "Watcher Cornelius",
+["key"] = "creature:259352",
+},
+{
+["zones"] = {
+2548,
+},
+["envelope"] = "!SPOKEN1 seen\naddon=SpokenQuests/3.13.1\nbuild=1.60.1/71139\nlocale=enUS\nnpc=creature:263316\nzones=2548\nname=Picked Carcass\nsum=972151865\n",
+["name"] = "Picked Carcass",
+["key"] = "creature:263316",
+},
+{
+["zones"] = {
+2548,
+},
+["envelope"] = "!SPOKEN1 seen\naddon=SpokenQuests/3.13.1\nbuild=1.60.1/71139\nlocale=enUS\nnpc=creature:263367\nzones=2548\nname=Sleebo Fizzlespout\nsum=1784422511\n",
+["name"] = "Sleebo Fizzlespout",
+["key"] = "creature:263367",
+},
+{
+["zones"] = {
+2548,
+},
+["envelope"] = "!SPOKEN1 seen\naddon=SpokenQuests/3.13.1\nbuild=1.60.1/71139\nlocale=enUS\nnpc=creature:255897\nzones=2548\nname=Friz Frazzlespark\nsum=1737671764\n",
+["name"] = "Friz Frazzlespark",
+["key"] = "creature:255897",
+},
+{
+["zones"] = {
+2548,
+},
 ["envelope"] = "!SPOKEN1 seen\naddon=SpokenQuests/3.13.1\nbuild=1.60.1/71139\nlocale=enUS\nnpc=gameobject:628948\nzones=2548\nname=WANTED!\nsum=20237298\n",
+["name"] = "WANTED!",
+["key"] = "gameobject:628948",
 },
 {
 ["zones"] = {
 2548,
 },
-["key"] = "creature:259962",
-["name"] = "Fimbo Greasemitz",
 ["envelope"] = "!SPOKEN1 seen\naddon=SpokenQuests/3.13.1\nbuild=1.60.1/71139\nlocale=enUS\nnpc=creature:259962\nzones=2548\nname=Fimbo Greasemitz\nsum=1960391748\n",
+["name"] = "Fimbo Greasemitz",
+["key"] = "creature:259962",
 },
 {
 ["zones"] = {
 2548,
 },
-["key"] = "creature:259961",
-["name"] = "Wharfmaster Whizzbuzz",
 ["envelope"] = "!SPOKEN1 seen\naddon=SpokenQuests/3.13.1\nbuild=1.60.1/71139\nlocale=enUS\nnpc=creature:259961\nzones=2548\nname=Wharfmaster Whizzbuzz\nsum=1057713078\n",
+["name"] = "Wharfmaster Whizzbuzz",
+["key"] = "creature:259961",
 },
 {
 ["zones"] = {
 2548,
 },
-["key"] = "creature:260540",
-["name"] = "Jasper Geartoggle",
 ["envelope"] = "!SPOKEN1 seen\naddon=SpokenQuests/3.13.1\nbuild=1.60.1/71139\nlocale=enUS\nnpc=creature:260540\nzones=2548\nname=Jasper Geartoggle\nsum=200832174\n",
+["name"] = "Jasper Geartoggle",
+["key"] = "creature:260540",
 },
 {
 ["zones"] = {
 2548,
 },
-["key"] = "gameobject:629761",
-["name"] = "Painted Hide",
 ["envelope"] = "!SPOKEN1 seen\naddon=SpokenQuests/3.13.1\nbuild=1.60.1/71139\nlocale=enUS\nnpc=gameobject:629761\nzones=2548\nname=Painted Hide\nsum=671188721\n",
+["name"] = "Painted Hide",
+["key"] = "gameobject:629761",
 },
 {
 ["zones"] = {
 2548,
 },
-["key"] = "creature:260231",
-["name"] = "Argo Brinewhistle",
 ["envelope"] = "!SPOKEN1 seen\naddon=SpokenQuests/3.13.1\nbuild=1.60.1/71139\nlocale=enUS\nnpc=creature:260231\nzones=2548\nname=Argo Brinewhistle\nsum=816108597\n",
+["name"] = "Argo Brinewhistle",
+["key"] = "creature:260231",
 },
 {
 ["zones"] = {
 1455,
 },
-["envelope"] = "!SPOKEN1 seen\naddon=SpokenQuests/3.13.1\nbuild=1.60.1/71139\nlocale=enUS\nnpc=creature:2916\nzones=1455\nname=Historian Karnik\nsum=2057485846\n",
 ["name"] = "Historian Karnik",
 ["key"] = "creature:2916",
+["envelope"] = "!SPOKEN1 seen\naddon=SpokenQuests/3.13.1\nbuild=1.60.1/71139\nlocale=enUS\nnpc=creature:2916\nzones=1455\nname=Historian Karnik\nsum=2057485846\n",
 },
 {
 ["zones"] = {
 1453,
 },
-["envelope"] = "!SPOKEN1 seen\naddon=SpokenQuests/3.13.1\nbuild=1.60.1/71139\nlocale=enUS\nnpc=creature:5512\nzones=1453\nname=Kaita Deepforge\nsum=1704849095\n",
 ["name"] = "Kaita Deepforge",
 ["key"] = "creature:5512",
+["envelope"] = "!SPOKEN1 seen\naddon=SpokenQuests/3.13.1\nbuild=1.60.1/71139\nlocale=enUS\nnpc=creature:5512\nzones=1453\nname=Kaita Deepforge\nsum=1704849095\n",
 },
 {
 ["zones"] = {
 1453,
 },
-["name"] = "Gelman Stonehand",
-["key"] = "creature:5513",
 ["envelope"] = "!SPOKEN1 seen\naddon=SpokenQuests/3.13.1\nbuild=1.60.1/71139\nlocale=enUS\nnpc=creature:5513\nzones=1453\nname=Gelman Stonehand\nsum=1771102784\n",
+["key"] = "creature:5513",
+["name"] = "Gelman Stonehand",
 },
 {
 ["zones"] = {
 1455,
 },
-["name"] = "Prospector Stormpike",
-["key"] = "creature:1356",
 ["envelope"] = "!SPOKEN1 seen\naddon=SpokenQuests/3.13.1\nbuild=1.60.1/71139\nlocale=enUS\nnpc=creature:1356\nzones=1455\nname=Prospector Stormpike\nsum=1825175445\n",
+["key"] = "creature:1356",
+["name"] = "Prospector Stormpike",
 },
 {
 ["zones"] = {
 1455,
 },
-["name"] = "Krom Stoutarm",
-["key"] = "creature:6294",
 ["envelope"] = "!SPOKEN1 seen\naddon=SpokenQuests/3.13.1\nbuild=1.60.1/71139\nlocale=enUS\nnpc=creature:6294\nzones=1455\nname=Krom Stoutarm\nsum=1988870985\n",
+["key"] = "creature:6294",
+["name"] = "Krom Stoutarm",
 },
 {
 ["zones"] = {
 1432,
 },
-["name"] = "Ghak Healtouch",
-["key"] = "creature:1470",
 ["envelope"] = "!SPOKEN1 seen\naddon=SpokenQuests/3.13.1\nbuild=1.60.1/71139\nlocale=enUS\nnpc=creature:1470\nzones=1432\nname=Ghak Healtouch\nsum=357697759\n",
+["key"] = "creature:1470",
+["name"] = "Ghak Healtouch",
 },
 {
 ["zones"] = {
 1432,
 },
-["name"] = "Prospector Ironband",
-["key"] = "creature:1344",
 ["envelope"] = "!SPOKEN1 seen\naddon=SpokenQuests/3.13.1\nbuild=1.60.1/71139\nlocale=enUS\nnpc=creature:1344\nzones=1432\nname=Prospector Ironband\nsum=1757743929\n",
+["key"] = "creature:1344",
+["name"] = "Prospector Ironband",
 },
 {
 ["zones"] = {
 1418,
 },
-["name"] = "Battered Dwarven Skeleton",
-["key"] = "gameobject:2875",
 ["envelope"] = "!SPOKEN1 seen\naddon=SpokenQuests/3.13.1\nbuild=1.60.1/71139\nlocale=enUS\nnpc=gameobject:2875\nzones=1418\nname=Battered Dwarven Skeleton\nsum=1802903356\n",
+["key"] = "gameobject:2875",
+["name"] = "Battered Dwarven Skeleton",
 },
 {
 ["zones"] = {
 1418,
 },
-["name"] = "Rigglefuzz",
-["key"] = "creature:2817",
 ["envelope"] = "!SPOKEN1 seen\naddon=SpokenQuests/3.13.1\nbuild=1.60.1/71139\nlocale=enUS\nnpc=creature:2817\nzones=1418\nname=Rigglefuzz\nsum=1869729116\n",
+["key"] = "creature:2817",
+["name"] = "Rigglefuzz",
+},
+{
+["zones"] = {
+2548,
+},
+["envelope"] = "!SPOKEN1 seen\naddon=SpokenQuests/3.13.2\nbuild=1.60.1/71139\nlocale=enUS\nnpc=creature:257595\nzones=2548\nname=Barracks Master Harlan\nsum=1439324710\n",
+["name"] = "Barracks Master Harlan",
+["key"] = "creature:257595",
+},
+{
+["zones"] = {
+2548,
+},
+["envelope"] = "!SPOKEN1 seen\naddon=SpokenQuests/3.13.2\nbuild=1.60.1/71139\nlocale=enUS\nnpc=creature:257087\nzones=2548\nname=Gretchen Mayberry\nsum=1064542590\n",
+["name"] = "Gretchen Mayberry",
+["key"] = "creature:257087",
+},
+{
+["zones"] = {
+1455,
+},
+["envelope"] = "!SPOKEN1 seen\naddon=SpokenQuests/3.13.2\nbuild=1.60.1/71139\nlocale=enUS\nnpc=creature:6826\nzones=1455\nname=Talvash del Kissel\nsum=470257860\n",
+["name"] = "Talvash del Kissel",
+["key"] = "creature:6826",
+},
+{
+["zones"] = {
+1455,
+},
+["envelope"] = "!SPOKEN1 seen\naddon=SpokenQuests/3.13.2\nbuild=1.60.1/71139\nlocale=enUS\nnpc=creature:5387\nzones=1455\nname=High Explorer Magellas\nsum=1065395313\n",
+["name"] = "High Explorer Magellas",
+["key"] = "creature:5387",
+},
+{
+["zones"] = {
+1455,
+},
+["envelope"] = "!SPOKEN1 seen\naddon=SpokenQuests/3.13.2\nbuild=1.60.1/71139\nlocale=enUS\nnpc=creature:2918\nzones=1455\nname=Advisor Belgrum\nsum=602152931\n",
+["name"] = "Advisor Belgrum",
+["key"] = "creature:2918",
+},
+{
+["zones"] = {
+1455,
+},
+["envelope"] = "!SPOKEN1 seen\naddon=SpokenQuests/3.13.2\nbuild=1.60.1/71139\nlocale=enUS\nnpc=creature:7292\nzones=1455\nname=Dinita Stonemantle\nsum=1366746703\n",
+["name"] = "Dinita Stonemantle",
+["key"] = "creature:7292",
+},
+{
+["zones"] = {
+1455,
+},
+["envelope"] = "!SPOKEN1 seen\naddon=SpokenQuests/3.13.2\nbuild=1.60.1/71139\nlocale=enUS\nnpc=creature:5595\nzones=1455\nname=Ironforge Guard\nsum=819357816\n",
+["name"] = "Ironforge Guard",
+["key"] = "creature:5595",
+},
+{
+["zones"] = {
+1455,
+},
+["envelope"] = "!SPOKEN1 seen\naddon=SpokenQuests/3.13.2\nbuild=1.60.1/71139\nlocale=enUS\nnpc=creature:5144\nzones=1455\nname=Bink\nsum=532622799\n",
+["name"] = "Bink",
+["key"] = "creature:5144",
+},
+{
+["zones"] = {
+1455,
+},
+["envelope"] = "!SPOKEN1 seen\naddon=SpokenQuests/3.13.2\nbuild=1.60.1/71139\nlocale=enUS\nnpc=creature:5149\nzones=1455\nname=Brandur Ironhammer\nsum=662636817\n",
+["name"] = "Brandur Ironhammer",
+["key"] = "creature:5149",
+},
+{
+["zones"] = {
+2548,
+},
+["name"] = "Halligan Turner",
+["key"] = "creature:256438",
+["envelope"] = "!SPOKEN1 seen\naddon=SpokenQuests/3.13.2\nbuild=1.60.1/71139\nlocale=enUS\nnpc=creature:256438\nzones=2548\nname=Halligan Turner\nsum=962981400\n",
+},
+{
+["zones"] = {
+2548,
+},
+["name"] = "Gelinda Coppergleam",
+["key"] = "creature:262399",
+["envelope"] = "!SPOKEN1 seen\naddon=SpokenQuests/3.13.2\nbuild=1.60.1/71139\nlocale=enUS\nnpc=creature:262399\nzones=2548\nname=Gelinda Coppergleam\nsum=199535302\n",
+},
+{
+["zones"] = {
+2548,
+},
+["name"] = "Cedric Dalton",
+["key"] = "creature:259353",
+["envelope"] = "!SPOKEN1 seen\naddon=SpokenQuests/3.13.2\nbuild=1.60.1/71139\nlocale=enUS\nnpc=creature:259353\nzones=2548\nname=Cedric Dalton\nsum=1258394644\n",
+},
+{
+["zones"] = {
+2548,
+},
+["name"] = "Tessa Dawnbright",
+["key"] = "creature:263089",
+["envelope"] = "!SPOKEN1 seen\naddon=SpokenQuests/3.13.2\nbuild=1.60.1/71139\nlocale=enUS\nnpc=creature:263089\nzones=2548\nname=Tessa Dawnbright\nsum=250296414\n",
+},
+{
+["zones"] = {
+2548,
+},
+["envelope"] = "!SPOKEN1 seen\naddon=SpokenQuests/3.13.2\nbuild=1.60.1/71139\nlocale=enUS\nnpc=creature:258697\nzones=2548\nname=Farmer Elbrim\nsum=676373273\n",
+["name"] = "Farmer Elbrim",
+["key"] = "creature:258697",
+},
+{
+["zones"] = {
+2548,
+},
+["envelope"] = "!SPOKEN1 seen\naddon=SpokenQuests/3.13.2\nbuild=1.60.1/71139\nlocale=enUS\nnpc=creature:270545\nzones=2548\nname=Kenneth \"Kirby\" Millstead\nsum=1359529165\n",
+["name"] = "Kenneth \"Kirby\" Millstead",
+["key"] = "creature:270545",
+},
+{
+["zones"] = {
+2548,
+},
+["envelope"] = "!SPOKEN1 seen\naddon=SpokenQuests/3.13.2\nbuild=1.60.1/71139\nlocale=enUS\nnpc=creature:263120\nzones=2548\nname=Gray Dawnbright\nsum=1375069208\n",
+["name"] = "Gray Dawnbright",
+["key"] = "creature:263120",
+},
+{
+["zones"] = {
+2548,
+},
+["envelope"] = "!SPOKEN1 seen\naddon=SpokenQuests/3.13.2\nbuild=1.60.1/71139\nlocale=enUS\nnpc=creature:255894\nzones=2548\nname=Innkeeper Zizplink\nsum=845676521\n",
+["name"] = "Innkeeper Zizplink",
+["key"] = "creature:255894",
+},
+{
+["zones"] = {
+2548,
+},
+["envelope"] = "!SPOKEN1 seen\naddon=SpokenQuests/3.13.2\nbuild=1.60.1/71139\nlocale=enUS\nnpc=creature:260566\nzones=2548\nname=Fizzix Boomshot\nsum=1364079295\n",
+["name"] = "Fizzix Boomshot",
+["key"] = "creature:260566",
+},
+{
+["zones"] = {
+2548,
+},
+["envelope"] = "!SPOKEN1 seen\naddon=SpokenQuests/3.13.2\nbuild=1.60.1/71139\nlocale=enUS\nnpc=creature:260487\nzones=2548\nname=Gritta Chumwater\nsum=1666093330\n",
+["name"] = "Gritta Chumwater",
+["key"] = "creature:260487",
+},
+{
+["zones"] = {
+2548,
+},
+["envelope"] = "!SPOKEN1 seen\naddon=SpokenQuests/3.13.2\nbuild=1.60.1/71139\nlocale=enUS\nnpc=creature:259057\nzones=2548\nname=Dunston Willis\nsum=1849185647\n",
+["name"] = "Dunston Willis",
+["key"] = "creature:259057",
+},
+{
+["zones"] = {
+2548,
+},
+["envelope"] = "!SPOKEN1 seen\naddon=SpokenQuests/3.13.2\nbuild=1.60.1/71139\nlocale=enUS\nnpc=creature:263613\nzones=2548\nname=Brother Lowley\nsum=1125747012\n",
+["name"] = "Brother Lowley",
+["key"] = "creature:263613",
+},
+{
+["zones"] = {
+2548,
+},
+["envelope"] = "!SPOKEN1 seen\naddon=SpokenQuests/3.13.2\nbuild=1.60.1/71139\nlocale=enUS\nnpc=creature:260390\nzones=2548\nname=Captain Bentcoin\nsum=32085713\n",
+["name"] = "Captain Bentcoin",
+["key"] = "creature:260390",
+},
+{
+["zones"] = {
+2548,
+},
+["envelope"] = "!SPOKEN1 seen\naddon=SpokenQuests/3.13.2\nbuild=1.60.1/71139\nlocale=enUS\nnpc=creature:260391\nzones=2548\nname=Captain Haynes\nsum=1310207371\n",
+["name"] = "Captain Haynes",
+["key"] = "creature:260391",
+},
+{
+["zones"] = {
+1455,
+},
+["name"] = "Tymor",
+["key"] = "creature:8507",
+["envelope"] = "!SPOKEN1 seen\naddon=SpokenQuests/3.13.2\nbuild=1.60.1/71139\nlocale=enUS\nnpc=creature:8507\nzones=1455\nname=Tymor\nsum=985553355\n",
+},
+{
+["zones"] = {
+2548,
+},
+["name"] = "Sergeant Riftan",
+["key"] = "creature:258023",
+["envelope"] = "!SPOKEN1 seen\naddon=SpokenQuests/3.13.2\nbuild=1.60.1/71139\nlocale=enUS\nnpc=creature:258023\nzones=2548\nname=Sergeant Riftan\nsum=198000990\n",
+},
+{
+["zones"] = {
+2548,
+},
+["name"] = "Alphonse Dumas",
+["key"] = "creature:259250",
+["envelope"] = "!SPOKEN1 seen\naddon=SpokenQuests/3.13.2\nbuild=1.60.1/71139\nlocale=enUS\nnpc=creature:259250\nzones=2548\nname=Alphonse Dumas\nsum=1055498541\n",
+},
+{
+["zones"] = {
+2548,
+},
+["name"] = "Melanie Sable",
+["key"] = "creature:259287",
+["envelope"] = "!SPOKEN1 seen\naddon=SpokenQuests/3.13.2\nbuild=1.60.1/71139\nlocale=enUS\nnpc=creature:259287\nzones=2548\nname=Melanie Sable\nsum=1062427937\n",
+},
+{
+["zones"] = {
+1416,
+},
+["name"] = "Arille Azuregaze",
+["key"] = "creature:29049",
+["envelope"] = "!SPOKEN1 seen\naddon=SpokenQuests/3.13.2\nbuild=1.60.1/71139\nlocale=enUS\nnpc=creature:29049\nzones=1416\nname=Arille Azuregaze\nsum=1614231915\n",
+},
+{
+["zones"] = {
+1416,
+},
+["name"] = "Ranath Nightstride",
+["key"] = "creature:268425",
+["envelope"] = "!SPOKEN1 seen\naddon=SpokenQuests/3.13.2\nbuild=1.60.1/71139\nlocale=enUS\nnpc=creature:268425\nzones=1416\nname=Ranath Nightstride\nsum=230818554\n",
+},
+{
+["zones"] = {
+1424,
+},
+["name"] = "Tom \"Half-fish\" Wilson",
+["key"] = "creature:254078",
+["envelope"] = "!SPOKEN1 seen\naddon=SpokenQuests/3.13.2\nbuild=1.60.1/71139\nlocale=enUS\nnpc=creature:254078\nzones=1424\nname=Tom \"Half-fish\" Wilson\nsum=1920070765\n",
+},
+{
+["zones"] = {
+1431,
+},
+["envelope"] = "!SPOKEN1 seen\naddon=SpokenQuests/3.13.2\nbuild=1.60.1/71139\nlocale=enUS\nnpc=creature:2409\nzones=1431\nname=Felicia Maline\nsum=179834112\n",
+["key"] = "creature:2409",
+["name"] = "Felicia Maline",
+},
+{
+["zones"] = {
+1434,
+},
+["envelope"] = "!SPOKEN1 seen\naddon=SpokenQuests/3.13.2\nbuild=1.60.1/71139\nlocale=enUS\nnpc=gameobject:630887\nzones=1434\nname=Venture Co. Ledger\nsum=448563524\n",
+["key"] = "gameobject:630887",
+["name"] = "Venture Co. Ledger",
+},
+{
+["zones"] = {
+1431,
+},
+["envelope"] = "!SPOKEN1 seen\naddon=SpokenQuests/3.13.2\nbuild=1.60.1/71139\nlocale=enUS\nnpc=creature:5464\nzones=1431\nname=Watchmaster Sorigal\nsum=857909503\n",
+["key"] = "creature:5464",
+["name"] = "Watchmaster Sorigal",
+},
+{
+["zones"] = {
+1419,
+},
+["envelope"] = "!SPOKEN1 seen\naddon=SpokenQuests/3.13.2\nbuild=1.60.1/71139\nlocale=enUS\nnpc=creature:5393\nzones=1419\nname=Quartermaster Lungertz\nsum=1790236887\n",
+["key"] = "creature:5393",
+["name"] = "Quartermaster Lungertz",
+},
+{
+["zones"] = {
+1419,
+},
+["envelope"] = "!SPOKEN1 seen\naddon=SpokenQuests/3.13.2\nbuild=1.60.1/71139\nlocale=enUS\nnpc=creature:8609\nzones=1419\nname=Alexandra Constantine\nsum=599386022\n",
+["key"] = "creature:8609",
+["name"] = "Alexandra Constantine",
+},
+{
+["zones"] = {
+1434,
+},
+["envelope"] = "!SPOKEN1 seen\naddon=SpokenQuests/3.13.2\nbuild=1.60.1/71139\nlocale=enUS\nnpc=creature:3945\nzones=1434\nname=Caravaneer Ruzzgot\nsum=560097795\n",
+["key"] = "creature:3945",
+["name"] = "Caravaneer Ruzzgot",
+},
+{
+["zones"] = {
+1434,
+},
+["envelope"] = "!SPOKEN1 seen\naddon=SpokenQuests/3.13.2\nbuild=1.60.1/71139\nlocale=enUS\nnpc=creature:2493\nzones=1434\nname=Dizzy One-Eye\nsum=605182199\n",
+["key"] = "creature:2493",
+["name"] = "Dizzy One-Eye",
+},
+{
+["zones"] = {
+1434,
+},
+["key"] = "creature:1449",
+["name"] = "Witch Doctor Unbagwa",
+["envelope"] = "!SPOKEN1 seen\naddon=SpokenQuests/3.13.2\nbuild=1.60.1/71139\nlocale=enUS\nnpc=creature:1449\nzones=1434\nname=Witch Doctor Unbagwa\nsum=1942608925\n",
+},
+{
+["zones"] = {
+1434,
+},
+["key"] = "creature:227853",
+["name"] = "Pix Xizzix",
+["envelope"] = "!SPOKEN1 seen\naddon=SpokenQuests/3.13.2\nbuild=1.60.1/71139\nlocale=enUS\nnpc=creature:227853\nzones=1434\nname=Pix Xizzix\nsum=1445217171\n",
+},
+{
+["zones"] = {
+1434,
+},
+["key"] = "creature:2494",
+["name"] = "Privateer Bloads",
+["envelope"] = "!SPOKEN1 seen\naddon=SpokenQuests/3.13.2\nbuild=1.60.1/71139\nlocale=enUS\nnpc=creature:2494\nzones=1434\nname=Privateer Bloads\nsum=728585826\n",
+},
+{
+["zones"] = {
+1434,
+},
+["key"] = "creature:2486",
+["name"] = "Fin Fizracket",
+["envelope"] = "!SPOKEN1 seen\naddon=SpokenQuests/3.13.2\nbuild=1.60.1/71139\nlocale=enUS\nnpc=creature:2486\nzones=1434\nname=Fin Fizracket\nsum=1709341567\n",
+},
+{
+["zones"] = {
+1434,
+},
+["key"] = "creature:2834",
+["name"] = "Myizz Luckycatch",
+["envelope"] = "!SPOKEN1 seen\naddon=SpokenQuests/3.13.2\nbuild=1.60.1/71139\nlocale=enUS\nnpc=creature:2834\nzones=1434\nname=Myizz Luckycatch\nsum=40633441\n",
+},
+{
+["zones"] = {
+1453,
+},
+["key"] = "creature:928",
+["name"] = "Lord Grayson Shadowbreaker",
+["envelope"] = "!SPOKEN1 seen\naddon=SpokenQuests/3.13.2\nbuild=1.60.1/71139\nlocale=enUS\nnpc=creature:928\nzones=1453\nname=Lord Grayson Shadowbreaker\nsum=1684948471\n",
+},
+{
+["zones"] = {
+1445,
+},
+["key"] = "creature:2616",
+["name"] = "Privateer Groy",
+["envelope"] = "!SPOKEN1 seen\naddon=SpokenQuests/3.13.2\nbuild=1.60.1/71139\nlocale=enUS\nnpc=creature:2616\nzones=1445\nname=Privateer Groy\nsum=1979748261\n",
+},
+{
+["zones"] = {
+1445,
+},
+["key"] = "creature:6546",
+["name"] = "Tabetha",
+["envelope"] = "!SPOKEN1 seen\naddon=SpokenQuests/3.13.2\nbuild=1.60.1/71139\nlocale=enUS\nnpc=creature:6546\nzones=1445\nname=Tabetha\nsum=1151106596\n",
+},
+{
+["zones"] = {
+1445,
+},
+["key"] = "creature:12919",
+["name"] = "Nat Pagle",
+["envelope"] = "!SPOKEN1 seen\naddon=SpokenQuests/3.13.2\nbuild=1.60.1/71139\nlocale=enUS\nnpc=creature:12919\nzones=1445\nname=Nat Pagle\nsum=109806624\n",
+},
+{
+["zones"] = {
+1434,
+},
+["envelope"] = "!SPOKEN1 seen\naddon=SpokenQuests/3.13.2\nbuild=1.60.1/71139\nlocale=enUS\nnpc=creature:2487\nzones=1434\nname=Fleet Master Seahorn\nsum=100433409\n",
+["name"] = "Fleet Master Seahorn",
+["key"] = "creature:2487",
+},
+{
+["zones"] = {
+1444,
+},
+["envelope"] = "!SPOKEN1 seen\naddon=SpokenQuests/3.13.2\nbuild=1.60.1/71139\nlocale=enUS\nnpc=creature:8612\nzones=1444\nname=Screecher Spirit\nsum=1112351680\n",
+["name"] = "Screecher Spirit",
+["key"] = "creature:8612",
+},
+{
+["zones"] = {
+1444,
+},
+["envelope"] = "!SPOKEN1 seen\naddon=SpokenQuests/3.13.2\nbuild=1.60.1/71139\nlocale=enUS\nnpc=creature:8019\nzones=1444\nname=Fyldren Moonfeather\nsum=76699468\n",
+["name"] = "Fyldren Moonfeather",
+["key"] = "creature:8019",
+},
+{
+["zones"] = {
+1453,
+},
+["name"] = "Hank the Hammer",
+["key"] = "creature:7798",
+["envelope"] = "!SPOKEN1 seen\naddon=SpokenQuests/3.13.2\nbuild=1.60.1/71139\nlocale=enUS\nnpc=creature:7798\nzones=1453\nname=Hank the Hammer\nsum=562250169\n",
+},
+{
+["zones"] = {
+1434,
+},
+["name"] = "McGavan",
+["key"] = "creature:7794",
+["envelope"] = "!SPOKEN1 seen\naddon=SpokenQuests/3.13.2\nbuild=1.60.1/71139\nlocale=enUS\nnpc=creature:7794\nzones=1434\nname=McGavan\nsum=1134221092\n",
+},
+{
+["zones"] = {
+1434,
+},
+["name"] = "Brikk Keencraft",
+["key"] = "creature:2836",
+["envelope"] = "!SPOKEN1 seen\naddon=SpokenQuests/3.13.2\nbuild=1.60.1/71139\nlocale=enUS\nnpc=creature:2836\nzones=1434\nname=Brikk Keencraft\nsum=1437892706\n",
+},
+{
+["zones"] = {
+1434,
+},
+["name"] = "Deeg",
+["key"] = "creature:2488",
+["envelope"] = "!SPOKEN1 seen\naddon=SpokenQuests/3.13.2\nbuild=1.60.1/71139\nlocale=enUS\nnpc=creature:2488\nzones=1434\nname=Deeg\nsum=1465844507\n",
+},
+{
+["zones"] = {
+1434,
+},
+["name"] = "Galvan the Ancient",
+["key"] = "creature:7802",
+["envelope"] = "!SPOKEN1 seen\naddon=SpokenQuests/3.13.2\nbuild=1.60.1/71139\nlocale=enUS\nnpc=creature:7802\nzones=1434\nname=Galvan the Ancient\nsum=100527757\n",
+},
+{
+["zones"] = {
+1446,
+},
+["name"] = "Yorba Screwspigot",
+["key"] = "creature:9706",
+["envelope"] = "!SPOKEN1 seen\naddon=SpokenQuests/3.13.2\nbuild=1.60.1/71139\nlocale=enUS\nnpc=creature:9706\nzones=1446\nname=Yorba Screwspigot\nsum=1320766048\n",
+},
+{
+["zones"] = {
+1446,
+},
+["name"] = "Jabbey",
+["key"] = "creature:8139",
+["envelope"] = "!SPOKEN1 seen\naddon=SpokenQuests/3.13.2\nbuild=1.60.1/71139\nlocale=enUS\nnpc=creature:8139\nzones=1446\nname=Jabbey\nsum=798191548\n",
+},
+{
+["zones"] = {
+1446,
+},
+["name"] = "Yeh'kinya",
+["key"] = "creature:8579",
+["envelope"] = "!SPOKEN1 seen\naddon=SpokenQuests/3.13.2\nbuild=1.60.1/71139\nlocale=enUS\nnpc=creature:8579\nzones=1446\nname=Yeh'kinya\nsum=301657601\n",
+},
+{
+["zones"] = {
+1446,
+},
+["name"] = "Security Chief Bilgewhizzle",
+["key"] = "creature:7882",
+["envelope"] = "!SPOKEN1 seen\naddon=SpokenQuests/3.13.2\nbuild=1.60.1/71139\nlocale=enUS\nnpc=creature:7882\nzones=1446\nname=Security Chief Bilgewhizzle\nsum=935222494\n",
+},
+{
+["zones"] = {
+1446,
+},
+["name"] = "Stoley",
+["key"] = "creature:7881",
+["envelope"] = "!SPOKEN1 seen\naddon=SpokenQuests/3.13.2\nbuild=1.60.1/71139\nlocale=enUS\nnpc=creature:7881\nzones=1446\nname=Stoley\nsum=409101831\n",
+},
+{
+["zones"] = {
+1446,
+},
+["name"] = "Egg-O-Matic",
+["key"] = "gameobject:142071",
+["envelope"] = "!SPOKEN1 seen\naddon=SpokenQuests/3.13.2\nbuild=1.60.1/71139\nlocale=enUS\nnpc=gameobject:142071\nzones=1446\nname=Egg-O-Matic\nsum=1840030518\n",
+},
+{
+["zones"] = {
+1446,
+},
+["name"] = "Curgle Cranklehop",
+["key"] = "creature:7763",
+["envelope"] = "!SPOKEN1 seen\naddon=SpokenQuests/3.13.2\nbuild=1.60.1/71139\nlocale=enUS\nnpc=creature:7763\nzones=1446\nname=Curgle Cranklehop\nsum=2042497513\n",
+},
+{
+["zones"] = {
+1446,
+},
+["name"] = "Jhordy Lapforge",
+["key"] = "creature:14743",
+["envelope"] = "!SPOKEN1 seen\naddon=SpokenQuests/3.13.2\nbuild=1.60.1/71139\nlocale=enUS\nnpc=creature:14743\nzones=1446\nname=Jhordy Lapforge\nsum=321024546\n",
+},
+{
+["zones"] = {
+1446,
+},
+["name"] = "Chief Engineer Bilgewhizzle",
+["key"] = "creature:7407",
+["envelope"] = "!SPOKEN1 seen\naddon=SpokenQuests/3.13.2\nbuild=1.60.1/71139\nlocale=enUS\nnpc=creature:7407\nzones=1446\nname=Chief Engineer Bilgewhizzle\nsum=648120473\n",
+},
+{
+["zones"] = {
+1446,
+},
+["name"] = "Spigot Operator Luglunket",
+["key"] = "creature:7408",
+["envelope"] = "!SPOKEN1 seen\naddon=SpokenQuests/3.13.2\nbuild=1.60.1/71139\nlocale=enUS\nnpc=creature:7408\nzones=1446\nname=Spigot Operator Luglunket\nsum=850019501\n",
+},
+{
+["zones"] = {
+1446,
+},
+["name"] = "Marin Noggenfogger",
+["key"] = "creature:7564",
+["envelope"] = "!SPOKEN1 seen\naddon=SpokenQuests/3.13.2\nbuild=1.60.1/71139\nlocale=enUS\nnpc=creature:7564\nzones=1446\nname=Marin Noggenfogger\nsum=1162550047\n",
+},
+{
+["zones"] = {
+1446,
+},
+["name"] = "Trenton Lighthammer",
+["key"] = "creature:7804",
+["envelope"] = "!SPOKEN1 seen\naddon=SpokenQuests/3.13.2\nbuild=1.60.1/71139\nlocale=enUS\nnpc=creature:7804\nzones=1446\nname=Trenton Lighthammer\nsum=806103987\n",
+},
+{
+["zones"] = {
+1446,
+},
+["name"] = "Krinkle Goodsteel",
+["key"] = "creature:5411",
+["envelope"] = "!SPOKEN1 seen\naddon=SpokenQuests/3.13.2\nbuild=1.60.1/71139\nlocale=enUS\nnpc=creature:5411\nzones=1446\nname=Krinkle Goodsteel\nsum=826381889\n",
+},
+{
+["zones"] = {
+1446,
+},
+["name"] = "Senior Surveyor Fizzledowser",
+["key"] = "creature:7724",
+["envelope"] = "!SPOKEN1 seen\naddon=SpokenQuests/3.13.2\nbuild=1.60.1/71139\nlocale=enUS\nnpc=creature:7724\nzones=1446\nname=Senior Surveyor Fizzledowser\nsum=610956159\n",
+},
+{
+["zones"] = {
+1446,
+},
+["name"] = "Tran'rek",
+["key"] = "creature:7876",
+["envelope"] = "!SPOKEN1 seen\naddon=SpokenQuests/3.13.2\nbuild=1.60.1/71139\nlocale=enUS\nnpc=creature:7876\nzones=1446\nname=Tran'rek\nsum=265448336\n",
+},
+{
+["zones"] = {
+1446,
+},
+["name"] = "Andi Lynn",
+["key"] = "creature:11758",
+["envelope"] = "!SPOKEN1 seen\naddon=SpokenQuests/3.13.2\nbuild=1.60.1/71139\nlocale=enUS\nnpc=creature:11758\nzones=1446\nname=Andi Lynn\nsum=932614395\n",
+},
+{
+["zones"] = {
+1441,
+},
+["name"] = "Wizzle Brassbolts",
+["key"] = "creature:4453",
+["envelope"] = "!SPOKEN1 seen\naddon=SpokenQuests/3.13.2\nbuild=1.60.1/71139\nlocale=enUS\nnpc=creature:4453\nzones=1441\nname=Wizzle Brassbolts\nsum=1681961866\n",
+},
+{
+["zones"] = {
+1446,
+},
+["name"] = "Bera Stonehammer",
+["key"] = "creature:7823",
+["envelope"] = "!SPOKEN1 seen\naddon=SpokenQuests/3.13.2\nbuild=1.60.1/71139\nlocale=enUS\nnpc=creature:7823\nzones=1446\nname=Bera Stonehammer\nsum=1904780503\n",
+},
+{
+["zones"] = {
+1445,
+},
+["name"] = "Guard Jameson",
+["key"] = "creature:271167",
+["envelope"] = "!SPOKEN1 seen\naddon=SpokenQuests/3.13.2\nbuild=1.60.1/71139\nlocale=enUS\nnpc=creature:271167\nzones=1445\nname=Guard Jameson\nsum=1148870990\n",
+},
+{
+["zones"] = {
+1437,
+},
+["name"] = "Shellei Brondir",
+["key"] = "creature:1571",
+["envelope"] = "!SPOKEN1 seen\naddon=SpokenQuests/3.13.2\nbuild=1.60.1/71139\nlocale=enUS\nnpc=creature:1571\nzones=1437\nname=Shellei Brondir\nsum=101265126\n",
 },
 },
 }

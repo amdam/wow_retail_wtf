@@ -40,3 +40,13 @@ VER 3 0100000000000005 " " "134400"
 /cast [@mouseover,help,nodead][help,nodead][@player] Lay on Hands
 /script UIErrorsFrame:Clear()
 END
+VER 3 010000000000000B " " "134400"
+#showtooltip
+/cast [@mouseover,help,nodead][help,nodead][@player] Blessing of Sacrifice
+/script UIErrorsFrame:Clear()
+END
+VER 3 010000000000000C " " "134400"
+#showtooltip
+/cast [@mouseover,help,nodead][help,nodead][@target] Holy Shock
+/script UIErrorsFrame:Clear()
+END

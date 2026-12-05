@@ -1,11 +1,6 @@
-VER 3 0100000000000005 " " "134400"
-#showtooltip
-/cast [@mouseover,help,nodead][help,nodead][@player] Lay on Hands
-/script UIErrorsFrame:Clear()
-END
 VER 3 0100000000000002 " " "134400"
 #showtooltip
-/cast [@mouseover,help,nodead][help,nodead][@player] Purify
+/cast [@mouseover,help,nodead][help,nodead][@player] Cleanse
 /script UIErrorsFrame:Clear()
 END
 VER 3 0100000000000006 " " "134400"
@@ -38,5 +33,10 @@ VER 3 0100000000000004 " " "134400"
 #showtooltip
 /cast Seal of Fury
 /cast Judgement
+/script UIErrorsFrame:Clear()
+END
+VER 3 0100000000000005 " " "134400"
+#showtooltip
+/cast [@mouseover,help,nodead][help,nodead][@player] Lay on Hands
 /script UIErrorsFrame:Clear()
 END

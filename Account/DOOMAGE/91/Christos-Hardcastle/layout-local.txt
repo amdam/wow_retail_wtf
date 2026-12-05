@@ -6,3 +6,17 @@ X: 149
 Y: -235
 W: 1
 H: 1
+Frame: ForeverDungeonJournalFrame
+FrameLevel: 1
+Anchor: CENTER
+X: -23
+Y: 82
+W: 850
+H: 590
+Frame: ForeverLevelingBiSFrame
+FrameLevel: 2
+Anchor: TOP
+X: 12
+Y: -127
+W: 890
+H: 538
